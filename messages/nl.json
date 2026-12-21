@@ -56,43 +56,61 @@
       "label": "Waar het lekt",
       "question": "Herkent u er een?",
       "order": "Drie lekken. Wij dichten ze in deze volgorde.",
-      "illustration": "Illustratie",
-      "clientData": "Klantdata",
       "one": {
-        "tag": "01 · Zoekverkeer",
-        "title": "Organisch komt er weinig binnen",
-        "points": [
-          "Nauwelijks organisch verkeer",
-          "Organisch verkeer dat al maanden daalt",
-          "Bijna alles via advertenties: budget uit, telefoon stil"
+        "tag": "Zoekverkeer",
+        "title": "Kopers vinden eerst een ander",
+        "text": "In Google en in ChatGPT. Dus betaalt u voor advertenties. Stopt het budget, dan blijft de telefoon stil.",
+        "query": "uw klant zoekt",
+        "rivals": [
+          [
+            "Concurrent A",
+            "advertentie"
+          ],
+          [
+            "Concurrent B",
+            "genoemd door AI"
+          ],
+          [
+            "Concurrent C",
+            "bovenaan"
+          ]
         ],
-        "chartOrganic": "organisch",
-        "chartAds": "via advertenties",
-        "chartAlt": "Illustratie: organisch verkeer daalt terwijl verkeer via advertenties stijgt"
+        "divider": "einde pagina 1",
+        "you": "Uw bedrijf",
+        "youPlace": "pagina 2",
+        "note": "Illustratie"
       },
       "two": {
-        "tag": "02 · Conversie",
-        "title": "Bezoekers die nooit kopen",
-        "text": "Het dashboard groeit, de omzet niet. En vraagt een klant ChatGPT om advies, dan noemt het uw concurrent.",
-        "figure": "van ~700 met koopintentie",
-        "legend": "1 stip ≈ 7 bezoekers · uitgeversgroep, 2026",
-        "dotsAlt": "Honderd stippen, waarvan vier groen: ongeveer 4 procent van de bezoekers had koopintentie"
+        "tag": "Conversie",
+        "title": "Bezoekers zonder koopplannen",
+        "text": "Het dashboard groeit, de omzet niet. Meer verkeer helpt pas als de juiste mensen komen.",
+        "figure": "van ~700 bezoekers",
+        "finding": "had geen koopintentie",
+        "buyers": "25 wel",
+        "note": "Klantdata: uitgeversgroep, 2026"
       },
       "three": {
-        "tag": "03 · Bedrijfsvoering",
-        "title": "Uren aan werk zonder waarde",
-        "text": "Gegevens overtypen tussen systemen, dezelfde mail voor de tiende keer, rapportages die niemand leest. Werk dat AI kan doen.",
-        "week": "Een werkweek",
-        "days": [
-          "ma",
-          "di",
-          "wo",
-          "do",
-          "vr"
+        "tag": "Bedrijfsvoering",
+        "title": "Uren aan werk dat AI kan doen",
+        "text": "Uw team doet het met de hand, elke week. Die tijd hoort bij uw klanten.",
+        "tasks": [
+          [
+            "Klantgegevens overtypen",
+            "handmatig"
+          ],
+          [
+            "Dezelfde mail beantwoorden",
+            "alweer"
+          ],
+          [
+            "Het weekrapport maken",
+            "vanaf nul"
+          ]
         ],
-        "value": "werk met waarde",
-        "waste": "werk zonder waarde",
-        "weekAlt": "Illustratie: een werkweek waarin een flink deel van elke dag opgaat aan werk zonder waarde"
+        "divider": "zo kan het ook",
+        "ai": "AI maakt de eerste versie",
+        "aiYou": "u controleert",
+        "note": "Voorbeelden"
       }
     },
     "approach": {

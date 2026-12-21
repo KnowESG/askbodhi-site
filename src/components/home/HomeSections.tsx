@@ -51,21 +51,18 @@ export async function Hero({ locale }: { locale: string }) {
 
 /* ---------------- Three leaks ---------------- */
 
-const BUYERS = new Set([13, 38, 61, 87]); // 4 of 100 dots ≈ 25 of ~700 visitors
+// 25 of ~700 visitors showed buying intent (client data, 2026)
+const BUYER_SHARE = `${(25 / 700) * 100}%`;
 
-// Illustrative week: value (v) vs. waste (w) blocks per day, in relative widths
-const WEEK: Array<Array<["v" | "w", number]>> = [
-  [["v", 40], ["w", 25], ["v", 20], ["w", 15]],
-  [["v", 30], ["w", 20], ["v", 35], ["w", 15]],
-  [["w", 20], ["v", 45], ["w", 20], ["v", 15]],
-  [["v", 35], ["w", 30], ["v", 25], ["w", 10]],
-  [["v", 25], ["w", 35], ["v", 25], ["w", 15]],
-];
+/** Numbers are always set in the mono font. */
+function withMonoNumbers(text: string) {
+  return text.split(/(\d+)/).map((part, i) => (i % 2 ? <span key={i} className="ab-num">{part}</span> : part));
+}
 
 export async function Leaks({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home" });
-  const points = t.raw("leaks.one.points") as string[];
-  const days = t.raw("leaks.three.days") as string[];
+  const rivals = t.raw("leaks.one.rivals") as Array<[string, string]>;
+  const tasks = t.raw("leaks.three.tasks") as Array<[string, string]>;
 
   return (
     <section id="leaks" className="ab-section ab-section--white ab-leaks" aria-labelledby="leaks-title">
@@ -78,80 +75,64 @@ export async function Leaks({ locale }: { locale: string }) {
         </div>
 
         <div className="ab-leaks__grid">
-          {/* Leak 1: search traffic */}
+          {/* Leak 1: competitors are found first */}
           <article className="ab-leak">
+            <p className="ab-leak__label"><b>1</b>{t("leaks.one.tag")}</p>
             <div className="ab-leak__visual">
-              <span className="ab-leak__tag">{t("leaks.illustration")}</span>
-              <svg className="ab-chart" viewBox="0 0 320 168" preserveAspectRatio="none" role="img" aria-label={t("leaks.one.chartAlt")}>
-                <line x1="0" y1="160" x2="320" y2="160" stroke="#E7E5E4" strokeWidth="1" />
-                <line x1="0" y1="110" x2="320" y2="110" stroke="#F0EFEE" strokeWidth="1" />
-                <line x1="0" y1="60" x2="320" y2="60" stroke="#F0EFEE" strokeWidth="1" />
-                <path d="M10 142 L60 134 L110 124 L160 110 L210 98 L260 86 L310 72 L310 160 L10 160 Z" fill="#78716C" fillOpacity="0.08" />
-                <path d="M10 142 L60 134 L110 124 L160 110 L210 98 L260 86 L310 72" fill="none" stroke="#78716C" strokeWidth="2" strokeDasharray="5 4" vectorEffect="non-scaling-stroke" />
-                <path d="M10 44 L60 50 L110 58 L160 72 L210 86 L260 104 L310 122" fill="none" stroke="#EA580C" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
-                <circle cx="310" cy="122" r="4" fill="#EA580C" />
-                <circle cx="310" cy="72" r="4" fill="#78716C" />
-                <text x="10" y="34" fontFamily="var(--font-mono)" fontSize="11" fill="#C2410C">{t("leaks.one.chartOrganic")}</text>
-                <text x="304" y="60" textAnchor="end" fontFamily="var(--font-mono)" fontSize="11" fill="#57534E">{t("leaks.one.chartAds")}</text>
-              </svg>
-            </div>
-            <div>
-              <p className="ab-leak__label">{t("leaks.one.tag")}</p>
-              <h3>{t("leaks.one.title")}</h3>
-              <ul className="ab-points">
-                {points.map((p) => (
-                  <li key={p}>{p}</li>
+              <p className="ab-leak__query">{t("leaks.one.query")}</p>
+              <ul className="ab-leak__rows">
+                {rivals.map(([name, place]) => (
+                  <li key={name} className="ab-leak__row">{name} <span>{place}</span></li>
                 ))}
               </ul>
+              <p className="ab-leak__divider">{withMonoNumbers(t("leaks.one.divider"))}</p>
+              <p className="ab-leak__row ab-leak__row--loss">
+                {t("leaks.one.you")} <span>{withMonoNumbers(t("leaks.one.youPlace"))}</span>
+              </p>
+              <p className="ab-leak__note">{t("leaks.one.note")}</p>
+            </div>
+            <div>
+              <h3>{t("leaks.one.title")}</h3>
+              <p className="ab-leak__text">{t("leaks.one.text")}</p>
             </div>
           </article>
 
-          {/* Leak 2: visitors who never buy (client data) */}
+          {/* Leak 2: visitors without buying intent (client data) */}
           <article className="ab-leak">
+            <p className="ab-leak__label"><b>2</b>{t("leaks.two.tag")}</p>
             <div className="ab-leak__visual">
-              <span className="ab-leak__tag ab-leak__tag--data">{t("leaks.clientData")}</span>
-              <p className="ab-figure">
-                <strong>25</strong>
-                <span>{t("leaks.two.figure")}</span>
+              <p className="ab-leak__figure">
+                <strong>~675</strong> <span>{t("leaks.two.figure")}</span>
               </p>
-              <div className="ab-dots" role="img" aria-label={t("leaks.two.dotsAlt")}>
-                {Array.from({ length: 100 }, (_, i) => (
-                  <span key={i} className={BUYERS.has(i) ? "is-buyer" : undefined} />
-                ))}
+              <p className="ab-leak__finding">{t("leaks.two.finding")}</p>
+              <div className="ab-leak__bar" aria-hidden="true">
+                <span style={{ width: BUYER_SHARE }} />
               </div>
-              <p className="ab-micro">{t("leaks.two.legend")}</p>
+              <p className="ab-leak__buyers">{withMonoNumbers(t("leaks.two.buyers"))}</p>
+              <p className="ab-leak__note">{withMonoNumbers(t("leaks.two.note"))}</p>
             </div>
             <div>
-              <p className="ab-leak__label">{t("leaks.two.tag")}</p>
               <h3>{t("leaks.two.title")}</h3>
               <p className="ab-leak__text">{t("leaks.two.text")}</p>
             </div>
           </article>
 
-          {/* Leak 3: hours without value */}
+          {/* Leak 3: manual work AI can take over */}
           <article className="ab-leak">
+            <p className="ab-leak__label"><b>3</b>{t("leaks.three.tag")}</p>
             <div className="ab-leak__visual">
-              <span className="ab-leak__tag">{t("leaks.illustration")}</span>
-              <p className="ab-micro">{t("leaks.three.week")}</p>
-              <div className="ab-week" role="img" aria-label={t("leaks.three.weekAlt")}>
-                {WEEK.map((row, i) => (
-                  <div className="ab-week__row" key={days[i]}>
-                    <span className="ab-week__day">{days[i]}</span>
-                    <div className="ab-week__bar">
-                      {row.map(([kind, w], j) => (
-                        <span key={j} className={kind === "v" ? "ab-v" : "ab-w"} style={{ flex: w }} />
-                      ))}
-                    </div>
-                  </div>
+              <ul className="ab-leak__rows">
+                {tasks.map(([task, how]) => (
+                  <li key={task} className="ab-leak__row ab-leak__row--task">{task} <span>{how}</span></li>
                 ))}
-              </div>
-              <ul className="ab-legend">
-                <li><i className="ab-v" />{t("leaks.three.value")}</li>
-                <li><i className="ab-w" />{t("leaks.three.waste")}</li>
               </ul>
+              <p className="ab-leak__divider">{t("leaks.three.divider")}</p>
+              <p className="ab-leak__row ab-leak__row--gain">
+                {t("leaks.three.ai")} <span>{t("leaks.three.aiYou")}</span>
+              </p>
+              <p className="ab-leak__note">{t("leaks.three.note")}</p>
             </div>
             <div>
-              <p className="ab-leak__label">{t("leaks.three.tag")}</p>
               <h3>{t("leaks.three.title")}</h3>
               <p className="ab-leak__text">{t("leaks.three.text")}</p>
             </div>

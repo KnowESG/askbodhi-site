@@ -56,43 +56,61 @@
       "label": "Where it leaks",
       "question": "Recognise one?",
       "order": "Three leaks. We fix them in this order.",
-      "illustration": "Illustration",
-      "clientData": "Client data",
       "one": {
-        "tag": "01 · Search traffic",
-        "title": "Organic barely shows up",
-        "points": [
-          "Hardly any organic traffic",
-          "Organic traffic falling for months",
-          "Nearly all of it via ads: budget off, phone quiet"
+        "tag": "Search traffic",
+        "title": "Buyers find others first",
+        "text": "In Google and in ChatGPT. So you pay for ads, and when the budget stops, the phone goes quiet.",
+        "query": "your customer searches",
+        "rivals": [
+          [
+            "Competitor A",
+            "ad"
+          ],
+          [
+            "Competitor B",
+            "named by AI"
+          ],
+          [
+            "Competitor C",
+            "top result"
+          ]
         ],
-        "chartOrganic": "organic",
-        "chartAds": "via ads",
-        "chartAlt": "Illustration: organic traffic falls while traffic from ads rises"
+        "divider": "end of page 1",
+        "you": "Your company",
+        "youPlace": "page 2",
+        "note": "Illustration"
       },
       "two": {
-        "tag": "02 · Conversion",
-        "title": "Visitors who never buy",
-        "text": "The dashboard grows, revenue doesn't. And when a buyer asks ChatGPT for advice, it names your competitor.",
-        "figure": "of ~700 intended to buy",
-        "legend": "1 dot ≈ 7 visitors · publishing group, 2026",
-        "dotsAlt": "One hundred dots, four of them teal: about 4 percent of visitors had buying intent"
+        "tag": "Conversion",
+        "title": "Visitors not looking to buy",
+        "text": "The dashboard grows, revenue doesn't. More traffic won't help until the right people come.",
+        "figure": "of ~700 visitors",
+        "finding": "showed no buying intent",
+        "buyers": "25 did",
+        "note": "Client data: publishing group, 2026"
       },
       "three": {
-        "tag": "03 · Operations",
-        "title": "Hours on work that adds nothing",
-        "text": "Retyping data between systems, the same email for the tenth time, reports nobody reads. Work AI can do.",
-        "week": "A working week",
-        "days": [
-          "Mon",
-          "Tue",
-          "Wed",
-          "Thu",
-          "Fri"
+        "tag": "Operations",
+        "title": "Hours on work AI can do",
+        "text": "Your team does it by hand, every week. That time belongs with your customers.",
+        "tasks": [
+          [
+            "Retyping customer data",
+            "by hand"
+          ],
+          [
+            "Answering the same email",
+            "again"
+          ],
+          [
+            "Building the weekly report",
+            "from scratch"
+          ]
         ],
-        "value": "work with value",
-        "waste": "work without value",
-        "weekAlt": "Illustration: a working week where a large share of every day goes to work that adds no value"
+        "divider": "what it could be",
+        "ai": "AI does the first pass",
+        "aiYou": "you check",
+        "note": "Examples"
       }
     },
     "approach": {

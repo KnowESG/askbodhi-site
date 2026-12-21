@@ -188,44 +188,54 @@
 .ab-leaks__head { margin-bottom: 28px; }
 .ab-leaks__head .ab-h2 { margin: 0; font-size: clamp(28px, 3vw, 38px); }
 .ab-leaks__order { font-size: 16px; color: var(--color-stone-600); margin: 8px 0 0; }
-.ab-leaks__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.ab-leaks__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px; }
 .ab-leak {
-  background: var(--color-white); border: 1px solid var(--color-stone-200); border-top: 3px solid var(--color-ember);
+  background: var(--color-white); border: 1px solid var(--color-stone-200);
   border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px; min-width: 0;
 }
+.ab-leak p, .ab-leak ul { margin: 0; }
+.ab-leak__label { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: var(--color-stone-600); }
+.ab-leak__label b {
+  flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--color-teal); color: var(--color-white);
+  font-family: var(--font-mono); font-size: 15px; font-weight: 500; line-height: 28px; text-align: center;
+}
 .ab-leak__visual {
-  position: relative; background: var(--color-bg); border-radius: 12px; padding: 16px; height: 236px; box-sizing: border-box;
-  display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+  background: var(--color-bg); border-radius: 12px; padding: 16px; min-height: 322px; box-sizing: border-box;
+  display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5;
 }
-.ab-leak__tag {
-  position: absolute; top: 10px; right: 12px; font-size: 12px; color: var(--color-stone-600);
-  background: var(--color-white); border: 1px solid var(--color-stone-200); padding: 2px 8px; border-radius: 999px;
+.ab-leak__query { background: var(--color-white); border: 1px solid #D6D3D1; border-radius: 999px; padding: 6px 14px; color: var(--color-stone-600); }
+.ab-leak__rows { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.ab-leak__row {
+  background: var(--color-white); border: 1px solid var(--color-stone-200); border-radius: 8px; padding: 8px 12px;
+  display: flex; justify-content: space-between; align-items: center; gap: 8px; color: var(--color-charcoal);
 }
-.ab-leak__tag--data { color: var(--color-teal); background: var(--color-teal-pale); border-color: var(--color-teal-line); }
-.ab-leak__label { font-size: 14px; font-weight: 600; color: var(--color-ember-text); margin: 0; }
-.ab-leak h3 { font-family: var(--font-display); font-weight: 700; font-size: 22px; line-height: 1.25; margin: 6px 0 0; color: var(--color-charcoal); }
-.ab-leak__text { font-size: 16px; color: var(--color-stone-700); margin: 12px 0 0; }
-.ab-points { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-direction: column; gap: 6px; font-size: 16px; color: var(--color-stone-700); }
-.ab-points li { display: flex; gap: 10px; }
-.ab-points li::before { content: ""; flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--color-ember); margin-top: 9px; }
-.ab-chart { width: 100%; height: 100%; display: block; overflow: visible; }
-.ab-dots { display: grid; grid-template-columns: repeat(20, minmax(0, 1fr)); gap: 5px; }
-.ab-dots span { display: block; aspect-ratio: 1; border-radius: 50%; background: var(--color-stone-200); }
-.ab-dots span.is-buyer { background: var(--color-teal); }
-.ab-figure { display: flex; align-items: baseline; gap: 8px; margin: 24px 0 0; }
-.ab-figure strong { font-family: var(--font-mono); font-size: 34px; font-weight: 500; color: var(--color-teal); line-height: 1; }
-.ab-figure span { font-family: var(--font-mono); font-size: 14px; color: var(--color-stone-600); }
-.ab-micro { font-size: 13px; color: var(--color-stone-600); margin: 0; }
-.ab-week { display: flex; flex-direction: column; gap: 7px; }
-.ab-week__row { display: flex; align-items: center; gap: 10px; }
-.ab-week__day { width: 28px; font-size: 13px; color: var(--color-stone-600); }
-.ab-week__bar { flex: 1; display: flex; gap: 3px; height: 16px; }
-.ab-week__bar span { border-radius: 3px; }
-.ab-v { background: var(--color-teal); }
-.ab-w { background: repeating-linear-gradient(45deg, #FDBA74 0 3px, var(--color-ember-soft) 3px 7px); }
-.ab-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--color-stone-600); margin: 0; padding: 0; list-style: none; }
-.ab-legend li { display: inline-flex; align-items: center; gap: 6px; }
-.ab-legend i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.ab-leak__row > span { font-size: 13px; color: var(--color-stone-600); white-space: nowrap; }
+.ab-leak__row--task { padding-block: 12px; }
+.ab-leak__row--task > span { color: var(--color-ember-text); font-weight: 600; }
+.ab-leak__row--loss { border: 2px solid var(--color-ember); font-weight: 600; }
+.ab-leak__row--loss > span { color: var(--color-ember-text); }
+.ab-leak__row--gain { border: 2px solid var(--color-teal); font-weight: 600; }
+.ab-leak__row--gain > span { color: var(--color-teal); }
+.ab-leak__divider { display: flex; align-items: center; justify-content: center; font-size: 13px; color: var(--color-stone-600); white-space: pre; }
+.ab-leak__divider::before, .ab-leak__divider::after { content: ""; flex: 1; border-top: 1px dashed var(--color-stone-400); }
+.ab-leak__divider::before { margin-right: 8px; }
+.ab-leak__divider::after { margin-left: 8px; }
+.ab-leak .ab-leak__figure { margin-top: 20px; }
+.ab-leak__figure strong { display: block; font-family: var(--font-mono); font-size: 56px; font-weight: 500; line-height: 1.1; color: var(--color-ember-text); }
+.ab-leak__figure span { font-family: var(--font-mono); font-size: 16px; color: var(--color-stone-600); }
+.ab-leak__finding { font-size: 17px; font-weight: 600; color: var(--color-charcoal); }
+.ab-leak__bar { height: 52px; box-sizing: border-box; border: 2px solid var(--color-ember); border-radius: 6px; background: var(--color-ember-soft); overflow: hidden; margin-top: 4px; }
+.ab-leak__bar span { display: block; height: 100%; background: var(--color-teal); }
+.ab-leak__buyers { font-weight: 600; color: var(--color-teal); }
+.ab-leak .ab-leak__note { margin-top: auto; padding-top: 4px; font-size: 13px; color: var(--color-stone-600); }
+.ab-leak h3 { font-family: var(--font-display); font-weight: 700; font-size: 22px; line-height: 1.25; margin: 0; color: var(--color-charcoal); }
+.ab-leak .ab-leak__text { font-size: 16px; color: var(--color-stone-700); margin-top: 10px; }
+.ab-num { font-family: var(--font-mono); }
+@media (max-width: 760px) {
+  .ab-leak { padding: 16px; }
+  .ab-leak__visual { min-height: 0; }
+  .ab-leak .ab-leak__figure { margin-top: 4px; }
+}
 
 /* ---------- Approach ---------- */
 .ab-head-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; }
