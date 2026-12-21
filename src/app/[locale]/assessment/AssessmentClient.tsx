@@ -4,7 +4,7 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { Link } from '@/i18n/navigation';
 import { STEPS } from '@/data/assessment-steps';
-import type { Answers, ScanResult, CompetitorResult, PageSpeedResult, AiVisibilityResult } from '@/types/assessment';
+import type { Answers, ScanResult, CompetitorResult, PageSpeedResult, AiVisibilityResult, SubmitStatus } from '@/types/assessment';
 import { STEP_KEY_MAP, computeScore, computeDimensions } from '@/components/assessment/scoring';
 import { LogoSvg } from '@/components/assessment/AssessmentUI';
 import { IntroStep } from '@/components/assessment/IntroStep';
@@ -26,6 +26,8 @@ export default function AssessmentClient() {
   const [competitors, setCompetitors] = useState<CompetitorResult[]>([]);
   const [pageSpeed, setPageSpeed] = useState<PageSpeedResult | null>(null);
   const [aiVisibility, setAiVisibility] = useState<AiVisibilityResult | null>(null);
+  const [submitStatus, setSubmitStatus] = useState<SubmitStatus>('sending');
+  const submittedRef = useRef(false);
   const autoAdvanceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const step = STEPS[current];
@@ -156,19 +158,26 @@ export default function AssessmentClient() {
     runScan();
   }, [step, answers.website, answers.company, goNext]);
 
-  // Submit to API on result step
+  // Submit to API on result step. The visitor sees whether it arrived and can retry.
+  const submitLead = useCallback(async () => {
+    setSubmitStatus('sending');
+    try {
+      const res = await fetch('/api/assessment', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ answers, score: computeScore(answers), scanResult, pageSpeed }),
+      });
+      setSubmitStatus(res.ok ? 'sent' : 'failed');
+    } catch {
+      setSubmitStatus('failed');
+    }
+  }, [answers, scanResult, pageSpeed]);
+
   useEffect(() => {
-    if (step.type !== 'result') return;
-    if (answers._submitted) return;
-    setAnswers((prev) => ({ ...prev, _submitted: 'true' }));
-    const score = computeScore(answers);
-    const dims = computeDimensions(answers);
-    fetch('/api/assessment', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ answers, score, dimensions: dims, competitors, scanResult, pageSpeed, aiVisibility, timestamp: new Date().toISOString() }),
-    }).catch(() => {});
-  }, [step, answers, competitors, scanResult, pageSpeed, aiVisibility]);
+    if (step.type !== 'result' || submittedRef.current) return;
+    submittedRef.current = true;
+    submitLead();
+  }, [step, submitLead]);
 
   // Shared props
   const formProps = { step, answers, answerKey, canAdvance, setAnswer, selectOption, goNext, goBack };
@@ -181,7 +190,7 @@ export default function AssessmentClient() {
       case 'text': return <TextStep {...formProps} />;
       case 'scan': return <ScanStep scanPhase={scanPhase} scanResult={scanResult} pageSpeed={pageSpeed} aiVisibility={aiVisibility} />;
       case 'competitors_ai': return <CompetitorsStep answers={answers} setAnswer={setAnswer} goNext={goNext} goBack={goBack} />;
-      case 'result': return <ResultStep score={computeScore(answers)} dimensions={computeDimensions(answers)} scanResult={scanResult} competitors={competitors} answers={answers} />;
+      case 'result': return <ResultStep score={computeScore(answers)} dimensions={computeDimensions(answers)} scanResult={scanResult} competitors={competitors} answers={answers} submitStatus={submitStatus} onRetry={submitLead} />;
       default: return null;
     }
   };

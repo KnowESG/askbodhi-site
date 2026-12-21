@@ -120,6 +120,9 @@ export interface CompetitorResult {
   checked: boolean;
 }
 
+/** Whether the scan lead reached AskBodhi. */
+export type SubmitStatus = 'sending' | 'sent' | 'failed';
+
 export interface DimensionScore {
   label: string;
   value: number;

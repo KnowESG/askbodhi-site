@@ -1,4 +1,4 @@
-import type { Answers, ScanResult, CompetitorResult, DimensionScore, PageSpeedResult, AiVisibilityResult } from '@/types/assessment';
+import type { Answers, ScanResult, CompetitorResult, DimensionScore, PageSpeedResult, AiVisibilityResult, SubmitStatus } from '@/types/assessment';
 import type { Step } from '@/types/assessment';
 
 export interface BaseStepProps {
@@ -35,4 +35,6 @@ export interface ResultStepProps {
   scanResult: ScanResult | null;
   competitors: CompetitorResult[];
   answers: Answers;
+  submitStatus: SubmitStatus;
+  onRetry: () => void;
 }

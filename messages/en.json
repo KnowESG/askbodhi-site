@@ -560,7 +560,9 @@
       ],
       "dimensionsHeading": "Scored Dimensions",
       "cta": "We've captured your assessment. Our team will shortly get in touch regarding the detailed AI readiness report.",
-      "ctaButton": "Get Your Full Report →"
+      "ctaButton": "Get Your Full Report →",
+      "submitError": "Your answers didn't reach us. Please try again or email info@askbodhi.ai.",
+      "submitRetry": "Send again"
     },
     "dimensions": {
       "searchVisibility": "Search Visibility",

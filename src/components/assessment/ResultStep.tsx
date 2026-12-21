@@ -7,7 +7,7 @@ import { fadeUp } from './AssessmentUI';
 import { ScoreRing, DimBar } from './ScoreDisplay';
 import type { ResultStepProps } from './StepProps';
 
-export function ResultStep({ score, dimensions, answers }: ResultStepProps) {
+export function ResultStep({ score, dimensions, answers, submitStatus, onRetry }: ResultStepProps) {
   const t = useTranslations('assessmentForm');
   const nextItems = t.raw('result.nextItems') as string[];
 
@@ -56,13 +56,26 @@ export function ResultStep({ score, dimensions, answers }: ResultStepProps) {
         ))}
       </motion.div>
 
-      {/* CTA */}
-      <motion.div
-        initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.8 }}
-        style={{ marginTop: 28, padding: 16, background: 'var(--color-teal-pale, #F0FDFA)', borderRadius: 8, fontSize: 13, color: 'var(--color-stone-600, #57534E)', lineHeight: 1.5 }}
-      >
-        {t('result.cta')}
-      </motion.div>
+      {/* Delivery status: only confirm once the lead has really arrived */}
+      <div aria-live="polite">
+        {submitStatus === 'sent' && (
+          <div style={{ marginTop: 28, padding: 16, background: 'var(--color-teal-pale, #F0FDFA)', borderRadius: 8, fontSize: 13, color: 'var(--color-stone-600, #57534E)', lineHeight: 1.5 }}>
+            {t('result.cta')}
+          </div>
+        )}
+        {submitStatus === 'failed' && (
+          <div style={{ marginTop: 28, padding: 16, background: 'var(--color-ember-soft)', borderRadius: 8, fontSize: 14, color: 'var(--color-charcoal, #1C1917)', lineHeight: 1.5 }}>
+            <p style={{ margin: '0 0 12px' }}>{t('result.submitError')}</p>
+            <button
+              type="button"
+              onClick={onRetry}
+              style={{ padding: '10px 20px', background: 'var(--color-teal, #0F766E)', color: '#fff', border: 'none', borderRadius: 8, fontSize: 14, fontWeight: 600, cursor: 'pointer' }}
+            >
+              {t('result.submitRetry')}
+            </button>
+          </div>
+        )}
+      </div>
 
       {/* Get Full Report Button */}
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 2.0 }} style={{ marginTop: 24 }}>

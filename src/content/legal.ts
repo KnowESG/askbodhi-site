@@ -1,6 +1,6 @@
 /*
  * Legal pages: privacy, voorwaarden (terms), colofon (company details).
- * Facts come from COMPANY in src/lib/seo.ts. Last reviewed: 8 October 2026.
+ * Facts come from COMPANY in src/lib/seo.ts. Last reviewed: 21 December 2026.
  * Have a legal adviser review the privacy statement before relying on it.
  */
 import { COMPANY } from "@/lib/seo";
@@ -20,7 +20,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
     nl: {
       label: "Juridisch",
       title: "Privacyverklaring",
-      updated: "Laatst bijgewerkt: 8 oktober 2026",
+      updated: "Laatst bijgewerkt: 21 december 2026",
       sections: [
         {
           blocks: [
@@ -53,6 +53,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
           blocks: [
             { type: "ul", items: [
               "Vercel Inc. host deze website. Vercel kan gegevens buiten de Europese Economische Ruimte verwerken; daarvoor gelden de standaardcontractbepalingen van de Europese Commissie.",
+              "Resend verstuurt de e-mail waarmee uw formulier of scan bij ons binnenkomt. Upstash bewaart er een kopie van, zodat geen aanvraag verloren gaat. Beide verwerken daarvoor de gegevens die u invult. Dat kan ook buiten de Europese Economische Ruimte gebeuren; daarvoor gelden de standaardcontractbepalingen van de Europese Commissie.",
               "Voor de gratis scan sturen we het adres van uw website, en als u die invult uw bedrijfsnaam, naar Ahrefs, Google PageSpeed Insights en Perplexity om uw vindbaarheid te analyseren. Uw naam en e-mailadres sturen we daar niet heen.",
             ] },
           ],
@@ -80,7 +81,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
     en: {
       label: "Legal",
       title: "Privacy statement",
-      updated: "Last updated: 8 October 2026",
+      updated: "Last updated: 21 December 2026",
       sections: [
         {
           blocks: [
@@ -113,6 +114,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
           blocks: [
             { type: "ul", items: [
               "Vercel Inc. hosts this website. Vercel may process data outside the European Economic Area under the European Commission's standard contractual clauses.",
+              "Resend sends the email that brings your form or scan to us. Upstash keeps a copy, so no request gets lost. Both process the details you enter for this purpose. This may also happen outside the European Economic Area, under the European Commission's standard contractual clauses.",
               "For the free scan we send your website address, and your company name if you enter it, to Ahrefs, Google PageSpeed Insights and Perplexity to analyse your findability. We don't send them your name or email address.",
             ] },
           ],

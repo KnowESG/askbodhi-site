@@ -560,7 +560,9 @@
       ],
       "dimensionsHeading": "Gescoorde dimensies",
       "cta": "Uw assessment is vastgelegd. Ons team neemt binnenkort contact met u op over het gedetailleerde AI-gereedheidsrapport.",
-      "ctaButton": "Ontvang uw volledige rapport →"
+      "ctaButton": "Ontvang uw volledige rapport →",
+      "submitError": "Uw antwoorden zijn niet bij ons aangekomen. Probeer het opnieuw of mail naar info@askbodhi.ai.",
+      "submitRetry": "Opnieuw versturen"
     },
     "dimensions": {
       "searchVisibility": "Zoekzichtbaarheid",
