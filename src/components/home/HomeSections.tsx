@@ -1,10 +1,16 @@
+import type { ReactNode } from "react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
+import ExampleReport from "@/components/ExampleReport";
+import WebsiteForm from "@/components/WebsiteForm";
 
 /*
  * Homepage v7, "Groeien zonder verspilling". Server components only, so every word
  * is in the HTML that Google and AI crawlers receive. Copy lives in messages/*.json → home.
  */
+
+/** Numbers inside a sentence are set in the data font. */
+const n = (chunks: ReactNode) => <span className="ab-mono">{chunks}</span>;
 
 const Arrow = () => (
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -12,7 +18,38 @@ const Arrow = () => (
   </svg>
 );
 
-/* ---------------- Hero + three leaks ---------------- */
+/* ---------------- Hero ---------------- */
+
+export async function Hero({ locale }: { locale: string }) {
+  const t = await getTranslations({ locale, namespace: "home.hero" });
+  const trust = t.raw("trust") as string[];
+
+  return (
+    <section className="ab-hero" aria-labelledby="hero-title">
+      <div className="ab-wrap ab-hero__inner">
+        <div className="ab-hero__text">
+          <p className="ab-badge">{t("badge")}</p>
+          <h1 id="hero-title">
+            {t("titleA")} <em>{t("titleB")}</em>
+          </h1>
+          <p className="ab-hero__sub">{t("sub")}</p>
+          <p className="ab-hero__promise">{t("promise")}</p>
+          <WebsiteForm locale={locale} />
+          <ul className="ab-trust">
+            {trust.map((x) => (
+              <li key={x}>{x}</li>
+            ))}
+          </ul>
+        </div>
+        <div className="ab-hero__report">
+          <ExampleReport />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------------- Three leaks ---------------- */
 
 const BUYERS = new Set([13, 38, 61, 87]); // 4 of 100 dots ≈ 25 of ~700 visitors
 
@@ -25,127 +62,121 @@ const WEEK: Array<Array<["v" | "w", number]>> = [
   [["v", 25], ["w", 35], ["v", 25], ["w", 15]],
 ];
 
-export async function Hero({ locale }: { locale: string }) {
+export async function Leaks({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home" });
-  const trust = t.raw("hero.trust") as string[];
   const points = t.raw("leaks.one.points") as string[];
   const days = t.raw("leaks.three.days") as string[];
 
   return (
-    <section className="ab-hero" aria-labelledby="hero-title">
-      <div className="ab-wrap ab-hero__inner">
-        <div className="ab-hero__text">
-          <p className="ab-badge">{t("hero.badge")}</p>
-          <h1 id="hero-title">
-            {t("hero.titleA")} <em>{t("hero.titleB")}</em>
-          </h1>
-          <p className="ab-hero__sub">{t("hero.sub")}</p>
-          <p className="ab-hero__promise">{t("hero.promise")}</p>
-          <div className="ab-hero__ctas">
-            <Link href="/assessment" className="ab-btn ab-btn--primary">
-              {t("hero.ctaPrimary")}
-              <Arrow />
-            </Link>
-            <Link href="/#approach" className="ab-btn ab-btn--ghost">
-              {t("hero.ctaSecondary")}
-            </Link>
-          </div>
-          <ul className="ab-trust">
-            {trust.map((x) => (
-              <li key={x}>{x}</li>
-            ))}
-          </ul>
+    <section id="leaks" className="ab-section ab-section--white ab-leaks" aria-labelledby="leaks-title">
+      <div className="ab-wrap">
+        <div className="ab-leaks__head">
+          <h2 id="leaks-title" className="ab-h2">
+            {t("leaks.label")}. {t("leaks.question")}
+          </h2>
+          <p className="ab-leaks__order">{t("leaks.order")}</p>
         </div>
 
-        <div id="leaks" className="ab-leaks">
-          <div className="ab-leaks__head">
-            <h2 className="ab-eyebrow">
-              {t("leaks.label")} · {t("leaks.question")}
-            </h2>
-            <p className="ab-leaks__order">{t("leaks.order")}</p>
-          </div>
+        <div className="ab-leaks__grid">
+          {/* Leak 1: search traffic */}
+          <article className="ab-leak">
+            <div className="ab-leak__visual">
+              <span className="ab-leak__tag">{t("leaks.illustration")}</span>
+              <svg className="ab-chart" viewBox="0 0 320 168" preserveAspectRatio="none" role="img" aria-label={t("leaks.one.chartAlt")}>
+                <line x1="0" y1="160" x2="320" y2="160" stroke="#E7E5E4" strokeWidth="1" />
+                <line x1="0" y1="110" x2="320" y2="110" stroke="#F0EFEE" strokeWidth="1" />
+                <line x1="0" y1="60" x2="320" y2="60" stroke="#F0EFEE" strokeWidth="1" />
+                <path d="M10 142 L60 134 L110 124 L160 110 L210 98 L260 86 L310 72 L310 160 L10 160 Z" fill="#78716C" fillOpacity="0.08" />
+                <path d="M10 142 L60 134 L110 124 L160 110 L210 98 L260 86 L310 72" fill="none" stroke="#78716C" strokeWidth="2" strokeDasharray="5 4" vectorEffect="non-scaling-stroke" />
+                <path d="M10 44 L60 50 L110 58 L160 72 L210 86 L260 104 L310 122" fill="none" stroke="#EA580C" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+                <circle cx="310" cy="122" r="4" fill="#EA580C" />
+                <circle cx="310" cy="72" r="4" fill="#78716C" />
+                <text x="10" y="34" fontFamily="var(--font-mono)" fontSize="11" fill="#C2410C">{t("leaks.one.chartOrganic")}</text>
+                <text x="304" y="60" textAnchor="end" fontFamily="var(--font-mono)" fontSize="11" fill="#57534E">{t("leaks.one.chartAds")}</text>
+              </svg>
+            </div>
+            <div>
+              <p className="ab-leak__label">{t("leaks.one.tag")}</p>
+              <h3>{t("leaks.one.title")}</h3>
+              <ul className="ab-points">
+                {points.map((p) => (
+                  <li key={p}>{p}</li>
+                ))}
+              </ul>
+            </div>
+          </article>
 
-          <div className="ab-leaks__grid">
-            {/* Leak 1: search traffic */}
-            <article className="ab-leak">
-              <div className="ab-leak__visual">
-                <span className="ab-leak__tag">{t("leaks.illustration")}</span>
-                <svg className="ab-chart" viewBox="0 0 320 168" preserveAspectRatio="none" role="img" aria-label={t("leaks.one.chartAlt")}>
-                  <line x1="0" y1="160" x2="320" y2="160" stroke="#E7E5E4" strokeWidth="1" />
-                  <line x1="0" y1="110" x2="320" y2="110" stroke="#F0EFEE" strokeWidth="1" />
-                  <line x1="0" y1="60" x2="320" y2="60" stroke="#F0EFEE" strokeWidth="1" />
-                  <path d="M10 142 L60 134 L110 124 L160 110 L210 98 L260 86 L310 72 L310 160 L10 160 Z" fill="#78716C" fillOpacity="0.08" />
-                  <path d="M10 142 L60 134 L110 124 L160 110 L210 98 L260 86 L310 72" fill="none" stroke="#78716C" strokeWidth="2" strokeDasharray="5 4" vectorEffect="non-scaling-stroke" />
-                  <path d="M10 44 L60 50 L110 58 L160 72 L210 86 L260 104 L310 122" fill="none" stroke="#EA580C" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
-                  <circle cx="310" cy="122" r="4" fill="#EA580C" />
-                  <circle cx="310" cy="72" r="4" fill="#78716C" />
-                  <text x="10" y="34" fontFamily="var(--font-mono)" fontSize="11" fill="#C2410C">{t("leaks.one.chartOrganic")}</text>
-                  <text x="304" y="60" textAnchor="end" fontFamily="var(--font-mono)" fontSize="11" fill="#57534E">{t("leaks.one.chartAds")}</text>
-                </svg>
+          {/* Leak 2: visitors who never buy (client data) */}
+          <article className="ab-leak">
+            <div className="ab-leak__visual">
+              <span className="ab-leak__tag ab-leak__tag--data">{t("leaks.clientData")}</span>
+              <p className="ab-figure">
+                <strong>25</strong>
+                <span>{t("leaks.two.figure")}</span>
+              </p>
+              <div className="ab-dots" role="img" aria-label={t("leaks.two.dotsAlt")}>
+                {Array.from({ length: 100 }, (_, i) => (
+                  <span key={i} className={BUYERS.has(i) ? "is-buyer" : undefined} />
+                ))}
               </div>
-              <div>
-                <p className="ab-leak__label">{t("leaks.one.tag")}</p>
-                <h3>{t("leaks.one.title")}</h3>
-                <ul className="ab-points">
-                  {points.map((p) => (
-                    <li key={p}>{p}</li>
-                  ))}
-                </ul>
-              </div>
-            </article>
+              <p className="ab-micro">{t("leaks.two.legend")}</p>
+            </div>
+            <div>
+              <p className="ab-leak__label">{t("leaks.two.tag")}</p>
+              <h3>{t("leaks.two.title")}</h3>
+              <p className="ab-leak__text">{t("leaks.two.text")}</p>
+            </div>
+          </article>
 
-            {/* Leak 2: visitors who never buy (client data) */}
-            <article className="ab-leak">
-              <div className="ab-leak__visual">
-                <span className="ab-leak__tag ab-leak__tag--data">{t("leaks.clientData")}</span>
-                <p className="ab-figure">
-                  <strong>25</strong>
-                  <span>{t("leaks.two.figure")}</span>
-                </p>
-                <div className="ab-dots" role="img" aria-label={t("leaks.two.dotsAlt")}>
-                  {Array.from({ length: 100 }, (_, i) => (
-                    <span key={i} className={BUYERS.has(i) ? "is-buyer" : undefined} />
-                  ))}
-                </div>
-                <p className="ab-micro">{t("leaks.two.legend")}</p>
-              </div>
-              <div>
-                <p className="ab-leak__label">{t("leaks.two.tag")}</p>
-                <h3>{t("leaks.two.title")}</h3>
-                <p className="ab-leak__text">{t("leaks.two.text")}</p>
-              </div>
-            </article>
-
-            {/* Leak 3: hours without value */}
-            <article className="ab-leak">
-              <div className="ab-leak__visual">
-                <span className="ab-leak__tag">{t("leaks.illustration")}</span>
-                <p className="ab-micro">{t("leaks.three.week")}</p>
-                <div className="ab-week" role="img" aria-label={t("leaks.three.weekAlt")}>
-                  {WEEK.map((row, i) => (
-                    <div className="ab-week__row" key={days[i]}>
-                      <span className="ab-week__day">{days[i]}</span>
-                      <div className="ab-week__bar">
-                        {row.map(([kind, w], j) => (
-                          <span key={j} className={kind === "v" ? "ab-v" : "ab-w"} style={{ flex: w }} />
-                        ))}
-                      </div>
+          {/* Leak 3: hours without value */}
+          <article className="ab-leak">
+            <div className="ab-leak__visual">
+              <span className="ab-leak__tag">{t("leaks.illustration")}</span>
+              <p className="ab-micro">{t("leaks.three.week")}</p>
+              <div className="ab-week" role="img" aria-label={t("leaks.three.weekAlt")}>
+                {WEEK.map((row, i) => (
+                  <div className="ab-week__row" key={days[i]}>
+                    <span className="ab-week__day">{days[i]}</span>
+                    <div className="ab-week__bar">
+                      {row.map(([kind, w], j) => (
+                        <span key={j} className={kind === "v" ? "ab-v" : "ab-w"} style={{ flex: w }} />
+                      ))}
                     </div>
-                  ))}
-                </div>
-                <ul className="ab-legend">
-                  <li><i className="ab-v" />{t("leaks.three.value")}</li>
-                  <li><i className="ab-w" />{t("leaks.three.waste")}</li>
-                </ul>
+                  </div>
+                ))}
               </div>
-              <div>
-                <p className="ab-leak__label">{t("leaks.three.tag")}</p>
-                <h3>{t("leaks.three.title")}</h3>
-                <p className="ab-leak__text">{t("leaks.three.text")}</p>
-              </div>
-            </article>
-          </div>
+              <ul className="ab-legend">
+                <li><i className="ab-v" />{t("leaks.three.value")}</li>
+                <li><i className="ab-w" />{t("leaks.three.waste")}</li>
+              </ul>
+            </div>
+            <div>
+              <p className="ab-leak__label">{t("leaks.three.tag")}</p>
+              <h3>{t("leaks.three.title")}</h3>
+              <p className="ab-leak__text">{t("leaks.three.text")}</p>
+            </div>
+          </article>
         </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------------- Scan band ---------------- */
+
+export async function ScanBand({ locale }: { locale: string }) {
+  const t = await getTranslations({ locale, namespace: "home" });
+  return (
+    <section className="ab-band" aria-labelledby="band-title">
+      <div className="ab-wrap ab-band__inner">
+        <div>
+          <h2 id="band-title">{t("scanBand.title")}</h2>
+          <p>{t.rich("scanBand.text", { n })}</p>
+        </div>
+        <Link href="/assessment" className="ab-btn ab-btn--primary">
+          {t("cta.primary")}
+          <Arrow />
+        </Link>
       </div>
     </section>
   );
@@ -225,50 +256,12 @@ export async function Engine({ locale }: { locale: string }) {
   );
 }
 
-/* ---------------- Clients ---------------- */
-
-type Client = { flag: string; sector: string; status: string; title: string; text: string; metric?: string; metricLabel?: string };
-
-export async function Clients({ locale }: { locale: string }) {
-  const t = await getTranslations({ locale, namespace: "home.clients" });
-  const items = t.raw("items") as Client[];
-  return (
-    <section id="clients" className="ab-section" aria-labelledby="clients-title">
-      <div className="ab-wrap">
-        <p className="ab-eyebrow">{t("label")}</p>
-        <h2 id="clients-title" className="ab-h2">{t("title")}</h2>
-        <p className="ab-lead">{t("intro")}</p>
-        <div className="ab-clients">
-          {items.map((c) => (
-            <article className="ab-client" key={c.title}>
-              <div className="ab-client__top">
-                <p className="ab-client__sector">
-                  <span aria-hidden="true">{c.flag}</span> {c.sector}
-                </p>
-                <span className="ab-client__status">{c.status}</span>
-              </div>
-              <h3>{c.title}</h3>
-              {c.metric && (
-                <p className="ab-client__metric">
-                  <strong>{c.metric}</strong>
-                  <span>{c.metricLabel}</span>
-                </p>
-              )}
-              <p className="ab-client__text">{c.text}</p>
-            </article>
-          ))}
-        </div>
-        <p className="ab-note">{t("note")}</p>
-      </div>
-    </section>
-  );
-}
-
 /* ---------------- Working together ---------------- */
 
 export async function Working({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.working" });
-  const steps = t.raw("steps") as Array<{ when: string; title: string; text: string; accent?: boolean }>;
+  const cta = await getTranslations({ locale, namespace: "home.cta" });
+  const steps = t.raw("steps") as Array<{ when: string; title: string; text: string }>;
   return (
     <section className="ab-section ab-section--white" aria-labelledby="working-title">
       <div className="ab-wrap">
@@ -276,17 +269,22 @@ export async function Working({ locale }: { locale: string }) {
         <h2 id="working-title" className="ab-h2">{t("title")}</h2>
         <ol className="ab-timeline">
           {steps.map((s) => (
-            <li key={s.title} className={s.accent ? "is-exit" : undefined}>
+            <li key={s.title}>
               <p className="ab-timeline__when">{s.when}</p>
               <h3>{s.title}</h3>
               <p className="ab-timeline__text">{s.text}</p>
             </li>
           ))}
         </ol>
-        <p className="ab-price">
-          <strong>{t("price")}</strong>
-          <span>{t("priceNote")}</span>
-        </p>
+        <div className="ab-price">
+          <p>
+            <strong>{t("price")}</strong>
+            <span>{t("priceNote")}</span>
+          </p>
+          <Link href="/assessment" className="ab-btn ab-btn--primary">
+            {cta("primary")}
+          </Link>
+        </div>
       </div>
     </section>
   );
@@ -355,7 +353,7 @@ export async function FinalCta({ locale }: { locale: string }) {
         <div className="ab-cta">
           <div className="ab-cta__text">
             <h2 id="cta-title" className="ab-h2">{t("title")}</h2>
-            <p className="ab-cta__body">{t("text")}</p>
+            <p className="ab-cta__body">{t.rich("text", { n })}</p>
           </div>
           <div className="ab-cta__btns">
             <Link href="/assessment" className="ab-btn ab-btn--primary">
@@ -369,5 +367,19 @@ export async function FinalCta({ locale }: { locale: string }) {
         </div>
       </div>
     </section>
+  );
+}
+
+/* ---------------- Mobile scan button ---------------- */
+
+/** Sticks to the bottom of the screen while the content after the hero is in view. Mobile only. */
+export async function StickyScanButton({ locale }: { locale: string }) {
+  const t = await getTranslations({ locale, namespace: "home.cta" });
+  return (
+    <div className="ab-sticky">
+      <Link href="/assessment" className="ab-btn ab-btn--primary">
+        {t("primary")}
+      </Link>
+    </div>
   );
 }

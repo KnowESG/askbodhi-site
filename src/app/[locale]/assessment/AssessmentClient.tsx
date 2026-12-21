@@ -1,49 +1,52 @@
 "use client";
 
 import { useState, useEffect, useCallback, useRef } from 'react';
-import { AnimatePresence } from 'framer-motion';
+import { AnimatePresence, MotionConfig } from 'framer-motion';
+import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { STEPS } from '@/data/assessment-steps';
-import type { Answers, ScanResult, CompetitorResult, PageSpeedResult, AiVisibilityResult, SubmitStatus } from '@/types/assessment';
+import type { Answers, ScanResult, PageSpeedResult, SubmitStatus } from '@/types/assessment';
 import { STEP_KEY_MAP, computeScore, computeDimensions } from '@/components/assessment/scoring';
-import { LogoSvg } from '@/components/assessment/AssessmentUI';
+import { isEmailAddress, isWebsite } from '@/components/assessment/website';
+import LogoMark from '@/components/LogoMark';
 import { IntroStep } from '@/components/assessment/IntroStep';
 import { FieldsStep, ChoiceStep, TextStep } from '@/components/assessment/FormSteps';
 import { ScanStep } from '@/components/assessment/ScanStep';
 import { CompetitorsStep } from '@/components/assessment/CompetitorsStep';
 import { ResultStep } from '@/components/assessment/ResultStep';
+import '@/components/assessment/assessment.css';
 
-/* ======================================================
-   AskBodhi AI Readiness Assessment v5 — Live Data
-   ====================================================== */
+const FAILED_SCAN: ScanResult = {
+  domainRating: null, organicKeywords: null, monthlyTraffic: null, backlinks: null, source: 'fallback',
+};
 
-export default function AssessmentClient() {
+/** The free scan: website first, then the questions, then the report. */
+export default function AssessmentClient({ initialWebsite = '' }: { initialWebsite?: string }) {
+  const t = useTranslations('assessmentForm');
   const [current, setCurrent] = useState(0);
-  const [, setDirection] = useState(1);
-  const [answers, setAnswers] = useState<Answers>({});
+  const [answers, setAnswers] = useState<Answers>({ website: initialWebsite });
   const [scanResult, setScanResult] = useState<ScanResult | null>(null);
   const [scanPhase, setScanPhase] = useState<'scanning' | 'results'>('scanning');
-  const [competitors, setCompetitors] = useState<CompetitorResult[]>([]);
   const [pageSpeed, setPageSpeed] = useState<PageSpeedResult | null>(null);
-  const [aiVisibility, setAiVisibility] = useState<AiVisibilityResult | null>(null);
   const [submitStatus, setSubmitStatus] = useState<SubmitStatus>('sending');
   const submittedRef = useRef(false);
+  const scannedRef = useRef('');
   const autoAdvanceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const step = STEPS[current];
-  const totalSteps = STEPS.length;
-  const pct = current <= 0 ? 0 : current >= totalSteps - 1 ? 100 : Math.round((current / (totalSteps - 1)) * 100);
+  // The result is the outcome, not a step, so it is left out of the count.
+  const totalSteps = STEPS.length - 1;
+  const isResult = step.type === 'result';
+  const pct = isResult ? 100 : Math.round(((current + 1) / (totalSteps + 1)) * 100);
 
   // Navigate
   const goNext = useCallback(() => {
     if (current >= STEPS.length - 1) return;
-    setDirection(1);
     setCurrent((c) => c + 1);
   }, [current]);
 
   const goBack = useCallback(() => {
     if (current <= 0) return;
-    setDirection(-1);
     setCurrent((c) => c - 1);
   }, [current]);
 
@@ -67,7 +70,8 @@ export default function AssessmentClient() {
     for (const f of step.fields) {
       const items = f.row || (f.single ? [f.single] : []);
       for (const r of items) {
-        if (r.required && !answers[r.id]) return false;
+        if (r.required && !answers[r.id]?.trim()) return false;
+        if (r.type === 'email' && !isEmailAddress(answers[r.id])) return false;
       }
     }
     return true;
@@ -82,7 +86,8 @@ export default function AssessmentClient() {
   const answerKey = step.num ? (STEP_KEY_MAP[step.num] || step.num) : '';
 
   const canAdvance =
-    step.type === 'intro' || step.type === 'scan' ||
+    (step.type === 'intro' && isWebsite(answers.website || '')) ||
+    (step.type === 'scan' && scanPhase === 'results') ||
     step.type === 'competitors_ai' || step.type === 'result' ||
     (step.type === 'choice' && !!answers[answerKey]) ||
     (step.type === 'fields' && fieldsComplete()) ||
@@ -91,11 +96,14 @@ export default function AssessmentClient() {
   // Keyboard shortcuts
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === 'Enter' && !e.shiftKey) {
         const target = e.target as HTMLElement;
-        if (target.tagName === 'TEXTAREA' && !e.metaKey && !e.ctrlKey) return;
+        // Buttons, links and the intro form handle Enter themselves.
+        if (target.closest('button, a, form')) return;
+        if (target.tagName === 'TEXTAREA') return;
         if (target.closest('.ac-group')) return;
-        if (step.type === 'intro' || (canAdvance && step.type !== 'scan' && step.type !== 'result')) {
+        if (canAdvance && step.type !== 'result') {
           e.preventDefault();
           goNext();
         }
@@ -110,53 +118,37 @@ export default function AssessmentClient() {
     return () => window.removeEventListener('keydown', handler);
   }, [step, canAdvance, goNext, selectOption]);
 
-  // ── Real scan effect — calls /api/scan with Ahrefs + PageSpeed + Perplexity ──
+  // Measure the website once. Going back and forth must not start a second scan:
+  // the API allows one per visitor every five minutes.
+  const website = answers.website || '';
+  const company = answers.company || '';
   useEffect(() => {
-    if (step.type !== 'scan') return;
+    if (step.type !== 'scan' || scannedRef.current === website) return;
+    scannedRef.current = website;
     const runScan = async () => {
       setScanPhase('scanning');
-      const website = answers.website || '';
-      if (!website) {
-        setScanResult({ domainRating: 0, organicKeywords: 0, monthlyTraffic: 0, backlinks: 0, source: 'fallback' });
-        setScanPhase('results');
-        await new Promise((r) => setTimeout(r, 2000));
-        goNext();
-        return;
-      }
+      let result = FAILED_SCAN;
+      let speed: PageSpeedResult | null = null;
       try {
         const res = await fetch('/api/scan', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ domain: website, companyName: answers.company || '' }),
+          body: JSON.stringify({ domain: website, companyName: company }),
         });
         const data = await res.json();
-        if (data.error) {
-          setScanResult({ domainRating: 0, organicKeywords: 0, monthlyTraffic: 0, backlinks: 0, source: 'fallback' });
-        } else {
-          setScanResult({
-            domainRating: data.ahrefs?.domainRating ?? 0,
-            organicKeywords: data.ahrefs?.organicKeywords ?? 0,
-            monthlyTraffic: data.ahrefs?.monthlyTraffic ?? 0,
-            backlinks: data.ahrefs?.backlinks ?? 0,
-            source: 'live',
-          });
-          if (data.competitors?.length) {
-            setCompetitors(data.competitors.map((c: { domain: string; dr: number; commonKeywords: number }) => ({
-              domain: c.domain, dr: c.dr, commonKeywords: c.commonKeywords, checked: true,
-            })));
-          }
-          setPageSpeed(data.pageSpeed ?? null);
-          setAiVisibility(data.aiVisibility ?? null);
+        if (!data.error && (data.ahrefs || data.pageSpeed)) {
+          result = { ...FAILED_SCAN, ...data.ahrefs, source: 'live' };
+          speed = data.pageSpeed ?? null;
         }
       } catch {
-        setScanResult({ domainRating: 0, organicKeywords: 0, monthlyTraffic: 0, backlinks: 0, source: 'fallback' });
+        // Keep the failed result: the visitor sees that nothing was measured.
       }
+      setScanResult(result);
+      setPageSpeed(speed);
       setScanPhase('results');
-      await new Promise((r) => setTimeout(r, 2500));
-      goNext();
     };
     runScan();
-  }, [step, answers.website, answers.company, goNext]);
+  }, [step, website, company]);
 
   // Submit to API on result step. The visitor sees whether it arrived and can retry.
   const submitLead = useCallback(async () => {
@@ -184,34 +176,47 @@ export default function AssessmentClient() {
 
   const renderStep = () => {
     switch (step.type) {
-      case 'intro': return <IntroStep goNext={goNext} />;
+      case 'intro': return <IntroStep website={website} setWebsite={(val) => setAnswer('website', val)} goNext={goNext} />;
       case 'fields': return <FieldsStep {...formProps} />;
       case 'choice': return <ChoiceStep {...formProps} />;
       case 'text': return <TextStep {...formProps} />;
-      case 'scan': return <ScanStep scanPhase={scanPhase} scanResult={scanResult} pageSpeed={pageSpeed} aiVisibility={aiVisibility} />;
+      case 'scan': return <ScanStep scanPhase={scanPhase} scanResult={scanResult} pageSpeed={pageSpeed} goNext={goNext} goBack={goBack} />;
       case 'competitors_ai': return <CompetitorsStep answers={answers} setAnswer={setAnswer} goNext={goNext} goBack={goBack} />;
-      case 'result': return <ResultStep score={computeScore(answers)} dimensions={computeDimensions(answers)} scanResult={scanResult} competitors={competitors} answers={answers} submitStatus={submitStatus} onRetry={submitLead} />;
+      case 'result': return <ResultStep dimensions={computeDimensions(answers)} scanResult={scanResult} pageSpeed={pageSpeed} answers={answers} submitStatus={submitStatus} onRetry={submitLead} />;
       default: return null;
     }
   };
 
   return (
-    <div style={{ minHeight: '100vh', background: 'var(--color-bg, #FAFAF9)', display: 'flex', flexDirection: 'column' }}>
-      <header style={{ position: 'sticky', top: 0, background: 'var(--color-white, #fff)', borderBottom: '1px solid var(--color-stone-100, #F5F5F4)', padding: '16px 24px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', zIndex: 100 }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-          <LogoSvg size={32} />
-          <div style={{ fontSize: 14, color: 'var(--color-stone-600, #57534E)', fontWeight: 500 }}>
-            <span style={{ fontWeight: 700, color: 'var(--color-charcoal, #1C1917)' }}>{current}</span> of {STEPS.length - 1}
+    <MotionConfig reducedMotion="user">
+      <div className="as-page">
+        <header className="as-header">
+          <div className="ab-wrap as-header__bar">
+            <Link href="/" className="ab-logo" aria-label={t('nav.home')}>
+              <LogoMark />
+              <span className="ab-logo__word">AskBodhi<span>.ai</span></span>
+            </Link>
+            <p className="as-count" aria-live="polite">
+              {isResult
+                ? t('done')
+                : t.rich('counter', {
+                    current: current + 1,
+                    total: totalSteps,
+                    n: (chunks) => <span className="ab-mono">{chunks}</span>,
+                  })}
+            </p>
+            <Link href="/" className="as-close" aria-label={t('nav.close')}>
+              <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 4l12 12M16 4L4 16" stroke="currentColor" strokeWidth="2" />
+              </svg>
+            </Link>
           </div>
-        </div>
-        <Link href="/"><button style={{ background: 'none', border: 'none', fontSize: 20, color: 'var(--color-stone-400, #A8A29E)', cursor: 'pointer', padding: '4px 8px' }} title="Close">&times;</button></Link>
-      </header>
-      <div style={{ position: 'relative', height: 3, background: 'var(--color-stone-100, #F5F5F4)', overflow: 'hidden' }}>
-        <div style={{ height: '100%', width: `${pct}%`, background: 'linear-gradient(90deg, var(--color-teal, #0F766E), var(--color-teal-bright, #14B8A6))', transition: 'width 0.3s ease-out' }} />
+          <div className="as-progress" aria-hidden="true"><span style={{ width: `${pct}%` }} /></div>
+        </header>
+        <main id="main" className="ab-wrap as-main">
+          <AnimatePresence mode="wait">{renderStep()}</AnimatePresence>
+        </main>
       </div>
-      <div style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '40px 24px', overflowY: 'auto' }}>
-        <AnimatePresence mode="wait">{renderStep()}</AnimatePresence>
-      </div>
-    </div>
+    </MotionConfig>
   );
 }

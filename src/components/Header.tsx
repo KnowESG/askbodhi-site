@@ -66,6 +66,9 @@ export default function Header() {
           <Link href="/assessment" className="ab-header__cta" onClick={() => setOpen(false)}>
             {t("cta")}
           </Link>
+          <Link href="/contact" className="ab-mobile__contact" onClick={() => setOpen(false)}>
+            {t("contact")}
+          </Link>
         </div>
       )}
     </header>

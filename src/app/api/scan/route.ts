@@ -20,11 +20,12 @@ const domainCache = new Map<string, { data: ScanResponse; ts: number }>();
 const CACHE_TTL_MS = 24 * 60 * 60 * 1000; // 24 hours
 
 // ─── Types ─────────────────────────────────────────────────────
+/** null means the lookup failed. Never report that as 0. */
 interface AhrefsMetrics {
-  domainRating: number;
-  organicKeywords: number;
-  monthlyTraffic: number;
-  backlinks: number;
+  domainRating: number | null;
+  organicKeywords: number | null;
+  monthlyTraffic: number | null;
+  backlinks: number | null;
 }
 
 interface AhrefsCompetitor {
@@ -134,24 +135,24 @@ async function fetchAhrefs(domain: string): Promise<{
       ),
     ]);
 
-    let domainRating = 0;
+    let domainRating: number | null = null;
     if (drRes.status === 'fulfilled' && drRes.value.ok) {
       const drData = await drRes.value.json();
-      domainRating = drData.domain_rating?.domain_rating ?? 0;
+      domainRating = drData.domain_rating?.domain_rating ?? null;
     }
 
-    let organicKeywords = 0;
-    let monthlyTraffic = 0;
+    let organicKeywords: number | null = null;
+    let monthlyTraffic: number | null = null;
     if (metricsRes.status === 'fulfilled' && metricsRes.value.ok) {
       const mData = await metricsRes.value.json();
-      organicKeywords = mData.metrics?.org_keywords ?? 0;
-      monthlyTraffic = Math.round(mData.metrics?.org_traffic ?? 0);
+      organicKeywords = mData.metrics?.org_keywords ?? null;
+      monthlyTraffic = typeof mData.metrics?.org_traffic === 'number' ? Math.round(mData.metrics.org_traffic) : null;
     }
 
-    let backlinks = 0;
+    let backlinks: number | null = null;
     if (blRes.status === 'fulfilled' && blRes.value.ok) {
       const blData = await blRes.value.json();
-      backlinks = blData.metrics?.live ?? 0;
+      backlinks = blData.metrics?.live ?? null;
     }
 
     const competitors: AhrefsCompetitor[] = [];

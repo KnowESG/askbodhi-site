@@ -10,7 +10,7 @@
     },
     "assessment": {
       "title": "Gratis scan: waar lekt uw bedrijf geld?",
-      "description": "Twaalf vragen, ongeveer tien minuten. U ziet waar de grootste verspilling zit in zoeken, AI-vindbaarheid en bedrijfsvoering, en wat u eerst aanpakt."
+      "description": "In 14 stappen, ongeveer 10 minuten, ziet u waar de grootste verspilling zit in zoeken, AI-vindbaarheid en bedrijfsvoering, en wat u eerst aanpakt."
     },
     "privacy": {
       "title": "Privacyverklaring",
@@ -34,7 +34,8 @@
     "cta": "Doe de gratis scan",
     "menu": "Menu openen of sluiten",
     "home": "AskBodhi.ai, naar de homepage",
-    "languageLabel": "Taal"
+    "languageLabel": "Taal",
+    "contact": "Plan een kennismaking"
   },
   "home": {
     "hero": {
@@ -144,50 +145,9 @@
     },
     "clients": {
       "label": "Voor wie we werken",
-      "title": "Een handvol bedrijven tegelijk. Dit zijn ze.",
-      "intro": "Van tapijtgalerie tot financieel adviseur, lokaal en landelijk. Verschillende sectoren, steeds hetzelfde patroon.",
-      "note": "Klanten worden alleen bij naam genoemd met hun toestemming. Cijfers: AskBodhi-analyses, 2026.",
-      "items": [
-        {
-          "flag": "🇳🇱",
-          "sector": "Oosterse tapijten · 3 galeries",
-          "status": "Lopend",
-          "title": "Gevonden worden in Amstelveen, Hilversum en Groningen",
-          "text": "Lokale vindbaarheid per vestiging, in Google en in AI-assistenten. Content rond wat kopers zoeken voordat ze een galerie binnenlopen."
-        },
-        {
-          "flag": "🇳🇱",
-          "sector": "Wijnwebwinkel · Amsterdam",
-          "status": "Lopend",
-          "title": "Landelijk vindbaar met een gecureerd assortiment",
-          "text": "Een kleine, scherpe collectie Europese wijn. We bouwen de vindbaarheid op waar grote webwinkels niet op letten."
-        },
-        {
-          "flag": "🇳🇱",
-          "sector": "Uitgeverij- en drukkerijgroep",
-          "status": "Tweede opdracht",
-          "title": "Van plateau naar groei over meerdere merken",
-          "text": "Eerdere opdracht: structuur, content en betaald zoeken in samenhang. Nu loopt een tweede traject.",
-          "metric": "13K",
-          "metricLabel": "organische klikken in de eerdere opdracht"
-        },
-        {
-          "flag": "🇳🇱",
-          "sector": "Financieel adviseur · 't Gooi",
-          "status": "Lopend",
-          "title": "Nieuwe website in drie maanden",
-          "text": "Server-side gebouwd, lokale pagina's voor zes plaatsen, en een AFM-toets op elke pagina voordat die live gaat."
-        },
-        {
-          "flag": "🇮🇳",
-          "sector": "EximPe · internationale betalingen",
-          "status": "Eerdere opdracht",
-          "title": "Veel verkeer, bijna geen kopers",
-          "text": "Zo'n 13.000 bezoeken per maand op informatieve blogs, los van wat het bedrijf verkoopt. We hebben de blog geherstructureerd en de interne links naar de commerciële pagina's hersteld.",
-          "metric": "~13K",
-          "metricLabel": "bezoeken per maand, vrijwel zonder koopintentie"
-        }
-      ]
+      "title": "Een handvol bedrijven tegelijk.",
+      "intro": "Van uitgeverij tot financieel adviseur, lokaal en internationaal. Verschillende sectoren, steeds hetzelfde patroon.",
+      "note": "Klanten worden alleen bij naam genoemd met hun toestemming. Cijfers: AskBodhi-analyses, 2026."
     },
     "working": {
       "label": "Zo werken we samen",
@@ -206,8 +166,7 @@
         {
           "when": "Maand 3",
           "title": "Evaluatie",
-          "text": "We bespreken de resultaten. Niet tevreden? Schriftelijk opzeggen en we stoppen. Zo staat het in het contract.",
-          "accent": true
+          "text": "We bespreken de resultaten. Niet tevreden? Schriftelijk opzeggen en we stoppen. Zo staat het in het contract."
         },
         {
           "when": "Vanaf maand 7",
@@ -271,9 +230,13 @@
     },
     "cta": {
       "title": "Waar lekt uw bedrijf geld?",
-      "text": "Twaalf vragen, ongeveer tien minuten. U ziet waar de grootste verspilling zit en wat u als eerste aanpakt. Gratis, en zonder verkoopgesprek achteraf.",
+      "text": "<n>14</n> stappen, ongeveer <n>10</n> minuten. U ziet waar de grootste verspilling zit en wat u als eerste aanpakt. Gratis, en zonder verkoopgesprek achteraf.",
       "primary": "Doe de gratis scan",
       "secondary": "Plan een kennismaking"
+    },
+    "scanBand": {
+      "title": "Welk lek kost u het meest?",
+      "text": "<n>14</n> stappen, ongeveer <n>10</n> minuten. Gratis."
     }
   },
   "footer": {
@@ -377,24 +340,28 @@
   },
   "assessmentForm": {
     "intro": {
-      "heading": "Hoe AI-klaar is uw bedrijf?",
-      "description": "Ontvang een live digitale analyse — wij scannen uw website, benchmarken concurrenten en scoren uw gereedheid over 5 dimensies.",
-      "meta": {
-        "time": "5 minuten",
-        "privacy": "Uw data blijft privé",
-        "report": "Rapport met score"
-      },
-      "cta": "Start de analyse →"
+      "heading": "Waar lekt uw bedrijf geld?",
+      "description": "<n>14</n> stappen, ongeveer <n>10</n> minuten. Gratis.",
+      "websiteLabel": "Uw website",
+      "websitePlaceholder": "uwbedrijf.nl",
+      "websiteError": "Vul een geldig webadres in, bijvoorbeeld uwbedrijf.nl.",
+      "points": [
+        "U ziet waar de grootste verspilling zit",
+        "U weet wat u als eerste aanpakt",
+        "Zonder verkoopgesprek achteraf"
+      ],
+      "cta": "Start de scan"
     },
     "nav": {
-      "back": "← Terug",
-      "continue": "Volgende →",
-      "questionPrefix": "Vraag"
+      "back": "Terug",
+      "continue": "Volgende",
+      "close": "Scan sluiten",
+      "home": "AskBodhi.ai, naar de homepage"
     },
     "steps": {
       "q01": {
         "title": "Laten we beginnen met u",
-        "hint": "We gebruiken dit om uw AI-gereedheidsrapport te verzenden.",
+        "hint": "We gebruiken dit om uw scanrapport te versturen.",
         "fields": {
           "name": {
             "label": "Uw naam",
@@ -416,12 +383,8 @@
       },
       "q02": {
         "title": "Over uw bedrijf",
-        "hint": "De website-URL is het belangrijkste veld — deze activeert onze live-analyse.",
+        "hint": "Hiermee vergelijken we u met de juiste bedrijven.",
         "fields": {
-          "website": {
-            "label": "Bedrijfswebsite",
-            "placeholder": "https://uwbedrijf.nl"
-          },
           "industry": {
             "label": "Branche / sector",
             "placeholder": "Begin te typen..."
@@ -518,28 +481,24 @@
       }
     },
     "scan": {
-      "scanning": "Uw digitale aanwezigheid wordt geanalyseerd...",
-      "complete": "Analyse voltooid",
+      "scanning": "We bekijken uw website",
+      "wait": "Dit duurt meestal minder dan een halve minuut.",
+      "complete": "Dit hebben we gemeten",
       "lines": [
-        "Ahrefs API bevragen voor domeinmetrics...",
-        "Domeinwaarde en backlinkprofiel ophalen...",
-        "Organisch zoekwoordlandschap in kaart brengen...",
-        "Google PageSpeed-analyse uitvoeren...",
-        "AI-zoekmachine-zichtbaarheid controleren...",
-        "Organische concurrenten identificeren..."
+        "Zoekwoorden in Google ophalen",
+        "Bezoekers uit Google schatten",
+        "Links naar uw website tellen",
+        "Snelheid op mobiel meten"
       ],
       "metrics": {
         "domainRating": "Domeinwaarde",
-        "organicKeywords": "Organische zoekwoorden",
-        "monthlyTraffic": "Maandelijks verkeer",
-        "liveBacklinks": "Actieve backlinks",
-        "pageSpeed": "PageSpeed (Mobiel)",
-        "aiVisibility": "AI-zichtbaarheid"
+        "organicKeywords": "Zoekwoorden in Google",
+        "monthlyTraffic": "Bezoekers uit Google per maand (schatting)",
+        "liveBacklinks": "Links naar uw website",
+        "pageSpeed": "Mobiele snelheid"
       },
-      "aiVisible": "Zichtbaar",
-      "aiNotFound": "Niet gevonden",
-      "dataSource": "Live data uit Ahrefs, Google PageSpeed & Perplexity",
-      "fallback": "Domein geregistreerd voor analyse. Uw volledige rapport bevat live metrics."
+      "dataSource": "Bronnen: Ahrefs en Google PageSpeed",
+      "fallback": "De meting is nu niet gelukt. Ga gerust verder, wij kijken uw website later zelf na."
     },
     "competitors": {
       "heading": "Wie zijn uw concurrenten?",
@@ -548,19 +507,17 @@
       "note": "Optioneel — we identificeren concurrenten ook automatisch in uw rapport."
     },
     "result": {
-      "heading": "Uw AI-gereedheidsscore",
       "nextHeading": "Wat er nu gebeurt",
       "nextIntro": "Ons team voert een volledige analyse uit op <strong>{domain}</strong> inclusief:",
       "nextItems": [
         "Domeinautoriteit & backlinkprofiel",
         "Zoekwoordlandschap & ranking-hiaten",
-        "Traffic architecture breakdown",
+        "Welk verkeer omzet oplevert",
         "AI-zichtbaarheid & citatieaudit",
         "Geprioriteerd actieplan"
       ],
-      "dimensionsHeading": "Gescoorde dimensies",
-      "cta": "Uw assessment is vastgelegd. Ons team neemt binnenkort contact met u op over het gedetailleerde AI-gereedheidsrapport.",
-      "ctaButton": "Ontvang uw volledige rapport →",
+      "cta": "Uw antwoorden zijn bij ons binnen. We nemen contact met u op over uw scanrapport.",
+      "ctaButton": "Plan een kennismaking",
       "submitError": "Uw antwoorden zijn niet bij ons aangekomen. Probeer het opnieuw of mail naar info@askbodhi.ai.",
       "submitRetry": "Opnieuw versturen"
     },
@@ -570,6 +527,35 @@
       "technicalFoundation": "Technische basis",
       "contentStrategy": "Contentstrategie",
       "competitivePosition": "Concurrentiepositie"
-    }
+    },
+    "counter": "Stap <n>{current}</n> van <n>{total}</n>",
+    "done": "Uw resultaat"
+  },
+  "scanForm": {
+    "label": "Uw website",
+    "placeholder": "uwbedrijf.nl",
+    "submit": "Doe de gratis scan"
+  },
+  "report": {
+    "aria": "Voorbeeld van een scanrapport",
+    "for": "Scanrapport voor",
+    "domain": "uwbedrijf.nl",
+    "example": "Voorbeeld",
+    "heading": "Dit lek pakt u eerst aan",
+    "biggest": "Grootste lek",
+    "basis": "Scores op basis van uw antwoorden",
+    "measured": "Gemeten op uw website",
+    "keywords": "Zoekwoorden in Google",
+    "visits": "Bezoekers uit Google per maand (schatting)",
+    "speed": "Mobiele snelheid",
+    "loadTime": "Laadtijd op mobiel",
+    "notMeasured": "niet gemeten",
+    "seconds": "{value} s"
+  },
+  "notFound": {
+    "title": "Deze pagina bestaat niet (meer)",
+    "text": "Misschien is het adres veranderd of zit er een tikfout in. Vanaf de homepage vindt u alles terug.",
+    "home": "Naar de homepage",
+    "scan": "Doe de gratis scan"
   }
 }

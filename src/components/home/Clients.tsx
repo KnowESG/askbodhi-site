@@ -17,49 +17,20 @@ export async function Clients({ locale }: { locale: string }) {
           {data.cards.map((c) => (
             <article className="ab-cl" key={c.title}>
               <div className="ab-cl__top">
-                {c.platform ? (
-                  <span className="ab-cl__platform">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={`/platforms/${c.platform.id}.svg`} alt="" width={16} height={16} />
-                    {c.platform.name}
-                  </span>
-                ) : (
-                  <span className="ab-cl__sector">
-                    {c.flag && <span aria-hidden="true">{c.flag} </span>}
-                    {c.sector}
-                  </span>
-                )}
-                <span className="ab-cl__status">{c.status}</span>
-              </div>
-              {c.platform && (
                 <p className="ab-cl__sector">
-                  {c.flag && <span aria-hidden="true">{c.flag} </span>}
+                  <span aria-hidden="true">{c.flag} </span>
                   {c.sector}
                 </p>
-              )}
-              <h3>{c.title}</h3>
-              <p className="ab-cl__text">{c.text}</p>
-
-              {c.entries && (
-                <ul className="ab-cl__entries">
-                  {c.entries.map((e) => (
-                    <li key={e.sector}>
-                      <span className="ab-cl__entry-sector">
-                        <span aria-hidden="true">{e.flag} </span>
-                        {e.sector}
-                      </span>
-                      <span className="ab-cl__entry-text">{e.text}</span>
-                    </li>
-                  ))}
-                </ul>
-              )}
-
+                <span className="ab-cl__status">{c.status}</span>
+              </div>
               {c.highlight && (
                 <p className="ab-cl__highlight">
                   <strong>{c.highlight.value}</strong>
                   <span>{c.highlight.label}</span>
                 </p>
               )}
+              <h3>{c.title}</h3>
+              <p className="ab-cl__text">{c.text}</p>
 
               {c.open && (
                 <p className="ab-cl__open">

@@ -10,7 +10,7 @@
     },
     "assessment": {
       "title": "Free scan: where is your company leaking money?",
-      "description": "Twelve questions, about ten minutes. See where the biggest waste sits in search, AI visibility and operations, and what to tackle first."
+      "description": "In 14 steps, about 10 minutes, see where the biggest waste sits in search, AI visibility and operations, and what to tackle first."
     },
     "privacy": {
       "title": "Privacy statement",
@@ -34,7 +34,8 @@
     "cta": "Take the free scan",
     "menu": "Open or close menu",
     "home": "AskBodhi.ai, go to the homepage",
-    "languageLabel": "Language"
+    "languageLabel": "Language",
+    "contact": "Book an intro call"
   },
   "home": {
     "hero": {
@@ -144,50 +145,9 @@
     },
     "clients": {
       "label": "Who we work for",
-      "title": "A handful of companies at a time. These are they.",
-      "intro": "From a rug gallery to a financial adviser, local and national. Different sectors, the same pattern every time.",
-      "note": "Clients are named only with their consent. Figures: AskBodhi diagnostics, 2026.",
-      "items": [
-        {
-          "flag": "🇳🇱",
-          "sector": "Oriental rugs · 3 galleries",
-          "status": "Ongoing",
-          "title": "Found in Amstelveen, Hilversum and Groningen",
-          "text": "Local findability per gallery, in Google and in AI assistants. Content around what buyers search before they walk into a gallery."
-        },
-        {
-          "flag": "🇳🇱",
-          "sector": "Wine webshop · Amsterdam",
-          "status": "Ongoing",
-          "title": "Nationally findable with a curated range",
-          "text": "A small, sharp collection of European wine. We build findability where the big webshops aren't looking."
-        },
-        {
-          "flag": "🇳🇱",
-          "sector": "Publishing and print group",
-          "status": "Second engagement",
-          "title": "From plateau to growth across several brands",
-          "text": "Earlier engagement: structure, content and paid search working together. A second engagement is now running.",
-          "metric": "13K",
-          "metricLabel": "organic clicks in the earlier engagement"
-        },
-        {
-          "flag": "🇳🇱",
-          "sector": "Financial adviser · 't Gooi",
-          "status": "Ongoing",
-          "title": "A new website in three months",
-          "text": "Built server-side, local pages for six towns, and an AFM check on every page before it goes live."
-        },
-        {
-          "flag": "🇮🇳",
-          "sector": "EximPe · cross-border payments",
-          "status": "Earlier engagement",
-          "title": "Lots of traffic, almost no buyers",
-          "text": "Around 13,000 visits a month on informational blogs, disconnected from what the business sells. We restructured the blog and rebuilt internal links toward the commercial pages.",
-          "metric": "~13K",
-          "metricLabel": "visits a month, almost no buying intent"
-        }
-      ]
+      "title": "A handful of companies at a time.",
+      "intro": "From a publisher to a financial adviser, local and international. Different sectors, the same pattern every time.",
+      "note": "Clients are named only with their consent. Figures: AskBodhi diagnostics, 2026."
     },
     "working": {
       "label": "Working together",
@@ -206,8 +166,7 @@
         {
           "when": "Month 3",
           "title": "Review",
-          "text": "We go through the results. Not happy? Give written notice and we stop. It's in the contract.",
-          "accent": true
+          "text": "We go through the results. Not happy? Give written notice and we stop. It's in the contract."
         },
         {
           "when": "Month 7 onwards",
@@ -271,9 +230,13 @@
     },
     "cta": {
       "title": "Where is your company leaking money?",
-      "text": "Twelve questions, about ten minutes. You see where the biggest waste sits and what to tackle first. Free, and no sales call afterwards.",
+      "text": "<n>14</n> steps, about <n>10</n> minutes. You see where the biggest waste sits and what to tackle first. Free, and no sales call afterwards.",
       "primary": "Take the free scan",
       "secondary": "Book an intro call"
+    },
+    "scanBand": {
+      "title": "Which leak costs you the most?",
+      "text": "<n>14</n> steps, about <n>10</n> minutes. Free."
     }
   },
   "footer": {
@@ -377,24 +340,28 @@
   },
   "assessmentForm": {
     "intro": {
-      "heading": "How AI-ready is your company?",
-      "description": "Get a live digital analysis—we'll scan your site, benchmark competitors, and score your readiness across 5 dimensions.",
-      "meta": {
-        "time": "5 minutes",
-        "privacy": "Data stays private",
-        "report": "Scored report"
-      },
-      "cta": "Start the Assessment →"
+      "heading": "Where is your company leaking money?",
+      "description": "<n>14</n> steps, about <n>10</n> minutes. Free.",
+      "websiteLabel": "Your website",
+      "websitePlaceholder": "yourcompany.com",
+      "websiteError": "Enter a valid web address, for example yourcompany.com.",
+      "points": [
+        "You see where the biggest waste sits",
+        "You know what to tackle first",
+        "No sales call afterwards"
+      ],
+      "cta": "Start the scan"
     },
     "nav": {
-      "back": "← Back",
-      "continue": "Continue →",
-      "questionPrefix": "Question"
+      "back": "Back",
+      "continue": "Next",
+      "close": "Close the scan",
+      "home": "AskBodhi.ai, go to the homepage"
     },
     "steps": {
       "q01": {
         "title": "Let's start with you",
-        "hint": "We'll use this to send your AI Readiness Report.",
+        "hint": "We'll use this to send your scan report.",
         "fields": {
           "name": {
             "label": "Your name",
@@ -416,12 +383,8 @@
       },
       "q02": {
         "title": "About your company",
-        "hint": "Your website URL is the most important field — it triggers our live analysis.",
+        "hint": "This lets us compare you with the right companies.",
         "fields": {
-          "website": {
-            "label": "Company website",
-            "placeholder": "https://yourcompany.com"
-          },
           "industry": {
             "label": "Industry / sector",
             "placeholder": "Start typing..."
@@ -518,28 +481,24 @@
       }
     },
     "scan": {
-      "scanning": "Analyzing your digital presence...",
-      "complete": "Analysis complete",
+      "scanning": "Looking at your website",
+      "wait": "This usually takes less than half a minute.",
+      "complete": "This is what we measured",
       "lines": [
-        "Querying Ahrefs API for domain metrics...",
-        "Fetching domain rating and backlink profile...",
-        "Mapping organic keyword landscape...",
-        "Running Google PageSpeed analysis...",
-        "Checking AI search engine visibility...",
-        "Identifying organic competitors..."
+        "Looking up your keywords in Google",
+        "Estimating visitors from Google",
+        "Counting links to your website",
+        "Measuring mobile speed"
       ],
       "metrics": {
-        "domainRating": "Domain Rating",
-        "organicKeywords": "Organic Keywords",
-        "monthlyTraffic": "Monthly Traffic",
-        "liveBacklinks": "Live Backlinks",
-        "pageSpeed": "PageSpeed (Mobile)",
-        "aiVisibility": "AI Visibility"
+        "domainRating": "Domain rating",
+        "organicKeywords": "Keywords in Google",
+        "monthlyTraffic": "Visitors from Google per month (estimate)",
+        "liveBacklinks": "Links to your website",
+        "pageSpeed": "Mobile speed"
       },
-      "aiVisible": "Visible",
-      "aiNotFound": "Not found",
-      "dataSource": "Data sourced live from Ahrefs, Google PageSpeed & Perplexity",
-      "fallback": "Domain registered for analysis. Your full report will include live metrics."
+      "dataSource": "Sources: Ahrefs and Google PageSpeed",
+      "fallback": "The measurement didn't work this time. Please carry on, we'll check your website ourselves later."
     },
     "competitors": {
       "heading": "Who are your competitors?",
@@ -548,7 +507,6 @@
       "note": "Optional — we'll also identify competitors automatically in your report."
     },
     "result": {
-      "heading": "Your AI Readiness Score",
       "nextHeading": "What happens next",
       "nextIntro": "Our team will run a full analysis on <strong>{domain}</strong> including:",
       "nextItems": [
@@ -558,9 +516,8 @@
         "AI visibility & citation audit",
         "Prioritised action plan"
       ],
-      "dimensionsHeading": "Scored Dimensions",
-      "cta": "We've captured your assessment. Our team will shortly get in touch regarding the detailed AI readiness report.",
-      "ctaButton": "Get Your Full Report →",
+      "cta": "We've received your answers. We'll be in touch about your scan report.",
+      "ctaButton": "Book an intro call",
       "submitError": "Your answers didn't reach us. Please try again or email info@askbodhi.ai.",
       "submitRetry": "Send again"
     },
@@ -570,6 +527,35 @@
       "technicalFoundation": "Technical Foundation",
       "contentStrategy": "Content Strategy",
       "competitivePosition": "Competitive Position"
-    }
+    },
+    "counter": "Step <n>{current}</n> of <n>{total}</n>",
+    "done": "Your result"
+  },
+  "scanForm": {
+    "label": "Your website",
+    "placeholder": "yourcompany.com",
+    "submit": "Take the free scan"
+  },
+  "report": {
+    "aria": "Example of a scan report",
+    "for": "Scan report for",
+    "domain": "yourcompany.com",
+    "example": "Example",
+    "heading": "Fix this leak first",
+    "biggest": "Biggest leak",
+    "basis": "Scores based on your answers",
+    "measured": "Measured on your website",
+    "keywords": "Keywords in Google",
+    "visits": "Visitors from Google per month (estimate)",
+    "speed": "Mobile speed",
+    "loadTime": "Mobile load time",
+    "notMeasured": "not measured",
+    "seconds": "{value} s"
+  },
+  "notFound": {
+    "title": "This page doesn't exist (any more)",
+    "text": "The address may have changed, or there may be a typo in it. You can find everything from the homepage.",
+    "home": "Go to the homepage",
+    "scan": "Take the free scan"
   }
 }

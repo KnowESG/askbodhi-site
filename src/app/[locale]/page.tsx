@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { Hero, Approach, Engine, Working, NotUs, Faq, FinalCta } from "@/components/home/HomeSections";
+import {
+  Hero, Leaks, ScanBand, Approach, Engine, Working, NotUs, Faq, FinalCta, StickyScanButton,
+} from "@/components/home/HomeSections";
 import { Clients } from "@/components/home/Clients";
 import { FaqJsonLd, WebPageJsonLd } from "@/components/JsonLd";
 import { absoluteUrl, pageMetadata } from "@/lib/seo";
@@ -28,13 +30,18 @@ export default async function Home({ params }: Props) {
       <Header />
       <main id="main" className="flex-1">
         <Hero locale={locale} />
-        <Approach locale={locale} />
-        <Engine locale={locale} />
-        <Clients locale={locale} />
-        <Working locale={locale} />
-        <NotUs locale={locale} />
-        <Faq locale={locale} />
-        <FinalCta locale={locale} />
+        <div className="ab-after-hero">
+          <Leaks locale={locale} />
+          <ScanBand locale={locale} />
+          <Approach locale={locale} />
+          <Engine locale={locale} />
+          <Clients locale={locale} />
+          <Working locale={locale} />
+          <NotUs locale={locale} />
+          <Faq locale={locale} />
+          <FinalCta locale={locale} />
+          <StickyScanButton locale={locale} />
+        </div>
       </main>
       <Footer />
     </>

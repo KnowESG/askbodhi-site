@@ -42,11 +42,11 @@ export async function POST(request: Request) {
   const scan = body.scanResult;
   if (scan?.source === "live") {
     fields.push({
-      label: "Ahrefs (zeros can mean the lookup failed)",
+      label: "Ahrefs",
       value:
-        `DR ${cleanText(scan.domainRating)}, ` +
-        `${cleanText(scan.organicKeywords)} keywords, ` +
-        `${cleanText(scan.monthlyTraffic)} visits a month`,
+        `DR ${cleanText(scan.domainRating) || "unknown"}, ` +
+        `${cleanText(scan.organicKeywords) || "unknown"} keywords, ` +
+        `${cleanText(scan.monthlyTraffic) || "unknown"} visits a month`,
     });
   } else {
     fields.push({ label: "Website scan", value: "failed, no data" });

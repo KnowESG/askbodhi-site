@@ -6,7 +6,11 @@ export function GET() {
   return ogImage({
     a: "Groeien zonder",
     b: "verspilling.",
-    sub: "AI-first groeipartner voor het mkb: SEO, GEO en AI",
-    leaks: ["01 Zoekverkeer", "02 Conversie", "03 Bedrijfsvoering"],
+    sub: "Doe de gratis scan en zie waar uw bedrijf geld lekt.",
+    report: {
+      for: "Scanrapport voor", domain: "uwbedrijf.nl", example: "Voorbeeld",
+      heading: "Dit lek pakt u eerst aan", biggest: "Grootste lek",
+      rows: [["Technische basis", 25], ["AI-gereedheid", 30], ["Zoekzichtbaarheid", 50]],
+    },
   });
 }

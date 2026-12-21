@@ -114,14 +114,13 @@ export const STEPS: Step[] = [
     ],
   },
 
-  // Q2: Website + details (with autocomplete fields)
+  // Q2: Sector and market. The website is asked on the intro screen.
   {
     type: 'fields',
     num: '02',
     title: '',
     hint: '',
     fields: [
-      { single: { id: 'website', label: '', placeholder: '', type: 'url', required: true } },
       {
         row: [
           { id: 'industry', label: '', placeholder: '', required: true },

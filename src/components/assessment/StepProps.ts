@@ -1,5 +1,4 @@
-import type { Answers, ScanResult, CompetitorResult, DimensionScore, PageSpeedResult, AiVisibilityResult, SubmitStatus } from '@/types/assessment';
-import type { Step } from '@/types/assessment';
+import type { Answers, ScanResult, DimensionScore, PageSpeedResult, SubmitStatus, Step } from '@/types/assessment';
 
 export interface BaseStepProps {
   step: Step;
@@ -18,22 +17,15 @@ export interface ChoiceStepProps extends BaseStepProps {
 export interface ScanStepProps {
   scanPhase: 'scanning' | 'results';
   scanResult: ScanResult | null;
-  pageSpeed?: PageSpeedResult | null;
-  aiVisibility?: AiVisibilityResult | null;
-}
-
-export interface CompetitorsStepProps extends BaseStepProps {
-  competitors: CompetitorResult[];
-  setCompetitors: React.Dispatch<React.SetStateAction<CompetitorResult[]>>;
-  competitorText: string;
-  setCompetitorText: (val: string) => void;
+  pageSpeed: PageSpeedResult | null;
+  goNext: () => void;
+  goBack: () => void;
 }
 
 export interface ResultStepProps {
-  score: number;
   dimensions: DimensionScore[];
   scanResult: ScanResult | null;
-  competitors: CompetitorResult[];
+  pageSpeed: PageSpeedResult | null;
   answers: Answers;
   submitStatus: SubmitStatus;
   onRetry: () => void;
