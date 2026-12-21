@@ -6,11 +6,16 @@ export const dynamic = 'force-dynamic';
 
 export default async function AssessmentPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ locale: string }>;
+  searchParams: Promise<{ site?: string | string[] }>;
 }) {
   noStore();
   const { locale } = await params;
   setRequestLocale(locale);
-  return <AssessmentClient />;
+  // Filled in by the website field on the homepage.
+  const { site } = await searchParams;
+  const initialWebsite = typeof site === 'string' ? site.slice(0, 200) : '';
+  return <AssessmentClient initialWebsite={initialWebsite} />;
 }

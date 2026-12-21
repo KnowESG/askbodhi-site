@@ -1,0 +1,37 @@
+/* Scan report card: used as the homepage example and as the real scan result. */
+.sr {
+  background: var(--color-white); border: 1px solid var(--color-stone-200); border-radius: 16px;
+  padding: 28px; box-shadow: 0 18px 40px -22px rgba(28, 25, 23, 0.28); box-sizing: border-box; width: 100%; min-width: 0;
+}
+.sr p, .sr dl, .sr dd { margin: 0; }
+.sr__top { display: flex; align-items: center; gap: 10px; }
+.sr__top p { font-size: 15px; color: var(--color-stone-600); min-width: 0; overflow-wrap: anywhere; }
+.sr__top strong { color: var(--color-charcoal); font-weight: 600; }
+.sr__top svg { flex: none; }
+.sr__example {
+  margin-left: auto; flex: none; border: 1px solid var(--color-stone-400); border-radius: 999px;
+  padding: 2px 10px; font-size: 13px; font-weight: 600; color: var(--color-stone-600);
+}
+.sr__title { font-family: var(--font-display); font-weight: 700; font-size: 28px; line-height: 1.2; color: var(--color-charcoal); margin: 14px 0 0; }
+.sr p.sr__basis { font-size: 14px; color: var(--color-stone-600); margin: 4px 0 14px; }
+.sr__scores { list-style: none; margin: 0; padding: 0; }
+.sr__scores li { padding: 13px 0; border-top: 1px solid var(--color-stone-200); }
+.sr__row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.sr__label { font-size: 16px; font-weight: 600; color: var(--color-charcoal); }
+.sr__tag { font-size: 13px; font-weight: 600; color: var(--color-ember-text); background: var(--color-ember-soft); border-radius: 6px; padding: 2px 8px; }
+.sr__value { margin-left: auto; font-family: var(--font-mono); font-weight: 500; font-size: 17px; color: var(--color-charcoal); }
+.sr__value small { font-size: 13px; color: var(--color-stone-600); }
+.sr__bar { height: 8px; border-radius: 4px; background: var(--color-stone-200); margin-top: 8px; overflow: hidden; }
+.sr__bar span { display: block; height: 100%; border-radius: 4px; background: var(--color-stone-500); }
+.is-biggest .sr__value { color: var(--color-ember-text); }
+.is-biggest .sr__bar span { background: var(--color-ember); }
+.sr__measured { border-top: 1px solid var(--color-stone-200); padding-top: 14px; }
+.sr__measured > p { font-size: 14px; color: var(--color-stone-600); }
+.sr__measured dl { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.sr__measured dl > div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.sr__measured dt { font-size: 15px; color: var(--color-stone-700); }
+.sr__measured dd { font-family: var(--font-mono); font-size: 15px; font-weight: 500; color: var(--color-charcoal); text-align: right; }
+@media (max-width: 760px) {
+  .sr { padding: 20px; }
+  .sr__title { font-size: 24px; }
+}

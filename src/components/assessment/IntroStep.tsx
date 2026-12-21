@@ -1,41 +1,61 @@
 "use client";
 
+import { useState, type FormEvent } from 'react';
 import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
-import { fadeUp, LogoSvg } from './AssessmentUI';
+import ExampleReport from '@/components/ExampleReport';
+import { fadeUp } from './AssessmentUI';
+import { isWebsite } from './website';
 
-export function IntroStep({ goNext }: { goNext: () => void }) {
-  const t = useTranslations('assessmentForm');
+interface Props {
+  website: string;
+  setWebsite: (value: string) => void;
+  goNext: () => void;
+}
+
+export function IntroStep({ website, setWebsite, goNext }: Props) {
+  const t = useTranslations('assessmentForm.intro');
+  const [showError, setShowError] = useState(false);
+  const invalid = showError && !isWebsite(website);
+
+  const submit = (e: FormEvent) => {
+    e.preventDefault();
+    if (isWebsite(website)) goNext();
+    else setShowError(true);
+  };
 
   return (
-    <motion.div key="intro" {...fadeUp} style={{ textAlign: 'center', maxWidth: 500, margin: '0 auto' }}>
-      <div style={{ width: 64, height: 64, margin: '0 auto 32px', background: 'var(--color-teal-pale, #F0FDFA)', borderRadius: 12, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-        <LogoSvg size={40} />
+    <motion.div key="intro" {...fadeUp} className="as-intro">
+      <div>
+        <h1>{t('heading')}</h1>
+        <p className="as-intro__lead">
+          {t.rich('description', { n: (chunks) => <span className="ab-mono">{chunks}</span> })}
+        </p>
+        <form onSubmit={submit} noValidate>
+          <label className="as-label" htmlFor="website">{t('websiteLabel')}</label>
+          <input
+            className="as-input" id="website" type="text" inputMode="url" autoComplete="url" autoCapitalize="none"
+            spellCheck={false} placeholder={t('websitePlaceholder')} value={website}
+            onChange={(e) => setWebsite(e.target.value)}
+            aria-invalid={invalid} aria-describedby={invalid ? 'website-error' : undefined}
+          />
+          {invalid && <p className="as-error" id="website-error" role="alert">{t('websiteError')}</p>}
+          <button type="submit" className="ab-btn ab-btn--primary as-start">{t('cta')}</button>
+        </form>
+        <ul className="as-checks">
+          {(t.raw('points') as string[]).map((point) => (
+            <li key={point}>
+              <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 10.5l4 4 8-9" fill="none" stroke="#0F766E" strokeWidth="2.2" />
+              </svg>
+              {point}
+            </li>
+          ))}
+        </ul>
       </div>
-      <h1 style={{ marginBottom: 12, fontSize: 32, fontWeight: 600, color: 'var(--color-charcoal, #1C1917)', fontFamily: "var(--font-display, 'Lora', serif)", lineHeight: 1.2 }}>
-        {t('intro.heading')}
-      </h1>
-      <p style={{ fontSize: 16, color: 'var(--color-stone-600, #57534E)', lineHeight: 1.6, marginBottom: 28 }}>
-        {t('intro.description')}
-      </p>
-      <div style={{ display: 'flex', justifyContent: 'center', gap: 24, marginBottom: 32, flexWrap: 'wrap' }}>
-        {[
-          { icon: '⏱️', text: t('intro.meta.time') },
-          { icon: '🔒', text: t('intro.meta.privacy') },
-          { icon: '📊', text: t('intro.meta.report') },
-        ].map((item) => (
-          <div key={item.text} style={{ fontSize: 12, color: 'var(--color-stone-400, #A8A29E)', display: 'flex', alignItems: 'center', gap: 6 }}>
-            <span>{item.icon}</span><span>{item.text}</span>
-          </div>
-        ))}
+      <div className="as-intro__report">
+        <ExampleReport />
       </div>
-      <motion.button
-        whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}
-        onClick={goNext}
-        style={{ padding: '12px 32px', background: 'var(--color-teal, #0F766E)', color: '#fff', border: 'none', borderRadius: 8, fontSize: 15, fontWeight: 600, cursor: 'pointer' }}
-      >
-        {t('intro.cta')}
-      </motion.button>
     </motion.div>
   );
 }

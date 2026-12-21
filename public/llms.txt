@@ -12,6 +12,6 @@ Key facts:
 ## Pages
 - [Homepage (Dutch)](https://askbodhi.ai/nl): Groeien zonder verspilling. Approach, Bodhi Engine, clients, FAQ
 - [Homepage (English)](https://askbodhi.ai/en): Grow without the waste. Approach, Bodhi Engine, clients, FAQ
-- [Free scan](https://askbodhi.ai/nl/assessment): twelve questions on search, AI visibility and operations
+- [Free scan](https://askbodhi.ai/nl/assessment): 14 short steps on search, AI visibility and operations
 - [Intro call](https://askbodhi.ai/nl/contact)
 - [Company details](https://askbodhi.ai/nl/colofon): 64 B.V., KvK 42104155, VAT NL869749481B01

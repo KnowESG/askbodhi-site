@@ -76,11 +76,12 @@ export type Step =
   | CompetitorsAiStep
   | ResultStep;
 
+/** null means the lookup failed. Show that as "not measured", never as 0. */
 export interface ScanResult {
-  domainRating: number;
-  organicKeywords: number;
-  monthlyTraffic: number;
-  backlinks?: number;
+  domainRating: number | null;
+  organicKeywords: number | null;
+  monthlyTraffic: number | null;
+  backlinks: number | null;
   source?: 'live' | 'cached' | 'fallback' | 'pending' | string;
 }
 
@@ -100,12 +101,7 @@ export interface AiVisibilityResult {
 
 export interface FullScanResponse {
   domain: string;
-  ahrefs: {
-    domainRating: number;
-    organicKeywords: number;
-    monthlyTraffic: number;
-    backlinks: number;
-  } | null;
+  ahrefs: Omit<ScanResult, 'source'> | null;
   competitors: Array<{ domain: string; dr: number; commonKeywords: number }>;
   pageSpeed: PageSpeedResult | null;
   aiVisibility: AiVisibilityResult | null;
