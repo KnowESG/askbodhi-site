@@ -1,6 +1,6 @@
 # AskBodhi
 
-> Get found in Google and ChatGPT. AskBodhi (askbodhi.ai) helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT, Perplexity and Google AI Overviews (SEO and GEO); an AI colleague of their own; and custom work: AI tools and integrations for their processes. A trade name of 64 B.V. in Hilversum, the Netherlands.
+> More customers and less manual work, with AI built for your business. AskBodhi (askbodhi.ai) helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT, Perplexity and Google AI Overviews (SEO and GEO); an AI colleague of their own; and custom work: AI tools and integrations for their processes. A trade name of 64 B.V. in Hilversum, the Netherlands.
 
 Key facts:
 - Market: small and mid-sized companies in the Netherlands, often without their own marketing or IT team. Website in Dutch and English.
@@ -12,8 +12,8 @@ Key facts:
 - Not offered: ad management, standalone audits, social media, logo design, one-off articles.
 
 ## Pages
-- [Homepage (Dutch)](https://askbodhi.ai/nl): Word gevonden in Google én ChatGPT.
-- [Homepage (English)](https://askbodhi.ai/en): Get found in Google and ChatGPT.
+- [Homepage (Dutch)](https://askbodhi.ai/nl): Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd.
+- [Homepage (English)](https://askbodhi.ai/en): More customers and less manual work, with AI built for your business.
 - [Free scan](https://askbodhi.ai/nl/assessment): free, about a minute; measures Google rankings, whether AI assistants name the company for five buyer questions, and mobile speed, with evidence per topic
 - [Book a call](https://askbodhi.ai/nl/contact)
 - [Company details](https://askbodhi.ai/nl/colofon): 64 B.V., KvK 42104155, VAT NL869749481B01

@@ -4,7 +4,7 @@ How the site is put together and the rules for changing it. The step-by-step rel
 
 ## What the site says
 
-**Headline:** "Word gevonden in Google én ChatGPT." / "Get found in Google and ChatGPT." Used in the hero, the homepage title, the share images (`src/app/og-*.png`), the company data (`src/components/JsonLd.tsx`) and `public/llms.txt`.
+**Headline:** "Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd." / "More customers and less manual work, with AI built for your business." Used in the hero, the share images (`src/app/og-*.png`), the company data (`src/components/JsonLd.tsx`) and `public/llms.txt`. The Google title keeps the search terms: "SEO, GEO en AI op maat voor het mkb". The scan field carries the findability promise.
 **Footer tagline only:** "Groei zonder verspilling." / "Grow without the waste."
 
 **Order of the offer:** findability in Google and AI (SEO, GEO, conversion, advice on ads) comes first. From month 7 the client's own AI colleague (technology: the Bodhi Engine). Custom process work follows once the client is found well. AskBodhi does not manage ads.

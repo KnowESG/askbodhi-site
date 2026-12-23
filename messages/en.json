@@ -1,8 +1,8 @@
 {
   "meta": {
     "home": {
-      "title": "Get found in Google and ChatGPT | AskBodhi",
-      "description": "Get found in Google and ChatGPT, an AI colleague of your own and custom work for your processes. For SMEs. Take the free scan."
+      "title": "SEO, GEO and custom AI for SMEs | AskBodhi",
+      "description": "Getting found in Google and ChatGPT, an AI colleague of your own and custom work for your processes. For SMEs. Take the free scan."
     },
     "contact": {
       "title": "Book a 30-minute call",
@@ -39,8 +39,8 @@
   },
   "home": {
     "hero": {
-      "title": "Get found in Google and ChatGPT.",
-      "sub": "We find where your business loses customers, money and time, and build what fixes it. What we build is yours.",
+      "title": "More customers and less manual work, with AI built for your business.",
+      "sub": "We make sure buyers find you in Google and ChatGPT. We build an AI colleague that takes work off your hands, and make custom tools. What we build is yours.",
       "trust": [
         "Based in Hilversum",
         "A handful of clients at a time",
@@ -484,7 +484,7 @@
     "formIntroOnly": "Send us a message. We reply with a proposed time."
   },
   "scanForm": {
-    "label": "Your website",
+    "label": "Start with the free scan: do buyers find you in Google and ChatGPT?",
     "placeholder": "yourcompany.com",
     "submit": "Scan my website",
     "hint": "Free. In about a minute you see where buyers miss you.",

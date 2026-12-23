@@ -21,7 +21,7 @@ function Script({ data }: { data: unknown }) {
 
 const copy = {
   nl: {
-    slogan: "Word gevonden in Google én ChatGPT.",
+    slogan: "Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd.",
     orgDescription:
       "AskBodhi helpt het Nederlandse mkb groeien met drie dingen: gevonden worden in Google en AI-assistenten zoals ChatGPT (SEO en GEO), een eigen AI-collega die het bedrijf zelf bezit, en maatwerk: AI en koppelingen voor de processen. Meestal begint het bij vindbaarheid; een AI-collega of maatwerk kan ook los.",
     serviceName: "Vindbaarheid, AI-collega en maatwerk",
@@ -44,7 +44,7 @@ const copy = {
     ],
   },
   en: {
-    slogan: "Get found in Google and ChatGPT.",
+    slogan: "More customers and less manual work, with AI built for your business.",
     orgDescription:
       "AskBodhi helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT (SEO and GEO), an AI colleague the company owns, and custom work: AI and integrations for its processes. It usually starts with findability; an AI colleague or custom work can also start on its own.",
     serviceName: "Findability, AI colleague and custom work",

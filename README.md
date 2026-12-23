@@ -1,6 +1,6 @@
 # AskBodhi
 
-**Get found in Google and ChatGPT.** *(Word gevonden in Google én ChatGPT.)*
+**More customers and less manual work, with AI built for your business.** *(Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd.)*
 
 Website of AskBodhi, an SEO and GEO growth partner for Dutch SMEs. Dutch is the default language; every page also exists in English.
 

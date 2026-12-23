@@ -35,12 +35,12 @@ export async function ogImage(copy: {
   a: string;
   b: string;
   sub: string;
-  report: { for: string; domain: string; example: string; heading: string; biggest: string; rows: Array<[label: string, value: number]> };
+  report: { for: string; domain: string; example: string; heading: string; biggest: string; rows: Array<[topic: string, evidence: string]> };
 }) {
   const { report } = copy;
   const display = `AskBodhi.ai${copy.a}${copy.b}${report.heading}`;
-  const body = [copy.sub, report.for, " ", report.domain, report.example, report.biggest, ...report.rows.map(([label]) => label)].join("");
-  const mono = "0123456789/";
+  const body = [copy.sub, report.for, " ", report.domain, report.example, report.biggest, ...report.rows.flat()].join("");
+  const mono = "0123456789/,.";
   const [lora, sans, geist] = await Promise.all([
     googleFont("Lora", 700, display),
     googleFont("Instrument Sans", 500, body),
@@ -85,20 +85,18 @@ export async function ogImage(copy: {
             <span style={{ fontSize: 18, border: "1px solid #A8A29E", borderRadius: 999, padding: "2px 12px" }}>{report.example}</span>
           </div>
           <div style={{ display: "flex", marginTop: 14, fontFamily: "Lora", fontSize: 35 }}>{report.heading}</div>
-          {report.rows.map(([label, value], i) => (
-            <div key={label} style={{ display: "flex", flexDirection: "column", marginTop: 24 }}>
-              <div style={{ display: "flex", alignItems: "center", fontSize: 22 }}>
-                <span style={{ whiteSpace: "nowrap" }}>{label}</span>
+          {/* Evidence per topic, like the real report: no scores. */}
+          {report.rows.map(([topic, evidence], i) => (
+            <div key={topic} style={{ display: "flex", flexDirection: "column", marginTop: 18, paddingTop: 16, borderTop: "1px solid #E7E5E4" }}>
+              <div style={{ display: "flex", alignItems: "center", fontSize: 22, fontWeight: 500 }}>
+                <span style={{ whiteSpace: "nowrap" }}>{topic}</span>
                 {i === 0 && (
                   <span style={{ marginLeft: 10, fontSize: 16, whiteSpace: "nowrap", color: "#C2410C", background: "#FFF7ED", borderRadius: 6, padding: "2px 8px" }}>
                     {report.biggest}
                   </span>
                 )}
-                <span style={{ marginLeft: "auto", fontFamily: "Geist Mono", color: i === 0 ? "#C2410C" : "#1C1917" }}>{`${value}/100`}</span>
               </div>
-              <div style={{ display: "flex", marginTop: 10, height: 12, borderRadius: 6, background: "#E7E5E4" }}>
-                <div style={{ width: `${value}%`, height: 12, borderRadius: 6, background: i === 0 ? "#EA580C" : "#78716C" }} />
-              </div>
+              <div style={{ display: "flex", marginTop: 6, fontSize: 19, color: "#44403C" }}>{evidence}</div>
             </div>
           ))}
         </div>

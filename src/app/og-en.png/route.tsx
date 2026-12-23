@@ -4,13 +4,13 @@ export const dynamic = "force-static";
 
 export function GET() {
   return ogImage({
-    a: "Get found in Google\nand ChatGPT.",
-    b: "",
-    sub: "See in about a minute where buyers miss you. Free.",
+    a: "More customers and\nless manual work,",
+    b: "with AI built for\nyour business.",
+    sub: "Free scan: do buyers find you in Google and ChatGPT?",
     report: {
       for: "Scan report for", domain: "yourcompany.com", example: "Example",
-      heading: "Fix this leak first", biggest: "Biggest leak",
-      rows: [["Search visibility", 25], ["Technical foundation", 40], ["Content strategy", 55]],
+      heading: "Where buyers miss you", biggest: "Tackle this first",
+      rows: [["Google", "Top 3: you 4 keywords, competitor 31"], ["AI answers", "Named in 0 of 5 questions"], ["Mobile website", "Loads in 4.8 seconds"]],
     },
   });
 }

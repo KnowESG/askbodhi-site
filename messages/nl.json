@@ -1,7 +1,7 @@
 {
   "meta": {
     "home": {
-      "title": "Word gevonden in Google én ChatGPT | AskBodhi",
+      "title": "SEO, GEO en AI op maat voor het mkb | AskBodhi",
       "description": "Gevonden worden in Google en ChatGPT, een eigen AI-collega en maatwerk voor uw processen. Voor het mkb. Doe de gratis scan."
     },
     "contact": {
@@ -39,8 +39,8 @@
   },
   "home": {
     "hero": {
-      "title": "Word gevonden in Google én ChatGPT.",
-      "sub": "Wij zoeken uit waar uw bedrijf klanten, geld en tijd verliest, en bouwen wat dat oplost. Wat we bouwen, is van u.",
+      "title": "Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd.",
+      "sub": "We zorgen dat kopers u vinden in Google en ChatGPT. We bouwen een AI-collega die werk overneemt, en maken tools op maat. Wat we bouwen, is van u.",
       "trust": [
         "Gevestigd in Hilversum",
         "Een handvol klanten tegelijk",
@@ -484,7 +484,7 @@
     "formIntroOnly": "Stuur ons een bericht. We reageren met een voorstel voor een moment."
   },
   "scanForm": {
-    "label": "Uw website",
+    "label": "Begin met de gratis scan: vinden kopers u in Google en ChatGPT?",
     "placeholder": "uwbedrijf.nl",
     "submit": "Scan mijn website",
     "hint": "Gratis. In ongeveer een minuut ziet u waar kopers u missen.",
