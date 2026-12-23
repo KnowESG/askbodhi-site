@@ -5,8 +5,8 @@ export const dynamic = "force-static";
 export function GET() {
   return ogImage({
     a: "Get found in Google\nand ChatGPT.",
-    b: "Grow without\nthe waste.",
-    sub: "Take the free scan and see where buyers miss you.",
+    b: "",
+    sub: "See in about a minute where buyers miss you. Free.",
     report: {
       for: "Scan report for", domain: "yourcompany.com", example: "Example",
       heading: "Fix this leak first", biggest: "Biggest leak",

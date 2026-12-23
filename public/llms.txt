@@ -1,6 +1,6 @@
 # AskBodhi
 
-> Get found in Google and ChatGPT. Grow without the waste. AskBodhi (askbodhi.ai) is an SEO and GEO growth partner for Dutch SMEs, a trade name of 64 B.V. in Hilversum, the Netherlands. It first makes sure a company gets found in Google and in AI assistants such as ChatGPT, Perplexity and Google AI Overviews. Once that works, it builds the company its own AI colleague, and custom work that takes manual tasks out of its processes.
+> Get found in Google and ChatGPT. AskBodhi (askbodhi.ai) is an SEO and GEO growth partner for Dutch SMEs, a trade name of 64 B.V. in Hilversum, the Netherlands. It first makes sure a company gets found in Google and in AI assistants such as ChatGPT, Perplexity and Google AI Overviews. Once that works, it builds the company its own AI colleague, and custom work that takes manual tasks out of its processes.
 
 Key facts:
 - Market: small and mid-sized companies in the Netherlands, often without their own marketing or IT team. Website in Dutch and English.
@@ -11,8 +11,8 @@ Key facts:
 - Not offered: ad management, standalone audits, social media, logo design, one-off articles.
 
 ## Pages
-- [Homepage (Dutch)](https://askbodhi.ai/nl): Word gevonden in Google én ChatGPT. Groei zonder verspilling.
-- [Homepage (English)](https://askbodhi.ai/en): Get found in Google and ChatGPT. Grow without the waste.
-- [Free scan](https://askbodhi.ai/nl/assessment): one screen; measures Google rankings, whether AI assistants name the company for five buyer questions, and mobile speed
+- [Homepage (Dutch)](https://askbodhi.ai/nl): Word gevonden in Google én ChatGPT.
+- [Homepage (English)](https://askbodhi.ai/en): Get found in Google and ChatGPT.
+- [Free scan](https://askbodhi.ai/nl/assessment): free, about a minute; measures Google rankings, whether AI assistants name the company for five buyer questions, and mobile speed, with evidence per topic
 - [Book a call](https://askbodhi.ai/nl/contact)
 - [Company details](https://askbodhi.ai/nl/colofon): 64 B.V., KvK 42104155, VAT NL869749481B01

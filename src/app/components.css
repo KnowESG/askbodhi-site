@@ -227,7 +227,7 @@
 }
 
 /* Contact page: calendar and WhatsApp above the form */
-.ab-contact-alt { display: flex; flex-wrap: wrap; gap: 12px; margin: -16px 0 32px; }
+.ab-contact-alt { display: flex; flex-wrap: wrap; gap: 12px; margin: -12px 0 32px; }
 .ab-contact-alt:empty { display: none; }
 
 /* Header with two buttons: keep every item on one line, drop the call button when space runs out */
@@ -246,3 +246,6 @@
 
 /* Numbers inside sentences: body font with even-width digits. The mono font gave "4.8" a full-width point ("4 . 8"). */
 .ab-num { font-family: inherit; font-variant-numeric: tabular-nums; }
+
+/* Contact page: calendar first, then the form */
+.ab-contact-intro { font-size: 17px; color: var(--color-stone-700); margin: 0 0 24px; }

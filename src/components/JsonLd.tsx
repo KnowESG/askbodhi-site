@@ -21,7 +21,7 @@ function Script({ data }: { data: unknown }) {
 
 const copy = {
   nl: {
-    slogan: "Word gevonden in Google én ChatGPT. Groei zonder verspilling.",
+    slogan: "Word gevonden in Google én ChatGPT.",
     orgDescription:
       "AskBodhi is een groeipartner in SEO en GEO voor het Nederlandse mkb. We zorgen dat een bedrijf gevonden wordt in Google en in AI-assistenten zoals ChatGPT. Staat dat fundament, dan bouwen we een eigen AI-collega die het bedrijf zelf bezit, en maatwerk dat handwerk uit de processen haalt.",
     serviceName: "Groeipartnerschap: vindbaarheid eerst",
@@ -44,7 +44,7 @@ const copy = {
     ],
   },
   en: {
-    slogan: "Get found in Google and ChatGPT. Grow without the waste.",
+    slogan: "Get found in Google and ChatGPT.",
     orgDescription:
       "AskBodhi is an SEO and GEO growth partner for Dutch SMEs. We make sure a company gets found in Google and in AI assistants such as ChatGPT. Once that foundation stands, we build an AI colleague the company owns, and custom work that takes manual tasks out of its processes.",
     serviceName: "Growth partnership: findability first",

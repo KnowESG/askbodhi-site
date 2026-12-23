@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL, LOCALES } from "@/lib/seo";
 
-const UPDATED = new Date("2026-10-08");
+const UPDATED = new Date("2026-12-24");
 
 const PAGES: Array<{ path: string; changeFrequency: "weekly" | "monthly" | "yearly"; priority: number }> = [
   { path: "", changeFrequency: "weekly", priority: 1 },

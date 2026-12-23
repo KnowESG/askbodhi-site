@@ -35,14 +35,6 @@ async function count(name: string, windowSeconds: number): Promise<number> {
   return entry.count;
 }
 
-/** Old scan: one per visitor per 5 minutes, and the daily limit. */
-export async function allowLegacyScan(ip: string): Promise<boolean> {
-  const id = visitorKey(ip);
-  if ((await count(`scan:recent:${id}`, 5 * 60)) > 1) return false;
-  const day = new Date().toISOString().slice(0, 10);
-  return (await count(`scan:day:${day}:${id}`, 2 * 24 * 60 * 60)) <= DAILY_LIMIT;
-}
-
 /**
  * One-screen scan, free part (reading the homepage, mobile speed). It starts while the
  * visitor types, so a few corrections must be possible: 8 starts per 10 minutes.

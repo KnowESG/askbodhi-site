@@ -10,7 +10,7 @@
     },
     "assessment": {
       "title": "Gratis scan: waar missen kopers u?",
-      "description": "Zie in ongeveer een minuut hoe u gevonden wordt in Google en in AI-antwoorden, en hoe snel uw site op mobiel is. Gratis."
+      "description": "Zie hoe u gevonden wordt in Google en in AI-antwoorden, en hoe snel uw site op mobiel is. Gratis, in ongeveer een minuut."
     },
     "privacy": {
       "title": "Privacyverklaring",
@@ -361,222 +361,12 @@
       "error": "Het versturen is niet gelukt. Probeer het opnieuw of mail naar info@askbodhi.ai."
     }
   },
-  "assessmentForm": {
-    "intro": {
-      "heading": "Waar lekt uw bedrijf geld?",
-      "description": "<n>14</n> stappen, ongeveer <n>10</n> minuten. Gratis.",
-      "websiteLabel": "Uw website",
-      "websitePlaceholder": "uwbedrijf.nl",
-      "websiteError": "Vul een geldig webadres in, bijvoorbeeld uwbedrijf.nl.",
-      "points": [
-        "U ziet waar de grootste verspilling zit",
-        "U weet wat u als eerste aanpakt",
-        "Zonder verkoopgesprek achteraf"
-      ],
-      "cta": "Start de scan"
-    },
-    "nav": {
-      "back": "Terug",
-      "continue": "Volgende",
-      "close": "Scan sluiten",
-      "home": "AskBodhi.ai, naar de homepage"
-    },
-    "steps": {
-      "q01": {
-        "title": "Laten we beginnen met u",
-        "hint": "We gebruiken dit om uw scanrapport te versturen.",
-        "fields": {
-          "name": {
-            "label": "Uw naam",
-            "placeholder": "Volledige naam"
-          },
-          "role": {
-            "label": "Uw functie",
-            "placeholder": "bijv. CEO, hoofd marketing"
-          },
-          "email": {
-            "label": "Zakelijk e-mailadres",
-            "placeholder": "u@bedrijf.nl"
-          },
-          "company": {
-            "label": "Bedrijfsnaam",
-            "placeholder": "Uw bedrijf"
-          }
-        }
-      },
-      "q02": {
-        "title": "Over uw bedrijf",
-        "hint": "Hiermee vergelijken we u met de juiste bedrijven.",
-        "fields": {
-          "industry": {
-            "label": "Branche / sector",
-            "placeholder": "Begin te typen..."
-          },
-          "country": {
-            "label": "Primaire markt",
-            "placeholder": "Begin te typen..."
-          }
-        }
-      },
-      "q03": {
-        "title": "Hoe groot is uw team?",
-        "options": {
-          "1-10": "1–10 medewerkers",
-          "11-50": "11–50 medewerkers",
-          "51-200": "51–200 medewerkers",
-          "200+": "200+ medewerkers"
-        }
-      },
-      "q04": {
-        "title": "Waar vinden de meeste klanten u vandaag?",
-        "options": {
-          "google": "Google-zoekopdrachten",
-          "paid": "Betaalde advertenties (Google, Meta, LinkedIn)",
-          "referral": "Aanbevelingen of mond-tot-mondreclame",
-          "social": "Social media",
-          "ai_search": "AI-zoekmachines (ChatGPT, Perplexity)",
-          "unsure": "Eerlijk gezegd weet ik het niet"
-        }
-      },
-      "q05": {
-        "title": "Weet u welk percentage van uw websiteverkeer daadwerkelijk omzet oplevert?",
-        "hint": "Dit is de vraag die de meeste bedrijven niet kunnen beantwoorden.",
-        "options": {
-          "yes": "Ja — we volgen dit nauwkeurig",
-          "roughly": "We hebben een globaal idee",
-          "no": "Nee — we meten verkeer maar niet de commerciële waarde"
-        }
-      },
-      "q06": {
-        "title": "Heeft u uw bedrijf al opgezocht in ChatGPT of Perplexity?",
-        "hint": "Probeer het nu als u het nog niet heeft gedaan. Het resultaat kan verrassend zijn.",
-        "options": {
-          "yes_cited": "Ja — en we worden gevonden/geciteerd",
-          "yes_not_cited": "Ja — maar we verschijnen niet",
-          "no": "Nee — nog niet gecontroleerd"
-        }
-      },
-      "q07": {
-        "title": "Maakt uw website gebruik van gestructureerde data (schema-markup)?",
-        "hint": "Schema helpt zowel Google als AI-zoekmachines uw content te begrijpen.",
-        "options": {
-          "yes_ext": "Ja, uitgebreid",
-          "some": "Gedeeltelijk — zoals basis Organization of breadcrumbs",
-          "unknown": "Weet ik niet",
-          "no": "Nee"
-        }
-      },
-      "q08": {
-        "title": "Hoe zou u het AI-gebruik binnen uw bedrijf beschrijven?",
-        "options": {
-          "none": "We zijn nog niet begonnen — AI is geen onderdeel van onze werkprocessen",
-          "experimenting": "Een paar medewerkers gebruiken ChatGPT of vergelijkbare tools ad hoc",
-          "some": "We hebben AI geïntegreerd in enkele specifieke workflows",
-          "embedded": "AI is geïntegreerd in meerdere bedrijfsfuncties"
-        }
-      },
-      "q09": {
-        "title": "Wat is uw grootste digitale groei-uitdaging?",
-        "hint": "Kies degene die u 's nachts wakker houdt.",
-        "options": {
-          "visibility": "Gevonden worden — we hebben meer zichtbaarheid nodig",
-          "conversion": "We krijgen verkeer maar het converteert niet",
-          "competitors": "Concurrenten scoren hoger en we weten niet waarom",
-          "ai_invisible": "We zijn onzichtbaar in AI-zoekresultaten",
-          "no_strategy": "Geen duidelijke digitale strategie",
-          "scaling": "We moeten opschalen wat werkt naar meer merken"
-        }
-      },
-      "q10": {
-        "title": "Als we één ding aan uw digitale aanwezigheid konden verbeteren in de komende 90 dagen — wat zou dat zijn?",
-        "hint": "Wees specifiek. We verwijzen hier direct naar in uw rapport.",
-        "placeholder": "bijv. \"Onze productpagina's in de top 3 van Google krijgen voor onze kerntermen\" of \"Verschijnen als iemand ChatGPT vraagt over onze branche\""
-      },
-      "q11": {
-        "title": "Nog één ding — hoe heeft u AskBodhi gevonden?",
-        "options": {
-          "google": "Google-zoekopdracht",
-          "ai": "AI-zoekmachine (ChatGPT, Perplexity)",
-          "referral": "Aanbeveling van iemand",
-          "linkedin": "LinkedIn",
-          "other": "Anders"
-        }
-      }
-    },
-    "scan": {
-      "scanning": "We bekijken uw website",
-      "wait": "Dit duurt meestal minder dan een halve minuut.",
-      "complete": "Dit hebben we gemeten",
-      "lines": [
-        "Zoekwoorden in Google ophalen",
-        "Bezoekers uit Google schatten",
-        "Links naar uw website tellen",
-        "Snelheid op mobiel meten"
-      ],
-      "metrics": {
-        "domainRating": "Domeinwaarde",
-        "organicKeywords": "Zoekwoorden in Google",
-        "monthlyTraffic": "Bezoekers uit Google per maand (schatting)",
-        "liveBacklinks": "Links naar uw website",
-        "pageSpeed": "Mobiele snelheid"
-      },
-      "dataSource": "Bronnen: Ahrefs en Google PageSpeed",
-      "fallback": "De meting is nu niet gelukt. Ga gerust verder, wij kijken uw website later zelf na."
-    },
-    "competitors": {
-      "heading": "Wie zijn uw concurrenten?",
-      "description": "Noem de bedrijven waarmee u concurreert in zoekresultaten. We nemen ze op in uw rapport.",
-      "placeholder": "bijv. concurrent1.nl, concurrent2.nl\nof bedrijfsnamen zoals \"Bedrijf A, Bedrijf B\"",
-      "note": "Optioneel — we identificeren concurrenten ook automatisch in uw rapport."
-    },
-    "result": {
-      "nextHeading": "De volgende stap: een gesprek van 30 minuten",
-      "nextIntro": "We lopen de uitkomst voor <strong>{domain}</strong> samen met u door:",
-      "nextItems": [
-        "Welk lek u nu het meeste kost",
-        "Wat u zelf kunt oppakken, en waar wij helpen",
-        "Of een samenwerking past. Zo niet, dan zeggen we dat eerlijk"
-      ],
-      "cta": "Uw antwoorden zijn bij ons binnen. We nemen contact met u op over uw scanrapport.",
-      "ctaButton": "Plan een gesprek van 30 min",
-      "submitError": "Uw antwoorden zijn niet bij ons aangekomen. Probeer het opnieuw of mail naar info@askbodhi.ai.",
-      "submitRetry": "Opnieuw versturen",
-      "whatsapp": "Stel een vraag via WhatsApp",
-      "whatsappMessage": "Hallo AskBodhi, ik heb net de scan gedaan voor {domain} en heb een vraag."
-    },
-    "dimensions": {
-      "searchVisibility": "Zoekzichtbaarheid",
-      "aiReadiness": "AI-gebruik",
-      "technicalFoundation": "Technische basis",
-      "contentStrategy": "Contentstrategie",
-      "competitivePosition": "Concurrentiepositie"
-    },
-    "counter": "Stap <n>{current}</n> van <n>{total}</n>",
-    "done": "Uw resultaat",
-    "privacyNote": "We gebruiken uw gegevens alleen voor uw scan en om die met u te bespreken. Lees onze <link>privacyverklaring</link>."
-  },
   "scanForm": {
     "label": "Uw website",
     "placeholder": "uwbedrijf.nl",
     "submit": "Scan mijn website",
     "hint": "Gratis. In ongeveer een minuut ziet u waar kopers u missen.",
     "call": "Of plan een gesprek van 30 minuten"
-  },
-  "report": {
-    "aria": "Voorbeeld van een scanrapport",
-    "for": "Scanrapport voor",
-    "domain": "uwbedrijf.nl",
-    "example": "Voorbeeld",
-    "heading": "Dit lek pakt u eerst aan",
-    "biggest": "Grootste lek",
-    "basis": "Scores op basis van uw antwoorden",
-    "measured": "Gemeten op uw website",
-    "keywords": "Zoekwoorden in Google",
-    "visits": "Bezoekers uit Google per maand (schatting)",
-    "speed": "Mobiele snelheid",
-    "loadTime": "Laadtijd op mobiel",
-    "notMeasured": "niet gemeten",
-    "seconds": "{value} s"
   },
   "notFound": {
     "title": "Deze pagina bestaat niet",
@@ -643,7 +433,7 @@
       "headingNone": "We vonden geen grote problemen",
       "headingWaiting": "We meten uw website",
       "waiting": "Dit duurt meestal ongeveer een minuut. Deze pagina werkt zichzelf bij.",
-      "private": "Alleen wie deze link heeft, kan dit resultaat openen. Bewaar hem gerust.",
+      "private": "Alleen wie deze link heeft, kan dit resultaat openen. U kunt de link gerust bewaren.",
       "leaksHeading": "De grootste problemen",
       "first": "Pak dit eerst aan",
       "notMeasured": "niet gemeten",
@@ -699,6 +489,10 @@
       },
       "headingNothing": "We konden uw website nu niet meten",
       "nothingText": "In het gesprek kijken we er zelf naar, en vertellen we wat we zien."
+    },
+    "nav": {
+      "home": "AskBodhi.ai, naar de homepage",
+      "close": "Scan sluiten"
     }
   }
 }

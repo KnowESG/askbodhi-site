@@ -4,13 +4,21 @@ How the site is put together and the rules for changing it. The step-by-step rel
 
 ## What the site says
 
-**Line:** "Word gevonden in Google én ChatGPT. Groei zonder verspilling." / "Get found in Google and ChatGPT. Grow without the waste."
-
-Use this line, word for word, wherever the site introduces itself: the hero, the homepage title, the footer, the share images (`src/app/og-*.png`), the company data (`src/components/JsonLd.tsx`) and `public/llms.txt`.
+**Headline:** "Word gevonden in Google én ChatGPT." / "Get found in Google and ChatGPT." Used in the hero, the homepage title, the share images (`src/app/og-*.png`), the company data (`src/components/JsonLd.tsx`) and `public/llms.txt`.
+**Footer tagline only:** "Groei zonder verspilling." / "Grow without the waste."
 
 **Order of the offer:** findability in Google and AI (SEO, GEO, conversion, advice on ads) comes first. From month 7 the client's own AI colleague (technology: the Bodhi Engine). Custom process work follows once the client is found well. AskBodhi does not manage ads.
 
-**Tone:** plain, direct, no jargon. Numbers only with a source and a date. Write Dutch first; the English says the same thing.
+**Writing rules (every string, both languages):**
+1. Formal "u", plain Dutch (about B1), sentences under 20 words.
+2. Headlines are plain statements, not slogans. At most one punchy headline per page.
+3. At most one "Geen …" sentence per section. Say what we do.
+4. The AI colleague is never "hij"/"he": "uw AI-collega", "die", "it".
+5. Every number has a verifiable source next to it, or it goes.
+6. One claim, one wording everywhere: scan free and "about a minute"; prices from €2,450 (months 1–6) and €1,950 (from month 7), excl. VAT, nine months, cancel in month 3, no automatic renewal; client figures "rounded, from Google Search Console, 2026".
+7. Say each idea once. 8. Delete dead copy. 9. Explain SEO and GEO the first time; "lek" only in the nav and one heading. 10. No em-dash chains, no exclamation marks.
+
+**Design:** lines and space instead of boxes, one dark band (results), labels at most three per page, monospace only for numbers, no people, screenshots, logos or case pages.
 
 ## Rules (the repo is public)
 
@@ -27,14 +35,12 @@ src/app/[locale]/              Pages: homepage, assessment (scan), contact, lega
 src/app/api/                   scan (measurements), assessment and contact (lead delivery)
 src/middleware.ts              Language redirects
 src/components/home/           HomeSections.tsx (all homepage sections), Clients.tsx
-src/components/assessment/     Steps of the free scan
 src/components/CallLink.tsx    "Book a call": calendar if configured, else the contact form
 src/components/WhatsAppLink.tsx  WhatsApp button, hidden until a number is configured
 src/lib/leads.ts               Lead email (Resend) plus stored copy (Upstash)
 src/lib/kv.ts                  Upstash client, also used for scan limits
 src/lib/events.ts              Conversion events for Vercel Web Analytics
 src/lib/source.ts              Referrer and campaign tags, sent along with a lead
-src/lib/flags.ts               ONE_SCREEN_SCAN: one-screen scan (on) or the old 14-step scan (off)
 src/lib/scan/                  One-screen scan: measurements, storage, limits, leaks
 src/components/scan/           One-screen scan form and the report page view
 src/app/[locale]/scan/[id]/    Report page: long random address, noindex, not in the sitemap

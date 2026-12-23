@@ -10,7 +10,7 @@
     },
     "assessment": {
       "title": "Free scan: where do buyers miss you?",
-      "description": "See in about a minute how you're found in Google and in AI answers, and how fast your site is on mobile. Free."
+      "description": "See how you're found in Google and in AI answers, and how fast your site is on mobile. Free, in about a minute."
     },
     "privacy": {
       "title": "Privacy statement",
@@ -361,222 +361,12 @@
       "error": "Sending didn't work. Please try again or email info@askbodhi.ai."
     }
   },
-  "assessmentForm": {
-    "intro": {
-      "heading": "Where is your company leaking money?",
-      "description": "<n>14</n> steps, about <n>10</n> minutes. Free.",
-      "websiteLabel": "Your website",
-      "websitePlaceholder": "yourcompany.com",
-      "websiteError": "Enter a valid web address, for example yourcompany.com.",
-      "points": [
-        "You see where the biggest waste sits",
-        "You know what to tackle first",
-        "No sales call afterwards"
-      ],
-      "cta": "Start the scan"
-    },
-    "nav": {
-      "back": "Back",
-      "continue": "Next",
-      "close": "Close the scan",
-      "home": "AskBodhi.ai, go to the homepage"
-    },
-    "steps": {
-      "q01": {
-        "title": "Let's start with you",
-        "hint": "We'll use this to send your scan report.",
-        "fields": {
-          "name": {
-            "label": "Your name",
-            "placeholder": "Full name"
-          },
-          "role": {
-            "label": "Your role",
-            "placeholder": "e.g. CEO, Head of Marketing"
-          },
-          "email": {
-            "label": "Work email",
-            "placeholder": "you@company.com"
-          },
-          "company": {
-            "label": "Company name",
-            "placeholder": "Your company"
-          }
-        }
-      },
-      "q02": {
-        "title": "About your company",
-        "hint": "This lets us compare you with the right companies.",
-        "fields": {
-          "industry": {
-            "label": "Industry / sector",
-            "placeholder": "Start typing..."
-          },
-          "country": {
-            "label": "Primary market",
-            "placeholder": "Start typing..."
-          }
-        }
-      },
-      "q03": {
-        "title": "How big is your team?",
-        "options": {
-          "1-10": "1–10 people",
-          "11-50": "11–50 people",
-          "51-200": "51–200 people",
-          "200+": "200+ people"
-        }
-      },
-      "q04": {
-        "title": "Where do most of your customers find you today?",
-        "options": {
-          "google": "Google search",
-          "paid": "Paid ads (Google, Meta, LinkedIn)",
-          "referral": "Referrals or word of mouth",
-          "social": "Social media",
-          "ai_search": "AI search (ChatGPT, Perplexity)",
-          "unsure": "Honestly, I'm not sure"
-        }
-      },
-      "q05": {
-        "title": "Do you know what percentage of your website traffic actually drives revenue?",
-        "hint": "This is the question most companies can't answer.",
-        "options": {
-          "yes": "Yes — we track this closely",
-          "roughly": "We have a rough idea",
-          "no": "No — we track traffic but not its commercial value"
-        }
-      },
-      "q06": {
-        "title": "Have you searched for your company in ChatGPT or Perplexity?",
-        "hint": "Try it now if you haven't. You might be surprised.",
-        "options": {
-          "yes_cited": "Yes — and we show up / get cited",
-          "yes_not_cited": "Yes — and we don't appear",
-          "no": "No — haven't checked"
-        }
-      },
-      "q07": {
-        "title": "Does your website use structured data (schema markup)?",
-        "hint": "Schema helps both Google and AI engines understand your content.",
-        "options": {
-          "yes_ext": "Yes, extensively",
-          "some": "Some — like basic Organization or breadcrumbs",
-          "unknown": "I don't know",
-          "no": "No"
-        }
-      },
-      "q08": {
-        "title": "How would you describe your company's use of AI today?",
-        "options": {
-          "none": "We haven't started — AI isn't part of our operations",
-          "experimenting": "A few people use ChatGPT or similar tools ad hoc",
-          "some": "We've integrated AI into some specific workflows",
-          "embedded": "AI is embedded across multiple business functions"
-        }
-      },
-      "q09": {
-        "title": "What's your biggest digital growth challenge?",
-        "hint": "Pick the one that keeps you up at night.",
-        "options": {
-          "visibility": "Getting found — we need more visibility",
-          "conversion": "We get traffic but it doesn't convert",
-          "competitors": "Competitors outrank us and we don't know why",
-          "ai_invisible": "We're invisible in AI search results",
-          "no_strategy": "No clear digital strategy",
-          "scaling": "We need to scale what works across more brands"
-        }
-      },
-      "q10": {
-        "title": "If we could fix one thing about your digital presence in the next 90 days — what would it be?",
-        "hint": "Be specific. We'll reference this directly in your report.",
-        "placeholder": "e.g. \"Get our product pages ranking in Google's top 3 for our core terms\" or \"Show up when someone asks ChatGPT about our industry\""
-      },
-      "q11": {
-        "title": "One last thing — how did you find AskBodhi?",
-        "options": {
-          "google": "Google search",
-          "ai": "AI search (ChatGPT, Perplexity)",
-          "referral": "Referral from someone",
-          "linkedin": "LinkedIn",
-          "other": "Other"
-        }
-      }
-    },
-    "scan": {
-      "scanning": "Looking at your website",
-      "wait": "This usually takes less than half a minute.",
-      "complete": "This is what we measured",
-      "lines": [
-        "Looking up your keywords in Google",
-        "Estimating visitors from Google",
-        "Counting links to your website",
-        "Measuring mobile speed"
-      ],
-      "metrics": {
-        "domainRating": "Domain rating",
-        "organicKeywords": "Keywords in Google",
-        "monthlyTraffic": "Visitors from Google per month (estimate)",
-        "liveBacklinks": "Links to your website",
-        "pageSpeed": "Mobile speed"
-      },
-      "dataSource": "Sources: Ahrefs and Google PageSpeed",
-      "fallback": "The measurement didn't work this time. Please carry on, we'll check your website ourselves later."
-    },
-    "competitors": {
-      "heading": "Who are your competitors?",
-      "description": "List the companies you compete with for search visibility. We'll include them in your report.",
-      "placeholder": "e.g. competitor1.com, competitor2.com\nor just company names like \"Acme Corp, Globex\"",
-      "note": "Optional — we'll also identify competitors automatically in your report."
-    },
-    "result": {
-      "nextHeading": "Next step: a 30-minute call",
-      "nextIntro": "We go through the outcome for <strong>{domain}</strong> with you:",
-      "nextItems": [
-        "Which leak costs you most right now",
-        "What you can pick up yourself, and where we help",
-        "Whether working together fits. If not, we say so"
-      ],
-      "cta": "We've received your answers. We'll be in touch about your scan report.",
-      "ctaButton": "Book a 30-minute call",
-      "submitError": "Your answers didn't reach us. Please try again or email info@askbodhi.ai.",
-      "submitRetry": "Send again",
-      "whatsapp": "Ask a question on WhatsApp",
-      "whatsappMessage": "Hi AskBodhi, I just ran the scan for {domain} and have a question."
-    },
-    "dimensions": {
-      "searchVisibility": "Search Visibility",
-      "aiReadiness": "AI use",
-      "technicalFoundation": "Technical Foundation",
-      "contentStrategy": "Content Strategy",
-      "competitivePosition": "Competitive Position"
-    },
-    "counter": "Step <n>{current}</n> of <n>{total}</n>",
-    "done": "Your result",
-    "privacyNote": "We only use your details for your scan and to discuss it with you. Read our <link>privacy statement</link>."
-  },
   "scanForm": {
     "label": "Your website",
     "placeholder": "yourcompany.com",
     "submit": "Scan my website",
     "hint": "Free. In about a minute you see where buyers miss you.",
     "call": "Or book a 30-minute call"
-  },
-  "report": {
-    "aria": "Example of a scan report",
-    "for": "Scan report for",
-    "domain": "yourcompany.com",
-    "example": "Example",
-    "heading": "Fix this leak first",
-    "biggest": "Biggest leak",
-    "basis": "Scores based on your answers",
-    "measured": "Measured on your website",
-    "keywords": "Keywords in Google",
-    "visits": "Visitors from Google per month (estimate)",
-    "speed": "Mobile speed",
-    "loadTime": "Mobile load time",
-    "notMeasured": "not measured",
-    "seconds": "{value} s"
   },
   "notFound": {
     "title": "This page doesn't exist",
@@ -643,7 +433,7 @@
       "headingNone": "We found no big problems",
       "headingWaiting": "We're measuring your website",
       "waiting": "This usually takes about a minute. This page updates by itself.",
-      "private": "Only people with this link can open this result. Feel free to keep it.",
+      "private": "Only people with this link can open this result. Feel free to keep the link.",
       "leaksHeading": "The biggest problems",
       "first": "Tackle this first",
       "notMeasured": "not measured",
@@ -699,6 +489,10 @@
       },
       "headingNothing": "We couldn't measure your website right now",
       "nothingText": "We'll look at it ourselves in the call and tell you what we see."
+    },
+    "nav": {
+      "home": "AskBodhi.ai, go to the homepage",
+      "close": "Close the scan"
     }
   }
 }

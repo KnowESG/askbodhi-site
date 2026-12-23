@@ -1,6 +1,6 @@
 import { after, NextResponse } from "next/server";
 import { randomBytes } from "node:crypto";
-import { isWebsite, displayDomain } from "@/components/assessment/website";
+import { isWebsite, displayDomain } from "@/lib/website";
 import { routing } from "@/i18n/routing";
 import { allowScanStart, clientIp } from "@/lib/scan/limits";
 import { detectProfile } from "@/lib/scan/profile";

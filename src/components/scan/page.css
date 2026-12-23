@@ -1,0 +1,27 @@
+/* Free scan page shell (/assessment): header, layout, inputs. Same look as the homepage. */
+.as-page { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; background: var(--color-bg); }
+.as-header { position: sticky; top: 0; z-index: 40; background: var(--color-bg); }
+.as-header__bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 76px; }
+.as-close { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-right: -12px; color: var(--color-stone-600); }
+.as-close:hover { color: var(--color-teal); }
+.as-main { flex: 1; display: flex; align-items: center; justify-content: center; padding-block: 48px 72px; width: 100%; }
+.as-checks { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 16px; color: var(--color-stone-700); }
+.as-checks li { display: flex; gap: 10px; }
+.as-checks svg { flex: none; margin-top: 3px; }
+.as-label { display: block; margin-bottom: 8px; font-size: 15px; font-weight: 600; color: var(--color-charcoal); }
+.as-page .as-input {
+  display: block; width: 100%; min-height: 54px; box-sizing: border-box; padding: 12px 16px; border: 1.5px solid var(--color-stone-500);
+  border-radius: 10px; background: var(--color-white); color: var(--color-charcoal); font-family: var(--font-body); font-size: 17px;
+}
+.as-page .as-input::placeholder { color: var(--color-stone-500); }
+.as-page .as-input:focus { border-color: var(--color-teal); }
+.as-page .as-input[aria-invalid="true"] { border-color: var(--color-ember-text); }
+@media (max-width: 760px) {
+  .as-header__bar { height: 64px; }
+  .as-main { align-items: flex-start; padding-block: 32px 48px; }
+}
+@media (max-width: 480px) {
+  .as-header .ab-logo__word { font-size: 19px; }
+}
+.as-privacy { font-size: 14px; color: var(--color-stone-600); margin: 4px 0 0; }
+.as-privacy a { color: var(--color-teal); }

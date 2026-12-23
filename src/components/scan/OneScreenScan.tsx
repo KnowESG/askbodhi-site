@@ -4,11 +4,11 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
 import LogoMark from "@/components/LogoMark";
-import { displayDomain, isEmailAddress, isWebsite } from "@/components/assessment/website";
+import { displayDomain, isEmailAddress, isWebsite } from "@/lib/website";
 import { trackEvent } from "@/lib/events";
 import { getSource } from "@/lib/source";
 import type { Profile, PublicScan } from "@/lib/scan/types";
-import "@/components/assessment/assessment.css";
+import "./page.css";
 import "./scan.css";
 
 type Field = keyof Profile;
@@ -20,7 +20,7 @@ type Field = keyof Profile;
  */
 export default function OneScreenScan({ initialWebsite = "" }: { initialWebsite?: string }) {
   const t = useTranslations("oneScan.form");
-  const nav = useTranslations("assessmentForm.nav");
+  const nav = useTranslations("oneScan.nav");
   const locale = useLocale();
   const router = useRouter();
 
@@ -118,7 +118,8 @@ export default function OneScreenScan({ initialWebsite = "" }: { initialWebsite?
     setProfile((p) => ({ ...p, [field]: value }));
   };
 
-  const ready = siteOk && isEmailAddress(email) && profile.product.trim().length > 1 && !sending;
+  // Email and company name are required before the result is shown; product drives the AI questions.
+  const ready = siteOk && isEmailAddress(email) && profile.company.trim().length > 1 && profile.product.trim().length > 1 && !sending;
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -200,7 +201,7 @@ export default function OneScreenScan({ initialWebsite = "" }: { initialWebsite?
                 <div className="os__row">
                   <div>
                     <label className="as-label" htmlFor="os-company">{t("company")}</label>
-                    <input id="os-company" className="as-input" autoComplete="organization" value={profile.company}
+                    <input id="os-company" className="as-input" autoComplete="organization" required aria-required="true" value={profile.company}
                       onChange={(e) => setField("company", e.target.value)} />
                   </div>
                   <div>
