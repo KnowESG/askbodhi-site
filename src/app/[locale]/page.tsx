@@ -3,7 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import {
-  Hero, Leaks, ScanBand, Approach, Engine, Working, NotUs, Faq, FinalCta, StickyScanButton,
+  Hero, Leaks, ScanBand, Approach, Engine, MidCta, Working, NotUs, Faq, FinalCta, StickyScanButton,
 } from "@/components/home/HomeSections";
 import { Clients } from "@/components/home/Clients";
 import { FaqJsonLd, WebPageJsonLd } from "@/components/JsonLd";
@@ -35,7 +35,9 @@ export default async function Home({ params }: Props) {
           <ScanBand locale={locale} />
           <Approach locale={locale} />
           <Engine locale={locale} />
+          <MidCta locale={locale} topic="engine" />
           <Clients locale={locale} />
+          <MidCta locale={locale} topic="clients" />
           <Working locale={locale} />
           <NotUs locale={locale} />
           <Faq locale={locale} />

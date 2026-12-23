@@ -87,3 +87,7 @@
 }
 @media (max-width: 480px) { .as-header .ab-logo__word { font-size: 19px; } }
 @media (prefers-reduced-motion: reduce) { .as-lines li::before, .as-progress span { animation: none; transition: none; } }
+
+.as-privacy { font-size: 14px; color: var(--color-stone-600); margin: 4px 0 0; }
+.as-privacy a { color: var(--color-teal); }
+.as-next__btns { display: flex; flex-wrap: wrap; gap: 12px; }

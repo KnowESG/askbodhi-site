@@ -1,8 +1,8 @@
 {
   "meta": {
     "home": {
-      "title": "AskBodhi | Groeien zonder verspilling met SEO, GEO en AI",
-      "description": "AI-first groeipartner voor het mkb. We vinden waar u geld en tijd verliest in zoeken, conversie en bedrijfsvoering, en dichten het. Doe de gratis scan."
+      "title": "Word gevonden in Google én ChatGPT. Groei zonder verspilling.",
+      "description": "AskBodhi zorgt dat uw bedrijf gevonden wordt in Google én in ChatGPT, met SEO en GEO. Daarna bouwen we uw eigen AI-collega, van u. Doe de gratis scan."
     },
     "contact": {
       "title": "Plan een kennismaking",
@@ -35,7 +35,7 @@
     "menu": "Menu openen of sluiten",
     "home": "AskBodhi.ai, naar de homepage",
     "languageLabel": "Taal",
-    "contact": "Plan een kennismaking"
+    "call": "Plan een gesprek"
   },
   "home": {
     "hero": {
@@ -306,17 +306,30 @@
       "title": "Zie waar u klanten misloopt.",
       "text": "<n>14</n> stappen, ongeveer <n>10</n> minuten. U ziet waar de grootste verspilling zit en wat u als eerste aanpakt. Gratis.",
       "primary": "Doe de gratis scan",
-      "secondary": "Plan een kennismaking",
-      "textOneScreen": "Eén scherm, geen vragenlijst. U ziet waar kopers u missen, met bewijs erbij. Daarna kunt u een gesprek plannen, als u dat wilt."
+      "textOneScreen": "Eén scherm, geen vragenlijst. U ziet waar kopers u missen, met bewijs erbij. Daarna kunt u een gesprek plannen, als u dat wilt.",
+      "call": "Plan een gesprek van 30 min",
+      "callShort": "Gesprek",
+      "whatsapp": "WhatsApp ons",
+      "whatsappMessage": "Hallo AskBodhi, ik wil graag weten wat jullie voor ons bedrijf kunnen doen."
     },
     "scanBand": {
       "title": "Vinden uw klanten u, of uw concurrent?",
       "text": "<n>14</n> stappen, ongeveer <n>10</n> minuten. Gratis.",
       "textOneScreen": "Vul uw website in en zie waar kopers u missen, met bewijs. Gratis."
+    },
+    "midCta": {
+      "engine": {
+        "title": "Wat zou een AI-collega bij u overnemen?",
+        "text": "In 30 minuten kijken we welk herhaalwerk hij bij u kan doen, en wat u zelf blijft beslissen."
+      },
+      "clients": {
+        "title": "Benieuwd waar uw bedrijf staat?",
+        "text": "De gratis scan meet hoe u gevonden wordt in Google en hoe snel uw website is op mobiel."
+      }
     }
   },
   "footer": {
-    "tagline": "Word gevonden. Groei zonder verspilling.",
+    "tagline": "Word gevonden in Google én ChatGPT. Groei zonder verspilling.",
     "services": "Wat we bouwen",
     "serviceLinks": [
       {
@@ -385,34 +398,12 @@
       "messagePlaceholder": "Bijvoorbeeld: ons organisch verkeer daalt, we zijn afhankelijk van advertenties, of we willen weten wat AI voor ons kan doen.",
       "submitButton": "Verstuur",
       "submittingButton": "Bezig met versturen…",
-      "disclaimer": "We gebruiken uw gegevens alleen om op uw bericht te reageren. Zie onze privacyverklaring.",
+      "disclaimer": "We gebruiken uw gegevens alleen om op uw bericht te reageren. Zie onze <link>privacyverklaring</link>.",
       "error": "Er ging iets mis bij het versturen. Probeer het opnieuw of mail naar info@askbodhi.ai."
-    }
-  },
-  "assessment": {
-    "label": "AI-Readiness Assessment",
-    "title": "12 vragen. 5 minuten. We doen de rest.",
-    "question": "Wat als 40% van uw Google Ads-budget kon worden vervangen door organisch traffic?",
-    "description": "U beantwoordt 12 vragen over uw bedrijf. We analyseren uw website's traffic architecture, AI visibility, en concurrentiële positie met dezelfde tools waar enterprise-agentschappen €5K voor rekenen. U krijgt een scored rapport met specifieke aanbevelingen — geen sales pitch.",
-    "cta": "Gratis Diagnose Uitvoeren →",
-    "steps": [
-      {
-        "num": "1",
-        "text": "U investeert 5 minuten in het beantwoorden van 12 eerlijke vragen over uw bedrijf, traffic en groeichallenges.",
-        "bg": "var(--color-teal)"
-      },
-      {
-        "num": "2",
-        "text": "We analyseren uw digitale voetafdruk — traffic architecture, AI engine visibility, concurrentiële positie en content kwaliteit met enterprise-tools.",
-        "bg": "var(--color-ember)"
-      },
-      {
-        "num": "3",
-        "text": "U krijgt een scored AI-readiness rapport met specifieke, geprioriteerde aanbevelingen — geen sales pitch in vermomming.",
-        "bg": "var(--color-teal-bright)"
-      }
-    ],
-    "headerLabel": "AI-Gereedschapsrapport"
+    },
+    "bookButton": "Kies direct een moment in de agenda",
+    "whatsapp": "WhatsApp ons",
+    "whatsappMessage": "Hallo AskBodhi, ik wil graag een kennismaking plannen."
   },
   "assessmentForm": {
     "intro": {
@@ -583,29 +574,30 @@
       "note": "Optioneel — we identificeren concurrenten ook automatisch in uw rapport."
     },
     "result": {
-      "nextHeading": "Wat er nu gebeurt",
-      "nextIntro": "Ons team voert een volledige analyse uit op <strong>{domain}</strong> inclusief:",
+      "nextHeading": "De volgende stap: een gesprek van 30 minuten",
+      "nextIntro": "We lopen de uitkomst voor <strong>{domain}</strong> samen met u door:",
       "nextItems": [
-        "Domeinautoriteit & backlinkprofiel",
-        "Zoekwoordlandschap & ranking-hiaten",
-        "Welk verkeer omzet oplevert",
-        "AI-zichtbaarheid & citatieaudit",
-        "Geprioriteerd actieplan"
+        "Welk lek u nu het meeste kost",
+        "Wat u zelf kunt oppakken, en waar wij helpen",
+        "Of een samenwerking past. Zo niet, dan zeggen we dat eerlijk"
       ],
       "cta": "Uw antwoorden zijn bij ons binnen. We nemen contact met u op over uw scanrapport.",
-      "ctaButton": "Plan een kennismaking",
+      "ctaButton": "Plan een gesprek van 30 min",
       "submitError": "Uw antwoorden zijn niet bij ons aangekomen. Probeer het opnieuw of mail naar info@askbodhi.ai.",
-      "submitRetry": "Opnieuw versturen"
+      "submitRetry": "Opnieuw versturen",
+      "whatsapp": "Stel een vraag via WhatsApp",
+      "whatsappMessage": "Hallo AskBodhi, ik heb net de scan gedaan voor {domain} en heb een vraag."
     },
     "dimensions": {
       "searchVisibility": "Zoekzichtbaarheid",
-      "aiReadiness": "AI-gereedheid",
+      "aiReadiness": "AI-gebruik",
       "technicalFoundation": "Technische basis",
       "contentStrategy": "Contentstrategie",
       "competitivePosition": "Concurrentiepositie"
     },
     "counter": "Stap <n>{current}</n> van <n>{total}</n>",
-    "done": "Uw resultaat"
+    "done": "Uw resultaat",
+    "privacyNote": "We gebruiken uw gegevens alleen voor uw scan en om die met u te bespreken. Lees onze <link>privacyverklaring</link>."
   },
   "scanForm": {
     "label": "Uw website",

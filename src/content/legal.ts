@@ -1,6 +1,6 @@
 /*
  * Legal pages: privacy, voorwaarden (terms), colofon (company details).
- * Facts come from COMPANY in src/lib/seo.ts. Last reviewed: 21 December 2026.
+ * Facts come from COMPANY in src/lib/seo.ts. Last reviewed: 24 December 2026.
  * Have a legal adviser review the privacy statement before relying on it.
  */
 import { COMPANY } from "@/lib/seo";
@@ -20,7 +20,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
     nl: {
       label: "Juridisch",
       title: "Privacyverklaring",
-      updated: "Laatst bijgewerkt: 21 december 2026",
+      updated: "Laatst bijgewerkt: 24 december 2026",
       sections: [
         {
           blocks: [
@@ -32,8 +32,10 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
           blocks: [
             { type: "ul", items: [
               "Kennismakingsformulier: uw naam, e-mailadres, website en uw bericht.",
-              "Gratis scan: uw antwoorden op de vragen, uw naam, e-mailadres, bedrijfsnaam, website en de berekende score.",
-              "Technische gegevens: onze hostingprovider registreert standaard serverlogs, zoals IP-adres, browsertype en tijdstip, om de website veilig en beschikbaar te houden.",
+              "Gratis scan: uw antwoorden op de vragen, uw naam, e-mailadres, bedrijfsnaam, website, de meetresultaten van uw website en de berekende score. Uw contactgegevens ontvangen we al zodra de meting start, ook als u de scan niet afmaakt.",
+              "Herkomst van uw bezoek: als u een formulier of de scan verstuurt, sturen we mee via welke website of campagne u bij ons kwam (de verwijzende website en campagnelabels in de link). Dat bewaren we alleen in uw browser zolang het tabblad openstaat, zonder cookie.",
+              "Technische gegevens: onze hostingprovider registreert standaard serverlogs, zoals IP-adres, browsertype en tijdstip, om de website veilig en beschikbaar te houden. Om misbruik van de scan te beperken, bewaren we een versleutelde (gehashte) vorm van uw IP-adres hoogstens twee dagen.",
+              "Bezoekstatistieken: Vercel Web Analytics telt anoniem welke pagina's bezocht worden en welke knoppen worden gebruikt, zoals het starten van de scan. Dat werkt zonder cookies en zonder dat we u als persoon kunnen herkennen.",
             ] },
           ],
         },
@@ -44,6 +46,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
               "Om te reageren op uw aanvraag en een kennismaking te plannen. Grondslag: de stappen die u zelf zet richting een mogelijke opdracht, en ons gerechtvaardigd belang om op vragen te antwoorden.",
               "Om de uitkomst van de gratis scan te berekenen en met u te bespreken. Grondslag: uw verzoek.",
               "Om de website te beveiligen en storingen op te lossen. Grondslag: gerechtvaardigd belang.",
+              "Om te zien welke pagina's en kanalen werken, zodat we de website kunnen verbeteren. Grondslag: gerechtvaardigd belang.",
             ] },
             { type: "p", text: "We gebruiken uw gegevens niet voor nieuwsbrieven of advertenties en we verkopen ze nooit." },
           ],
@@ -61,7 +64,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
         {
           heading: "Cookies",
           blocks: [
-            { type: "p", text: "Deze website plaatst alleen een functionele cookie (NEXT_LOCALE) die uw taalkeuze onthoudt. We gebruiken geen analytische of advertentiecookies. Verandert dat, dan passen we deze verklaring vooraf aan." },
+            { type: "p", text: "Deze website plaatst alleen een functionele cookie (NEXT_LOCALE) die uw taalkeuze onthoudt. Onze bezoekstatistieken (Vercel Web Analytics) werken zonder cookies. We gebruiken geen advertentiecookies. Verandert dat, dan passen we deze verklaring vooraf aan." },
           ],
         },
         {
@@ -81,7 +84,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
     en: {
       label: "Legal",
       title: "Privacy statement",
-      updated: "Last updated: 21 December 2026",
+      updated: "Last updated: 24 December 2026",
       sections: [
         {
           blocks: [
@@ -93,8 +96,10 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
           blocks: [
             { type: "ul", items: [
               "Intro call form: your name, email address, website and message.",
-              "Free scan: your answers, your name, email address, company name, website and the calculated score.",
-              "Technical data: our hosting provider keeps standard server logs, such as IP address, browser type and time, to keep the website secure and available.",
+              "Free scan: your answers, your name, email address, company name, website, the measurements of your website and the calculated score. We receive your contact details as soon as the measurement starts, also if you don't finish the scan.",
+              "Where your visit came from: when you send a form or the scan, we include which website or campaign brought you to us (the referring website and campaign tags in the link). This is kept only in your browser while the tab is open, without a cookie.",
+              "Technical data: our hosting provider keeps standard server logs, such as IP address, browser type and time, to keep the website secure and available. To limit misuse of the scan, we keep an encrypted (hashed) form of your IP address for no more than two days.",
+              "Visitor statistics: Vercel Web Analytics anonymously counts which pages are visited and which buttons are used, such as starting the scan. It works without cookies and without us being able to recognise you as a person.",
             ] },
           ],
         },
@@ -105,6 +110,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
               "To reply to your request and schedule an intro call. Legal basis: steps you take towards a possible engagement, and our legitimate interest in answering questions.",
               "To calculate the outcome of the free scan and discuss it with you. Legal basis: your request.",
               "To secure the website and fix problems. Legal basis: legitimate interest.",
+              "To see which pages and channels work, so we can improve the website. Legal basis: legitimate interest.",
             ] },
             { type: "p", text: "We don't use your data for newsletters or advertising, and we never sell it." },
           ],
@@ -122,7 +128,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
         {
           heading: "Cookies",
           blocks: [
-            { type: "p", text: "This website only sets one functional cookie (NEXT_LOCALE) that remembers your language choice. We use no analytics or advertising cookies. If that changes, we update this statement first." },
+            { type: "p", text: "This website only sets one functional cookie (NEXT_LOCALE) that remembers your language choice. Our visitor statistics (Vercel Web Analytics) work without cookies. We use no advertising cookies. If that changes, we update this statement first." },
           ],
         },
         {

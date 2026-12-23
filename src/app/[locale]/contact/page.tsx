@@ -6,6 +6,12 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { useState } from "react";
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import CallLink from "@/components/CallLink";
+import WhatsAppLink from "@/components/WhatsAppLink";
+import { BOOKING_URL } from "@/lib/contact";
+import { trackEvent } from "@/lib/events";
+import { getSource } from "@/lib/source";
 
 export default function ContactPage() {
   const t = useTranslations();
@@ -37,6 +43,18 @@ export default function ContactPage() {
           >
             {t("contact.description")}
           </p>
+
+          {/* Faster routes: pick a time in the calendar, or send a WhatsApp. Each shows only when it is set up. */}
+          <div className="ab-contact-alt">
+            {BOOKING_URL && (
+              <CallLink place="contact" className="ab-btn ab-btn--primary">
+                {t("contact.bookButton")}
+              </CallLink>
+            )}
+            <WhatsAppLink place="contact" className="ab-btn ab-btn--ghost ab-btn--wa" label={t("contact.whatsapp")} message={t("contact.whatsappMessage")}>
+              {t("contact.whatsapp")}
+            </WhatsAppLink>
+          </div>
 
           {submitted ? (
             <div
@@ -70,9 +88,11 @@ export default function ContactPage() {
                       email: formData.get("email"),
                       website: formData.get("website"),
                       message: formData.get("message"),
+                      source: getSource(),
                     }),
                   });
                   if (!res.ok) throw new Error("Submission failed");
+                  trackEvent("contact_sent");
                   setSubmitted(true);
                 } catch {
                   setError(t("contact.form.error"));
@@ -139,7 +159,7 @@ export default function ContactPage() {
               </button>
 
               <p className="text-xs" style={{ color: "var(--color-stone-400)" }}>
-                {t("contact.form.disclaimer")}
+                {t.rich("contact.form.disclaimer", { link: (chunks) => <Link href="/privacy" style={{ color: "var(--color-teal)" }}>{chunks}</Link> })}
               </p>
             </form>
           )}

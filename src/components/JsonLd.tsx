@@ -21,46 +21,48 @@ function Script({ data }: { data: unknown }) {
 
 const copy = {
   nl: {
+    slogan: "Word gevonden in Google én ChatGPT. Groei zonder verspilling.",
     orgDescription:
-      "AskBodhi is een AI-first groeipartner voor het Nederlandse mkb. We vinden waar een bedrijf geld en tijd verliest en dichten het, in vaste volgorde: vindbaarheid in Google en AI-assistenten (SEO, GEO, SEA), een eigen digitale collega (de Bodhi Engine) en het schrappen van werk zonder waarde.",
-    serviceName: "AI-first groeipartnerschap",
+      "AskBodhi is een groeipartner in SEO en GEO voor het Nederlandse mkb. We zorgen dat een bedrijf gevonden wordt in Google en in AI-assistenten zoals ChatGPT. Staat dat fundament, dan bouwen we een eigen AI-collega die het bedrijf zelf bezit, en maatwerk dat handwerk uit de processen haalt.",
+    serviceName: "Groeipartnerschap: vindbaarheid eerst",
     services: [
       {
-        name: "Stop de verspilling in zoeken",
+        name: "Gevonden worden in Google en AI",
         description:
-          "Diagnose van welk verkeer omzet oplevert, daarna vindbaarheid in Google en in AI-assistenten zoals ChatGPT en Perplexity (SEO, GEO). Advertenties alleen waar ze zich terugverdienen.",
+          "SEO en GEO: techniek, pagina's en autoriteit voor betere posities in Google, en genoemd worden in ChatGPT, Perplexity en Google AI Overviews. Plus conversie en advies over wanneer advertenties zich terugverdienen.",
       },
       {
-        name: "De Bodhi Engine",
+        name: "Uw eigen AI-collega",
         description:
-          "Een digitale collega, gebouwd en getraind op het bedrijf van de klant. Schrijft concepten, volgt posities en AI-vermeldingen en rapporteert maandelijks. Eigendom van de klant.",
+          "Een AI-agent die AskBodhi bouwt en traint voor het bedrijf (techniek: de Bodhi Engine). Schrijft concepten en controleert elke week of Google en ChatGPT het bedrijf noemen of een concurrent. Er gaat niets live zonder akkoord, en de klant bezit hem.",
       },
       {
-        name: "Schrap wat geen waarde toevoegt",
+        name: "Maatwerk voor uw processen",
         description:
-          "Procesoptimalisatie met AI: werk zonder waarde verdwijnt of gaat naar AI, wat blijft wordt eenvoudiger.",
+          "AI en koppelingen voor offertes, klantvragen en administratie: minder overtypen, meer tijd voor klanten.",
       },
     ],
   },
   en: {
+    slogan: "Get found in Google and ChatGPT. Grow without the waste.",
     orgDescription:
-      "AskBodhi is an AI-first growth partner for Dutch SMEs. We find where a company loses money and time and fix it in a fixed order: findability in Google and AI assistants (SEO, GEO, SEA), a digital colleague of its own (the Bodhi Engine), and cutting work that adds no value.",
-    serviceName: "AI-first growth partnership",
+      "AskBodhi is an SEO and GEO growth partner for Dutch SMEs. We make sure a company gets found in Google and in AI assistants such as ChatGPT. Once that foundation stands, we build an AI colleague the company owns, and custom work that takes manual tasks out of its processes.",
+    serviceName: "Growth partnership: findability first",
     services: [
       {
-        name: "Stop the waste in search",
+        name: "Get found in Google and AI",
         description:
-          "A diagnosis of which traffic brings in revenue, then findability in Google and in AI assistants such as ChatGPT and Perplexity (SEO, GEO). Ads only where they pay for themselves.",
+          "SEO and GEO: technical work, pages and authority for better Google rankings, and being named in ChatGPT, Perplexity and Google AI Overviews. Plus conversion, and advice on when ads pay for themselves.",
       },
       {
-        name: "The Bodhi Engine",
+        name: "Your own AI colleague",
         description:
-          "A digital colleague built and trained on the client's business. Drafts content, tracks rankings and AI mentions, and reports monthly. Owned by the client.",
+          "An AI agent AskBodhi builds and trains for the company (technology: the Bodhi Engine). It drafts content and checks every week whether Google and ChatGPT name the company or a competitor. Nothing goes live without approval, and the client owns it.",
       },
       {
-        name: "Cut what adds no value",
+        name: "Custom work for your processes",
         description:
-          "Process optimisation with AI: work that adds no value disappears or goes to AI, and what stays gets simpler.",
+          "AI and integrations for quotes, customer questions and admin: less retyping, more time for customers.",
       },
     ],
   },
@@ -87,6 +89,7 @@ export function SiteJsonLd({ locale }: { locale: string }) {
           height: 512,
         },
         image: `${SITE_URL}/og-${locale === "nl" ? "nl" : "en"}.png`,
+        slogan: c.slogan,
         description: c.orgDescription,
         email: COMPANY.email,
         vatID: COMPANY.vat,
@@ -108,10 +111,9 @@ export function SiteJsonLd({ locale }: { locale: string }) {
         knowsAbout: [
           "Search Engine Optimization",
           "Generative Engine Optimization",
-          "Search Engine Advertising",
           "AI search visibility",
-          "Process optimisation",
-          "AI automation for SMEs",
+          "AI agents for SMEs",
+          "Process automation with AI",
         ],
         contactPoint: {
           "@type": "ContactPoint",

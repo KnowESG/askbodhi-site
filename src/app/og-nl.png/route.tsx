@@ -4,13 +4,13 @@ export const dynamic = "force-static";
 
 export function GET() {
   return ogImage({
-    a: "Groeien zonder",
-    b: "verspilling.",
-    sub: "Doe de gratis scan en zie waar uw bedrijf geld lekt.",
+    a: "Word gevonden in\nGoogle én ChatGPT.",
+    b: "Groei zonder\nverspilling.",
+    sub: "Doe de gratis scan en zie waar kopers u missen.",
     report: {
       for: "Scanrapport voor", domain: "uwbedrijf.nl", example: "Voorbeeld",
       heading: "Dit lek pakt u eerst aan", biggest: "Grootste lek",
-      rows: [["Technische basis", 25], ["AI-gereedheid", 30], ["Zoekzichtbaarheid", 50]],
+      rows: [["Zoekzichtbaarheid", 25], ["Technische basis", 40], ["Contentstrategie", 55]],
     },
   });
 }

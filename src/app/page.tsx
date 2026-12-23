@@ -1,6 +1,6 @@
 import { redirect } from "next/navigation";
 
 export default function Root() {
-  // Redirect to the default locale
-  redirect("/en");
+  // Fallback only: the middleware already sends "/" to /nl or /en by country. Dutch is the default.
+  redirect("/nl");
 }

@@ -1,5 +1,5 @@
 import createMiddleware from "next-intl/middleware";
-import { routing } from "./src/i18n/routing";
+import { routing } from "./i18n/routing";
 import { NextRequest, NextResponse } from "next/server";
 
 const intlMiddleware = createMiddleware(routing);
@@ -22,7 +22,7 @@ export function middleware(request: NextRequest) {
 
     let preferredLocale: "nl" | "en" = routing.defaultLocale;
 
-    if (localeCookie && routing.locales.includes(localeCookie as any)) {
+    if (localeCookie && (routing.locales as readonly string[]).includes(localeCookie)) {
       preferredLocale = localeCookie as "nl" | "en";
     } else if (countryCode === "NL") {
       preferredLocale = "nl";

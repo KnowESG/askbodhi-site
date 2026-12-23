@@ -1,8 +1,8 @@
 {
   "meta": {
     "home": {
-      "title": "AskBodhi | Grow without the waste with SEO, GEO and AI",
-      "description": "AI-first growth partner for Dutch SMEs. We find where you lose money and time in search, conversion and operations, and fix it. Take the free scan."
+      "title": "Get found in Google and ChatGPT. Grow without the waste.",
+      "description": "AskBodhi makes sure your company gets found in Google and in ChatGPT, with SEO and GEO. Then we build your own AI colleague, owned by you. Take the free scan."
     },
     "contact": {
       "title": "Book an intro call",
@@ -35,7 +35,7 @@
     "menu": "Open or close menu",
     "home": "AskBodhi.ai, go to the homepage",
     "languageLabel": "Language",
-    "contact": "Book an intro call"
+    "call": "Book a call"
   },
   "home": {
     "hero": {
@@ -306,17 +306,30 @@
       "title": "See where you lose customers.",
       "text": "<n>14</n> steps, about <n>10</n> minutes. You see where the biggest waste sits and what to tackle first. Free.",
       "primary": "Take the free scan",
-      "secondary": "Book an intro call",
-      "textOneScreen": "One screen, no questionnaire. You see where buyers miss you, with the evidence. After that you can book a call, if you want one."
+      "textOneScreen": "One screen, no questionnaire. You see where buyers miss you, with the evidence. After that you can book a call, if you want one.",
+      "call": "Book a 30-minute call",
+      "callShort": "Call",
+      "whatsapp": "WhatsApp us",
+      "whatsappMessage": "Hi AskBodhi, I'd like to know what you can do for our company."
     },
     "scanBand": {
       "title": "Do customers find you, or your competitor?",
       "text": "<n>14</n> steps, about <n>10</n> minutes. Free.",
       "textOneScreen": "Enter your website and see where buyers miss you, with evidence. Free."
+    },
+    "midCta": {
+      "engine": {
+        "title": "What would an AI colleague take over for you?",
+        "text": "In 30 minutes we look at which repeat work it could do for you, and what you keep deciding yourself."
+      },
+      "clients": {
+        "title": "Curious where your company stands?",
+        "text": "The free scan measures how you get found in Google and how fast your website is on mobile."
+      }
     }
   },
   "footer": {
-    "tagline": "Get found. Grow without the waste.",
+    "tagline": "Get found in Google and ChatGPT. Grow without the waste.",
     "services": "What we build",
     "serviceLinks": [
       {
@@ -385,34 +398,12 @@
       "messagePlaceholder": "For example: our organic traffic is falling, we depend on ads, or we want to know what AI can do for us.",
       "submitButton": "Send",
       "submittingButton": "Sending…",
-      "disclaimer": "We only use your details to reply to your message. See our privacy statement.",
+      "disclaimer": "We only use your details to reply to your message. See our <link>privacy statement</link>.",
       "error": "Something went wrong while sending. Please try again or email info@askbodhi.ai."
-    }
-  },
-  "assessment": {
-    "label": "AI Readiness Assessment",
-    "title": "12 questions. 5 minutes. We do the rest.",
-    "question": "What if 40% of your Google Ads budget could be replaced by organic traffic?",
-    "description": "You answer 12 questions about your business. We analyze your website's traffic architecture, AI visibility, and competitive position using the same tools enterprise agencies charge €5K to run. You get a scored report with specific recommendations — not a sales pitch.",
-    "cta": "Take the Free Assessment →",
-    "steps": [
-      {
-        "num": "1",
-        "text": "You invest 5 minutes answering 12 honest questions about your business, traffic, and growth challenges.",
-        "bg": "var(--color-teal)"
-      },
-      {
-        "num": "2",
-        "text": "We analyze your digital footprint — traffic architecture, AI engine visibility, competitive positioning, and content quality using enterprise-grade tools.",
-        "bg": "var(--color-ember)"
-      },
-      {
-        "num": "3",
-        "text": "You get a scored AI readiness report with specific, prioritized recommendations — not a sales pitch disguised as advice.",
-        "bg": "var(--color-teal-bright)"
-      }
-    ],
-    "headerLabel": "AI Readiness Assessment"
+    },
+    "bookButton": "Pick a time in the calendar",
+    "whatsapp": "WhatsApp us",
+    "whatsappMessage": "Hi AskBodhi, I'd like to book an intro call."
   },
   "assessmentForm": {
     "intro": {
@@ -583,29 +574,30 @@
       "note": "Optional — we'll also identify competitors automatically in your report."
     },
     "result": {
-      "nextHeading": "What happens next",
-      "nextIntro": "Our team will run a full analysis on <strong>{domain}</strong> including:",
+      "nextHeading": "Next step: a 30-minute call",
+      "nextIntro": "We go through the outcome for <strong>{domain}</strong> with you:",
       "nextItems": [
-        "Domain authority & backlink profile",
-        "Keyword landscape & ranking gaps",
-        "Traffic architecture breakdown",
-        "AI visibility & citation audit",
-        "Prioritised action plan"
+        "Which leak costs you most right now",
+        "What you can pick up yourself, and where we help",
+        "Whether working together fits. If not, we say so"
       ],
       "cta": "We've received your answers. We'll be in touch about your scan report.",
-      "ctaButton": "Book an intro call",
+      "ctaButton": "Book a 30-minute call",
       "submitError": "Your answers didn't reach us. Please try again or email info@askbodhi.ai.",
-      "submitRetry": "Send again"
+      "submitRetry": "Send again",
+      "whatsapp": "Ask a question on WhatsApp",
+      "whatsappMessage": "Hi AskBodhi, I just ran the scan for {domain} and have a question."
     },
     "dimensions": {
       "searchVisibility": "Search Visibility",
-      "aiReadiness": "AI Readiness",
+      "aiReadiness": "AI use",
       "technicalFoundation": "Technical Foundation",
       "contentStrategy": "Content Strategy",
       "competitivePosition": "Competitive Position"
     },
     "counter": "Step <n>{current}</n> of <n>{total}</n>",
-    "done": "Your result"
+    "done": "Your result",
+    "privacyNote": "We only use your details for your scan and to discuss it with you. Read our <link>privacy statement</link>."
   },
   "scanForm": {
     "label": "Your website",

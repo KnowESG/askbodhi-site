@@ -2,7 +2,8 @@
 
 import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
-import { Link } from '@/i18n/navigation';
+import CallLink from '@/components/CallLink';
+import WhatsAppLink from '@/components/WhatsAppLink';
 import ScanReport from '@/components/ScanReport';
 import { fadeUp } from './AssessmentUI';
 import { useMeasurements } from './useMeasurements';
@@ -52,7 +53,12 @@ export function ResultStep({ dimensions, scanResult, pageSpeed, answers, submitS
         <ul>
           {(t.raw('result.nextItems') as string[]).map((item) => <li key={item}>{item}</li>)}
         </ul>
-        <Link href="/contact" className="ab-btn ab-btn--primary">{t('result.ctaButton')}</Link>
+        <div className="as-next__btns">
+          <CallLink place="result" className="ab-btn ab-btn--primary">{t('result.ctaButton')}</CallLink>
+          <WhatsAppLink place="result" className="ab-btn ab-btn--ghost ab-btn--wa" label={t('result.whatsapp')} message={t('result.whatsappMessage', { domain })}>
+            {t('result.whatsapp')}
+          </WhatsAppLink>
+        </div>
       </div>
     </motion.div>
   );

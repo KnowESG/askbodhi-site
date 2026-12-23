@@ -5,6 +5,8 @@ import ExampleReport from "@/components/ExampleReport";
 import { MonoNumbers } from "@/components/MonoNumbers";
 import OneScreenReport from "@/components/OneScreenReport";
 import WebsiteForm from "@/components/WebsiteForm";
+import CallLink from "@/components/CallLink";
+import WhatsAppLink from "@/components/WhatsAppLink";
 import { ONE_SCREEN_SCAN } from "@/lib/flags";
 import "./offer.css";
 
@@ -263,6 +265,42 @@ export async function Engine({ locale }: { locale: string }) {
   );
 }
 
+/* ---------------- Mid-page call to action ---------------- */
+
+/** A short break between sections: book a call or take the scan. `topic` picks the copy in home.midCta. */
+export async function MidCta({ locale, topic }: { locale: string; topic: "engine" | "clients" }) {
+  const t = await getTranslations({ locale, namespace: "home" });
+  return (
+    <section className="ab-mid" aria-labelledby={`mid-${topic}-title`}>
+      <div className="ab-wrap ab-mid__inner">
+        <div>
+          <h2 id={`mid-${topic}-title`}>{t(`midCta.${topic}.title`)}</h2>
+          <p>{t(`midCta.${topic}.text`)}</p>
+        </div>
+        <div className="ab-mid__btns">
+          {topic === "engine" ? (
+            <>
+              <CallLink place={`mid-${topic}`} className="ab-btn ab-btn--primary">
+                {t("cta.call")}
+                <Arrow />
+              </CallLink>
+              <Link href="/assessment" className="ab-btn ab-btn--ghost">{t("cta.primary")}</Link>
+            </>
+          ) : (
+            <>
+              <Link href="/assessment" className="ab-btn ab-btn--primary">
+                {t("cta.primary")}
+                <Arrow />
+              </Link>
+              <CallLink place={`mid-${topic}`} className="ab-btn ab-btn--ghost">{t("cta.call")}</CallLink>
+            </>
+          )}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /* ---------------- Working together ---------------- */
 
 export async function Working({ locale }: { locale: string }) {
@@ -367,9 +405,12 @@ export async function FinalCta({ locale }: { locale: string }) {
               {t("primary")}
               <Arrow />
             </Link>
-            <Link href="/contact" className="ab-btn ab-btn--ghost">
-              {t("secondary")}
-            </Link>
+            <CallLink place="final" className="ab-btn ab-btn--ghost">
+              {t("call")}
+            </CallLink>
+            <WhatsAppLink place="final" className="ab-btn ab-btn--ghost ab-btn--wa" label={t("whatsapp")} message={t("whatsappMessage")}>
+              {t("whatsapp")}
+            </WhatsAppLink>
           </div>
         </div>
       </div>
@@ -379,7 +420,7 @@ export async function FinalCta({ locale }: { locale: string }) {
 
 /* ---------------- Mobile scan button ---------------- */
 
-/** Sticks to the bottom of the screen while the content after the hero is in view. Mobile only. */
+/** Sticks to the bottom of the screen while the content after the hero is in view: scan, call and (if set) WhatsApp. Mobile only. */
 export async function StickyScanButton({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.cta" });
   return (
@@ -387,6 +428,10 @@ export async function StickyScanButton({ locale }: { locale: string }) {
       <Link href="/assessment" className="ab-btn ab-btn--primary">
         {t("primary")}
       </Link>
+      <CallLink place="sticky" className="ab-btn ab-btn--ghost">
+        {t("callShort")}
+      </CallLink>
+      <WhatsAppLink place="sticky" className="ab-btn ab-btn--ghost ab-sticky__wa" label={t("whatsapp")} message={t("whatsappMessage")} />
     </div>
   );
 }

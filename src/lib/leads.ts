@@ -28,6 +28,16 @@ export function cleanText(value: unknown, maxLength = 200): string {
   return String(value).trim().slice(0, maxLength);
 }
 
+/** Turns the visitor's source (referrer, campaign tags) into one readable line. */
+export function sourceLine(source: unknown): string {
+  if (!source || typeof source !== "object") return "";
+  return Object.entries(source as Record<string, unknown>)
+    .map(([key, value]) => `${cleanText(key, 30)}=${cleanText(value, 120)}`)
+    .filter((pair) => !pair.endsWith("="))
+    .slice(0, 10)
+    .join(", ");
+}
+
 export function isEmail(value: string): boolean {
   return value.length <= 254 && EMAIL_PATTERN.test(value);
 }
@@ -76,12 +86,14 @@ export async function deliverLead(lead: {
   title: string;
   email: string;
   fields: LeadField[];
+  /** Overrides the start of the email subject, e.g. "Scan started". */
+  kind?: string;
 }): Promise<boolean> {
   const receivedAt = new Date().toISOString();
   const id = `${receivedAt}:${randomUUID()}`;
   const fields = lead.fields.filter((field) => field.value);
 
-  const kind = lead.source === "scan" ? "New scan lead" : "New contact request";
+  const kind = lead.kind || (lead.source === "scan" ? "New scan lead" : "New contact request");
   const subject = `${kind}: ${lead.title}`.replace(/\s+/g, " ").slice(0, 150);
   const text = [
     ...fields.map((field) => `${field.label}: ${field.value}`),
@@ -92,7 +104,7 @@ export async function deliverLead(lead: {
 
   const results = await Promise.allSettled([
     sendEmail(id, subject, lead.email, text),
-    storeLead(id, { source: lead.source, receivedAt, fields }),
+    storeLead(id, { source: lead.source, kind, receivedAt, fields }),
   ]);
 
   results.forEach((result, index) => {

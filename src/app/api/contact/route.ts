@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { cleanText, deliverLead, isEmail } from "@/lib/leads";
+import { cleanText, deliverLead, isEmail, sourceLine } from "@/lib/leads";
 
 /** POST /api/contact: contact form submissions. */
 export async function POST(request: Request) {
@@ -26,6 +26,7 @@ export async function POST(request: Request) {
       { label: "Email", value: email },
       { label: "Website", value: website },
       { label: "Message", value: message },
+      { label: "Came from", value: sourceLine(body?.source) },
     ],
   });
 

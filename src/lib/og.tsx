@@ -67,11 +67,12 @@ export async function ogImage(copy: {
               AskBodhi<span style={{ color: "#0F766E" }}>.ai</span>
             </div>
           </div>
-          <div style={{ display: "flex", flexDirection: "column", marginTop: 40, fontFamily: "Lora", fontSize: 70, lineHeight: 1.08, letterSpacing: -1.5, color: "#1C1917" }}>
-            <span>{copy.a}</span>
-            <span style={{ color: "#0F766E" }}>{copy.b}</span>
+          <div style={{ display: "flex", flexDirection: "column", marginTop: 36, fontFamily: "Lora", fontSize: 54, lineHeight: 1.1, letterSpacing: -1.5, color: "#1C1917" }}>
+            {/* "\n" in a or b marks a fixed line break, so the headline never breaks mid-phrase */}
+            {copy.a.split("\n").map((line) => <span key={line}>{line}</span>)}
+            {copy.b.split("\n").map((line) => <span key={line} style={{ color: "#0F766E" }}>{line}</span>)}
           </div>
-          <div style={{ display: "flex", marginTop: 28, fontFamily: "Instrument Sans", fontSize: 30, lineHeight: 1.4, color: "#44403C" }}>{copy.sub}</div>
+          <div style={{ display: "flex", marginTop: 26, fontFamily: "Instrument Sans", fontSize: 28, lineHeight: 1.4, color: "#44403C" }}>{copy.sub}</div>
         </div>
         <div
           style={{

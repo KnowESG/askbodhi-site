@@ -320,3 +320,38 @@
 .ab-prose dt { font-family: var(--font-mono); font-size: 13px; color: var(--color-stone-600); padding-top: 3px; }
 .ab-prose dd { margin: 0; font-size: 16px; color: var(--color-charcoal); }
 @media (max-width: 560px) { .ab-prose dl { grid-template-columns: 1fr; gap: 2px; } .ab-prose dd { margin-bottom: 12px; } }
+
+/* Second, quieter header button: book a call */
+.ab-header__call {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px; box-sizing: border-box;
+  border: 1px solid #D6D3D1; border-radius: 10px; background: var(--color-white);
+  color: var(--color-charcoal); font-weight: 600; font-size: 15px; text-decoration: none; white-space: nowrap;
+}
+.ab-header__call:hover { border-color: var(--color-teal); color: var(--color-charcoal); }
+@media (max-width: 1280px) { .ab-header__call { display: none; } }
+
+/* Mid-page call to action */
+.ab-mid { padding-block: 36px; border-top: 1px solid var(--color-stone-200); border-bottom: 1px solid var(--color-stone-200); background: var(--color-white); }
+.ab-mid__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; }
+.ab-mid h2 { font-weight: 700; font-size: clamp(22px, 2.2vw, 28px); margin: 0; }
+.ab-mid p { font-size: 17px; color: var(--color-stone-700); margin: 6px 0 0; max-width: 620px; }
+.ab-mid__btns { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 760px) { .ab-mid__btns, .ab-mid__btns .ab-btn { width: 100%; } }
+
+/* WhatsApp */
+.ab-btn--wa svg { color: #128C7E; }
+@media (max-width: 760px) {
+  .ab-sticky { display: flex; gap: 8px; }
+  .ab-sticky .ab-btn { width: auto; flex: 1 1 auto; }
+  .ab-sticky .ab-btn--ghost { flex: 0 0 auto; padding-inline: 16px; }
+  .ab-sticky__wa { min-width: 52px; justify-content: center; }
+  .ab-sticky__wa svg { color: #128C7E; }
+}
+
+/* Contact page: calendar and WhatsApp above the form */
+.ab-contact-alt { display: flex; flex-wrap: wrap; gap: 12px; margin: -16px 0 32px; }
+.ab-contact-alt:empty { display: none; }
+
+/* Header with two buttons: keep every item on one line, drop the call button when space runs out */
+.ab-nav a, .ab-header__cta { white-space: nowrap; }
+@media (max-width: 1360px) { .ab-nav { gap: 22px; } .ab-header__bar { gap: 18px; } }

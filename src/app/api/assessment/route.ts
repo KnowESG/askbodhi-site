@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { cleanText, deliverLead, isEmail } from "@/lib/leads";
+import { cleanText, deliverLead, isEmail, sourceLine } from "@/lib/leads";
 
 /** Answers in the order they appear in the email. Unknown keys are ignored. */
 const ANSWER_LABELS: Array<[key: string, label: string]> = [
@@ -32,12 +32,33 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "A valid email is required." }, { status: 400 });
   }
 
+  const title = cleanText(answers.company) || cleanText(answers.website) || email;
+
+  // Sent when the scan starts: the contact details so far, so no lead is lost if the visitor leaves.
+  if (body.stage === "started") {
+    const started = await deliverLead({
+      source: "scan",
+      kind: "Scan started",
+      title,
+      email,
+      fields: [
+        ...ANSWER_LABELS.slice(0, 7).map(([key, label]) => ({ label, value: cleanText(answers[key], 300) })),
+        { label: "Came from", value: sourceLine(body.source) },
+        { label: "Status", value: "Started the scan. A second email follows if they finish it." },
+      ],
+    });
+    return started
+      ? NextResponse.json({ success: true })
+      : NextResponse.json({ error: "Lead could not be delivered." }, { status: 502 });
+  }
+
   const fields = ANSWER_LABELS.map(([key, label]) => ({
     label,
     value: cleanText(answers[key], 2000),
   }));
 
   fields.push({ label: "Score (self-reported)", value: cleanText(body.score) });
+  fields.push({ label: "Came from", value: sourceLine(body.source) });
 
   const scan = body.scanResult;
   if (scan?.source === "live") {
@@ -58,7 +79,7 @@ export async function POST(request: Request) {
 
   const delivered = await deliverLead({
     source: "scan",
-    title: cleanText(answers.company) || cleanText(answers.website) || email,
+    title,
     email,
     fields,
   });

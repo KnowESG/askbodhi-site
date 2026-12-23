@@ -1,129 +1,55 @@
-# Contributing to AskBodhi Website
+# Contributing to the AskBodhi website
 
-Business context, editorial rules, and workflow for maintaining [askbodhi.ai](https://askbodhi.ai).
+How the site is put together and the rules for changing it. The step-by-step release process is in [docs/WEBSITE-CHANGES.md](docs/WEBSITE-CHANGES.md); the non-negotiables are in [CLAUDE.md](CLAUDE.md).
 
-## What This Website Is
+## What the site says
 
-AskBodhi is an AI-led growth consultancy helping B2B companies get found — by humans and by AI. The website serves as:
+**Line:** "Word gevonden in Google én ChatGPT. Groei zonder verspilling." / "Get found in Google and ChatGPT. Grow without the waste."
 
-1. **Credibility signal** — proves expertise in SEO, GEO, and AI-led growth to prospective clients
-2. **Lead magnet** — the `/assessment` page (AI Readiness Assessment) captures prospect data and demonstrates value before a sales conversation
-3. **Positioning vehicle** — communicates the "Luminous Clarity" brand identity
+Use this line, word for word, wherever the site introduces itself: the hero, the homepage title, the footer, the share images (`src/app/og-*.png`), the company data (`src/components/JsonLd.tsx`) and `public/llms.txt`.
 
-This is NOT a content-heavy blog site. It’s a lean, high-quality marketing site that should feel like a premium consultancy, not an agency.
+**Order of the offer:** findability in Google and AI (SEO, GEO, conversion, advice on ads) comes first. From month 7 the client's own AI colleague (technology: the Bodhi Engine). Custom process work follows once the client is found well. AskBodhi does not manage ads.
 
-## Target Clients
+**Tone:** plain, direct, no jargon. Numbers only with a source and a date. Write Dutch first; the English says the same thing.
 
-**Geography:** Netherlands-based, serving globally. English primary, Dutch pages planned.
-**Company size:** Small to mid-market (20–500 employees). Companies that need digital growth but lack in-house SEO/AI capability.
-**Sectors:** B2B SaaS, fintech, e-commerce, publishing/media.
+## Rules (the repo is public)
 
-## Positioning Rules
+- No personal names of the people behind AskBodhi, and no Person, founder or employee schema.
+- Clients are only named with their permission. Use sector and country otherwise. Client cards live in `src/content/clients.ts`.
+- No secrets in code. Phone numbers and booking links come from environment variables (`src/lib/contact.ts`).
+- Every text change goes into both `messages/nl.json` and `messages/en.json`. `npm run verify` checks the keys match.
 
-Lead with what’s proven: **SEO, GEO, organic digital growth, traffic diagnostics.** AI transformation is the aspirational horizon — presented in a "where this is heading" section, not the hero.
+## Where things live
 
-**Hero message:** "Your company deserves to be found — by humans and AI."
+```
+messages/nl.json, en.json      All copy, per page and section
+src/app/[locale]/              Pages: homepage, assessment (scan), contact, legal pages
+src/app/api/                   scan (measurements), assessment and contact (lead delivery)
+src/middleware.ts              Language redirects
+src/components/home/           HomeSections.tsx (all homepage sections), Clients.tsx
+src/components/assessment/     Steps of the free scan
+src/components/CallLink.tsx    "Book a call": calendar if configured, else the contact form
+src/components/WhatsAppLink.tsx  WhatsApp button, hidden until a number is configured
+src/lib/leads.ts               Lead email (Resend) plus stored copy (Upstash)
+src/lib/kv.ts                  Upstash client, also used for scan limits
+src/lib/events.ts              Conversion events for Vercel Web Analytics
+src/lib/source.ts              Referrer and campaign tags, sent along with a lead
+src/lib/flags.ts               ONE_SCREEN_SCAN: switch for the new one-screen scan
+src/content/legal.ts           Privacy statement, terms, colofon (NL and EN)
+src/components/JsonLd.tsx      Organization, services, website and FAQ structured data
+```
 
-**Service hierarchy:** (1) SEO & GEO, (2) Traffic Architecture Diagnostics, (3) Custom AI Engines, (4) AI-First Transformation (horizon, not hero).
+## Measurement and privacy
 
-## Case Study Rules
-
-| Client | Public name | Flag | Sector |
-|--------|------------|------|--------|
-| Dutch publishing client | "Leading Dutch Publishing Group" (never name the client) | 🇳🇱 | Publishing |
-| EximPe | EximPe (can name) | 🇮🇳 | Fintech / Cross-border payments |
-| KnowESG | KnowESG (can name) | 🇳🇱 | ESG Intelligence / SaaS |
-
-Always include country flag and sector label on case study cards.
-
-## Homepage Architecture
-
-The homepage is built from 8 composable sections, each a standalone component in `src/components/home/`. All exports via `home/index.ts` barrel file. Page orchestrator: `src/app/page.tsx`.
-
-| # | Section | Component | Purpose |
-|---|---------|-----------|--------|
-| 1 | Hero | (inline in page.tsx) | Pain-point headline + proof bar + HeroVisual |
-| 2 | What We Do | ServicesSection | Pain-point service cards, Core Expertise + horizon labels |
-| 3 | Proven Results | ResultsSection | Case study cards + MirrorCard behavioral checklist |
-| 4 | How We Work | ApproachSection | 3-phase timeline with timeframe tags + de-risk block |
-| 5 | This Is For You If | WhoSection | 2-column behavior checklist, no sector names |
-| 6 | Where This Is Heading | VisionSection | AI progression tags (active/next/future) |
-| 7 | Assessment CTA | AssessmentCTA | 12-question hook, value framing |
-| 8 | FAQ | FAQ + FaqJsonLd | Accordion + FAQPage JSON-LD (GEO schema) |
-
-Supporting components: `ToolBar.tsx` (enterprise tool trust bar), `MirrorCard.tsx` ("Sound familiar?" checklist).
-
-## CSS Architecture
-
-CSS is split into two files (both in `src/app/`, imported by `layout.tsx`):
-
-- **`globals.css`** — Tailwind import, CSS custom properties (Luminous Clarity tokens), base styles, header nav
-- **`components.css`** — Component styles: service cards, case cards, mirror card, tool bar, vision tags, FAQ accordion, assessment overrides
-
-This split exists because the GitHub MCP `push_files` truncates files >8KB. Keep each CSS file under 8KB.
+- Vercel Web Analytics is cookieless. Events: `scan_started`, `scan_completed`, `call_clicked`, `contact_sent`, `whatsapp_clicked`. Never send what a visitor typed.
+- A lead carries where the visit came from (referrer and `utm_*` tags). Stored in `sessionStorage` only.
+- Change the privacy statement (`src/content/legal.ts`) **before** collecting anything new.
 
 ## Brand: Luminous Clarity
 
-| Token | Hex | Usage |
-|-------|-----|-------|
-| `--color-teal` | `#0F766E` | Primary, CTAs, links |
-| `--color-teal-bright` | `#14B8A6` | Hover states, gradients |
-| `--color-teal-pale` | `#F0FDFA` | Backgrounds, highlights |
-| `--color-ember` | `#EA580C` | Secondary accent (sparingly) |
-| `--color-bg` | `#FAFAF9` | Page background (warm stone, NOT pure white) |
-| `--color-charcoal` | `#1C1917` | Headings |
-| `--color-stone-600` | `#57534E` | Body text |
+Teal `#0F766E` (primary), warm stone background `#FAFAF9`, charcoal `#1C1917` headings. Lora for headings, Instrument Sans for body text, Geist Mono for numbers. Use the tokens in `globals.css`, not new colours.
 
-**Typography:** Lora (headings), Instrument Sans (body), Geist Mono (data).
-**Tone:** Light-first, warm whites, generous whitespace. Premium consultancy, not agency hustle.
+## Open items outside the code
 
-## Content Tone
-
-Write like a smart colleague, not a PowerPoint deck. Data-first, direct, conversational. Never corporate jargon. Always cite data with sources and dates. Deliverables should be developer-ready: file paths, code snippets, exact copy. Quick wins separated from strategic work.
-
-## Assessment Page
-
-The `/assessment` is an 11-step interactive AI Readiness Assessment (10 focused component files under `src/components/assessment/`). Prospect answers 12 questions (~5 min), scores across 5 dimensions (/100). Submissions POST to `/api/assessment` with dedup. This is the primary conversion path — all homepage CTAs route here.
-
-## SEO & GEO Configuration
-
-**Domain:** `askbodhi.ai` (all canonical URLs, OG tags, sitemap, robots.txt).
-
-**Structured data:** Organization, WebSite, ProfessionalService, FAQPage — never Person, founder or employee schema (6 Q&A pairs from `src/data/faq-data.ts` — shared between the FAQ accordion and FaqJsonLd server component).
-
-**GEO:** robots.txt allows GPTBot, ClaudeBot, PerplexityBot, Google-Extended. Organization schema with `knowsAbout` array. ProfessionalService schema with service catalog.
-
-**Hreflang:** `en` + `x-default` for Dutch market. No `meta keywords` (deprecated).
-
-## Workflow: Making Changes
-
-The full process — branching, `npm run verify`, PR review, merge, rollback — is in **[docs/WEBSITE-CHANGES.md](docs/WEBSITE-CHANGES.md)**. Short version:
-
-```
-git checkout -b copy/my-change     # never work on main
-npm ci && npm run dev              # edit, check /nl and /en
-npm run verify                     # type-check + NL/EN keys + build — before every push
-git push -u origin copy/my-change  # open a PR; merge when CI is green and the preview is Ready
-```
-
-Do not push code with the GitHub MCP `push_files` tool — it truncates files over ~8KB, can't delete files and can't push `package-lock.json`. Use a real clone and `git push`.
-
-### Repos
-- **Canonical:** `KnowESG/askbodhi-site` — connected to Vercel, production source
-- **Stale copy:** `aapka4u/askbodhi-site` — should be archived/deleted
-
-## Future Pages (Roadmap)
-
-**Phase 1:** `/generative-engine-optimization` (GEO guide, 1500/mo KD 2), `/about` (company, E-E-A-T), `/services/seo-geo`, `/services/ai-engines`
-**Phase 2:** `/nl/seo-advies` (Dutch, 1100/mo KD 5), `/case-studies`
-**Phase 3:** `/insights/` (blog), `/ai-readiness-assessment` (SEO landing for assessment)
-
-## Pending Cleanup
-
-- [ ] Delete `src/data/assessment_steps.ts` (dead file, snake_case duplicate — active file is `assessment-steps.ts`)
-- [ ] Delete `next-env.d.ts` from git tracking
-- [ ] Wire API routes to email service (Resend recommended for Vercel)
-- [ ] Add brand assets to `/public` (favicon, OG image 1200x630, logo/icon.svg)
-- [ ] Archive `aapka4u/askbodhi-site` duplicate repo
-- [ ] Register `askbodhi.ai` in Google Search Console
-- [ ] Set up Google Business Profile (service-area business, Netherlands)
+- Register askbodhi.ai in Google Search Console and set up a Google Business Profile.
+- Archive the old `repositioning-v5` branch and the `aapka4u/askbodhi-site` copy.

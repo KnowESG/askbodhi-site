@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
+import { Link } from '@/i18n/navigation';
 import { fadeUp } from './AssessmentUI';
 import { NavButtons } from './NavButtons';
 import { INDUSTRY_SUGGESTIONS, COUNTRY_SUGGESTIONS } from '@/data/assessment-steps';
@@ -34,6 +35,7 @@ export function FieldsStep({ step, answers, canAdvance, setAnswer, goNext, goBac
   const t = useTranslations('assessmentForm');
   if (step.type !== 'fields') return null;
   const base = `steps.q${step.num}`;
+  const hasEmail = step.fields.some((g) => (g.row || (g.single ? [g.single] : [])).some((f) => f.type === 'email'));
 
   const renderField = (f: FieldConfig) => {
     const label = t(`${base}.fields.${f.id}.label`);
@@ -65,6 +67,11 @@ export function FieldsStep({ step, answers, canAdvance, setAnswer, goNext, goBac
           {(group.row || (group.single ? [group.single] : [])).map(renderField)}
         </div>
       ))}
+      {hasEmail && (
+        <p className="as-privacy">
+          {t.rich('privacyNote', { link: (chunks) => <Link href="/privacy">{chunks}</Link> })}
+        </p>
+      )}
       <NavButtons goBack={goBack} goNext={goNext} canAdvance={canAdvance} />
     </motion.div>
   );

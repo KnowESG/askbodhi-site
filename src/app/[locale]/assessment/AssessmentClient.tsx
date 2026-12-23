@@ -9,6 +9,8 @@ import type { Answers, ScanResult, PageSpeedResult, SubmitStatus } from '@/types
 import { STEP_KEY_MAP, computeScore, computeDimensions } from '@/components/assessment/scoring';
 import { isEmailAddress, isWebsite } from '@/components/assessment/website';
 import LogoMark from '@/components/LogoMark';
+import { trackEvent } from '@/lib/events';
+import { getSource } from '@/lib/source';
 import { IntroStep } from '@/components/assessment/IntroStep';
 import { FieldsStep, ChoiceStep, TextStep } from '@/components/assessment/FormSteps';
 import { ScanStep } from '@/components/assessment/ScanStep';
@@ -31,6 +33,7 @@ export default function AssessmentClient({ initialWebsite = '' }: { initialWebsi
   const [submitStatus, setSubmitStatus] = useState<SubmitStatus>('sending');
   const submittedRef = useRef(false);
   const scannedRef = useRef('');
+  const startedRef = useRef(false);
   const autoAdvanceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const step = STEPS[current];
@@ -125,6 +128,19 @@ export default function AssessmentClient({ initialWebsite = '' }: { initialWebsi
   useEffect(() => {
     if (step.type !== 'scan' || scannedRef.current === website) return;
     scannedRef.current = website;
+    trackEvent('scan_started');
+    // Keep the lead the moment the scan starts, even if the visitor leaves before the end.
+    if (!startedRef.current) {
+      startedRef.current = true;
+      fetch('/api/assessment', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ stage: 'started', answers, source: getSource() }),
+        keepalive: true,
+      }).catch(() => {
+        // The full lead is sent again at the end; this is only the safety net.
+      });
+    }
     const runScan = async () => {
       setScanPhase('scanning');
       let result = FAILED_SCAN;
@@ -148,6 +164,8 @@ export default function AssessmentClient({ initialWebsite = '' }: { initialWebsi
       setScanPhase('results');
     };
     runScan();
+    // `answers` is read once, when the scan starts; later changes must not start a new scan.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [step, website, company]);
 
   // Submit to API on result step. The visitor sees whether it arrived and can retry.
@@ -157,9 +175,10 @@ export default function AssessmentClient({ initialWebsite = '' }: { initialWebsi
       const res = await fetch('/api/assessment', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ answers, score: computeScore(answers), scanResult, pageSpeed }),
+        body: JSON.stringify({ answers, score: computeScore(answers), scanResult, pageSpeed, source: getSource() }),
       });
       setSubmitStatus(res.ok ? 'sent' : 'failed');
+      if (res.ok) trackEvent('scan_completed');
     } catch {
       setSubmitStatus('failed');
     }

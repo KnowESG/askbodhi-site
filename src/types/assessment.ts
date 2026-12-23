@@ -1,4 +1,4 @@
-// Assessment types for AskBodhi AI Readiness Assessment
+// Types for the AskBodhi free scan
 
 export interface Answers {
   [key: string]: string;

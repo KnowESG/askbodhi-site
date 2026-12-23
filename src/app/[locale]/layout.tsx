@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import "../globals.css";
 import "../components.css";
 import { SiteJsonLd } from "@/components/JsonLd";
+import SiteTracking from "@/components/SiteTracking";
 import { routing } from "@/i18n/routing";
 import { setRequestLocale, getMessages } from "next-intl/server";
 import { Providers } from "./provider";
@@ -80,6 +81,7 @@ export default async function LocaleLayout({
         <Providers locale={locale} messages={messages}>
           {children}
         </Providers>
+        <SiteTracking />
       </body>
     </html>
   );
