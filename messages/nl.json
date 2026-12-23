@@ -1,16 +1,16 @@
 {
   "meta": {
     "home": {
-      "title": "Word gevonden in Google én ChatGPT. Groei zonder verspilling.",
-      "description": "AskBodhi zorgt dat uw bedrijf gevonden wordt in Google én in ChatGPT, met SEO en GEO. Daarna bouwen we uw eigen AI-collega, van u. Doe de gratis scan."
+      "title": "Word gevonden in Google én ChatGPT | AskBodhi",
+      "description": "AskBodhi zoekt uit waar uw bedrijf klanten, geld en tijd verliest, en bouwt wat dat oplost. Begin met de gratis scan."
     },
     "contact": {
-      "title": "Plan een kennismaking",
-      "description": "Vertel kort waar uw bedrijf staat. We reageren met een voorstel voor een kennismaking van 30 minuten, zonder verkooppraatje."
+      "title": "Plan een gesprek van 30 minuten",
+      "description": "Kies een moment of stuur een bericht. In 30 minuten kijken we wat u als eerste kunt aanpakken. Past het niet, dan zeggen we dat."
     },
     "assessment": {
-      "title": "Gratis scan: waar missen kopers uw bedrijf?",
-      "description": "Vul uw website in en zie in ongeveer een minuut hoe u gevonden wordt in Google en in AI-antwoorden, en hoe snel uw site is op mobiel. Met bewijs per onderwerp. Gratis."
+      "title": "Gratis scan: waar missen kopers u?",
+      "description": "Zie in ongeveer een minuut hoe u gevonden wordt in Google en in AI-antwoorden, en hoe snel uw site op mobiel is. Gratis."
     },
     "privacy": {
       "title": "Privacyverklaring",
@@ -26,40 +26,33 @@
     }
   },
   "nav": {
-    "leaks": "Waar het lekt",
-    "approach": "Wat we bouwen",
+    "problems": "Problemen",
+    "services": "Wat we doen",
     "engine": "AI-collega",
-    "clients": "Klanten",
+    "results": "Resultaten",
     "faq": "Vragen",
     "cta": "Doe de gratis scan",
+    "call": "Plan een gesprek",
     "menu": "Menu openen of sluiten",
     "home": "AskBodhi.ai, naar de homepage",
-    "languageLabel": "Taal",
-    "call": "Plan een gesprek"
+    "languageLabel": "Taal"
   },
   "home": {
     "hero": {
-      "badge": "SEO, GEO en AI voor het mkb",
-      "titleA": "Word gevonden in Google én ChatGPT.",
-      "titleB": "Groei zonder verspilling.",
-      "sub": "Wij zoeken uit waar uw bedrijf klanten, geld en tijd verliest: kopers die eerst uw concurrent vinden, advertentiebudget dat het werk doet van ontbrekende vindbaarheid, en handwerk dat AI kan doen. Daarna bouwen we wat het oplost, in die volgorde. Wat we bouwen, is van u.",
-      "promise": "Begin met de gratis scan: vul uw website in en zie binnen een minuut waar kopers u missen.",
-      "ctaPrimary": "Doe de gratis scan",
-      "ctaSecondary": "Zo pakken we het aan",
+      "title": "Word gevonden in Google én ChatGPT.",
+      "sub": "Wij zoeken uit waar uw bedrijf klanten, geld en tijd verliest, en bouwen wat dat oplost. Wat we bouwen, is van u.",
       "trust": [
-        "Wat we voor u bouwen, is van u",
+        "Gevestigd in Hilversum",
         "Een handvol klanten tegelijk",
-        "Opzegmoment in maand drie"
+        "Opzegbaar in maand drie"
       ]
     },
-    "leaks": {
-      "label": "Waar het lekt",
-      "question": "Herkent u er een?",
-      "order": "Drie lekken. Wij dichten ze in deze volgorde.",
+    "problems": {
+      "eyebrow": "Herkent u dit?",
+      "title": "Drie plekken waar bedrijven klanten en tijd verliezen",
       "one": {
-        "tag": "Zoekverkeer",
-        "title": "Kopers vinden eerst een ander",
-        "text": "In Google en in ChatGPT. Dus betaalt u voor advertenties. Stopt het budget, dan blijft de telefoon stil.",
+        "title": "Kopers vinden eerst uw concurrent",
+        "text": "In Google en in ChatGPT. Dus betaalt u voor advertenties, en stopt het budget, dan stopt de vraag.",
         "query": "uw klant zoekt",
         "rivals": [
           [
@@ -81,8 +74,7 @@
         "note": "Illustratie"
       },
       "two": {
-        "tag": "Conversie",
-        "title": "Bezoekers zonder koopplannen",
+        "title": "Bezoekers die niet kopen",
         "text": "Het dashboard groeit, de omzet niet. Meer verkeer helpt pas als de juiste mensen komen.",
         "figure": "van ~700 bezoekers",
         "finding": "had geen koopintentie",
@@ -90,9 +82,8 @@
         "note": "Klantdata: uitgeversgroep, 2026"
       },
       "three": {
-        "tag": "Bedrijfsvoering",
-        "title": "Uren aan werk dat AI kan doen",
-        "text": "Uw team doet het met de hand, elke week. Die tijd hoort bij uw klanten.",
+        "title": "Uren aan handwerk",
+        "text": "Gegevens overtypen, dezelfde mail opnieuw, rapporten vanaf nul. AI kan het voorbereiden, u controleert.",
         "tasks": [
           [
             "Klantgegevens overtypen",
@@ -113,224 +104,192 @@
         "note": "Voorbeelden"
       }
     },
-    "approach": {
-      "label": "Wat we bouwen",
-      "title": "Eén samenwerking. Vindbaarheid eerst.",
-      "intro": "We beginnen altijd met de diagnose. Pas als u gevonden wordt, bouwen we verder.",
-      "main": {
-        "when": "Hier begint elke samenwerking",
-        "title": "Gevonden worden in Google en AI",
-        "text": "Uw klant zoekt in Google of vraagt het aan ChatGPT. We zorgen dat uw bedrijf daar staat, bij de vragen waar kopers mee komen.",
-        "parts": [
-          {
-            "name": "SEO",
-            "text": "techniek, pagina's en autoriteit die posities terugbrengen"
-          },
-          {
-            "name": "GEO",
-            "text": "genoemd worden in ChatGPT, Perplexity en Google AI Overviews"
-          },
-          {
-            "name": "Conversie",
-            "text": "bezoekers die willen kopen, en pagina's die hen helpen kiezen"
-          },
-          {
-            "name": "Advies over advertenties",
-            "text": "alleen betalen waar het zich terugverdient"
-          }
-        ]
-      },
-      "next": [
+    "services": {
+      "title": "Wat we voor u doen",
+      "statement": "We beginnen altijd bij uw vindbaarheid. Pas als dat werkt, bouwen we verder.",
+      "cols": [
         {
-          "when": "Vanaf maand 7",
-          "title": "Uw eigen AI-collega",
-          "text": "Hij schrijft concepten en controleert elke week of klanten u vinden. U bepaalt wat hij doet."
+          "title": "Gevonden worden in Google en AI",
+          "text": "U verschijnt bij de vragen waarmee kopers zoeken, in Google, ChatGPT, Perplexity en Google AI Overviews.",
+          "parts": [
+            {
+              "name": "SEO",
+              "text": "Uw website zo inrichten dat Google u hoger toont."
+            },
+            {
+              "name": "GEO",
+              "text": "Generative Engine Optimization: zorgen dat AI-assistenten u noemen als kopers om advies vragen."
+            },
+            {
+              "name": "Conversie",
+              "text": "Pagina's die bezoekers helpen kiezen."
+            },
+            {
+              "name": "Advies over advertenties",
+              "text": "Alleen betalen waar het zich terugverdient."
+            }
+          ]
         },
         {
-          "when": "Zodra u goed gevonden wordt",
+          "title": "Uw eigen AI-collega",
+          "text": "Schrijft concepten en controleert elke week of u gevonden wordt. Niets gaat live zonder uw akkoord.",
+          "parts": []
+        },
+        {
           "title": "Maatwerk voor uw processen",
-          "text": "AI en koppelingen voor offertes, klantvragen en administratie. Minder overtypen, meer tijd voor klanten."
+          "text": "AI en koppelingen voor offertes, klantvragen en administratie, gebouwd voor hoe uw bedrijf werkt.",
+          "parts": []
         }
       ]
     },
     "engine": {
-      "label": "Vanaf maand 7",
-      "title": "Uw eigen AI-collega. Van u, en u bent de baas.",
-      "text": "Wij bouwen en trainen een AI-agent voor uw bedrijf.",
-      "points": [
+      "title": "Uw eigen AI-collega, gebouwd op uw gegevens",
+      "lead": "Getraind op hoe uw bedrijf communiceert, met de Bodhi Engine van AskBodhi. U houdt de regie.",
+      "diagramLabel": "Zo werkt het",
+      "steps": [
         {
-          "title": "Wat hij doet",
-          "text": "Hij schrijft concepten voor uw pagina's. En hij houdt elke week bij of Google en ChatGPT u noemen, of uw concurrent."
+          "name": "Uw gegevens",
+          "text": "Website, Google-cijfers en uw eigen teksten"
         },
         {
-          "title": "Wie beslist",
-          "text": "U. U bepaalt zijn taken, en er gaat niets live zonder uw akkoord."
+          "name": "Concept",
+          "text": "Uw AI-collega schrijft een voorstel"
         },
         {
-          "title": "Van wie hij is",
-          "text": "Van u, zodra de bouw volledig is betaald."
+          "name": "Uw akkoord",
+          "text": "U keurt goed of past aan"
         },
         {
-          "title": "Waar u maandelijks voor betaalt",
-          "text": "€1.950, excl. btw. Daarvoor laten wij hem draaien, onderhouden en verbeteren we hem. Het is geen licentie. Ter vergelijking: een online marketeer in loondienst kost u al snel €4.000 tot €5.500 per maand aan salaris en werkgeverslasten. Uw AI-collega kost minder dan de helft en neemt een deel van dat werk over."
-        },
-        {
-          "title": "Als u stopt",
-          "text": "U houdt een basisversie die u zelf beheert. Daarmee past u uw website aan en ziet u uw Google-cijfers. Onze updates en de overige functies stoppen."
+          "name": "Live",
+          "text": "Pas dan staat het online"
         }
       ],
-      "tech": "Techniek: de Bodhi Engine van AskBodhi.",
-      "example": {
-        "title": "Uw AI-collega",
-        "tag": "Voorbeeld",
-        "waiting": "Wacht op uw akkoord",
-        "draft": "Veelgestelde vragen over levertijd",
-        "draftFor": "Concept voor uw productpagina",
-        "approve": "Akkoord",
-        "edit": "Bekijk en pas aan",
-        "tasks": "Zijn taken, door u ingesteld",
-        "rows": [
-          {
-            "task": "Concepten schrijven",
-            "setting": "Aan"
-          },
-          {
-            "task": "Google en ChatGPT controleren",
-            "setting": "Elke week"
-          },
-          {
-            "task": "Live zetten",
-            "setting": "Alleen na uw akkoord"
-          }
-        ]
-      }
+      "points": [
+        {
+          "title": "Wat het doet",
+          "text": "Schrijft concepten voor uw pagina's en meet elke week of Google en ChatGPT u noemen, of uw concurrent."
+        },
+        {
+          "title": "U beslist",
+          "text": "U bepaalt de taken. Niets gaat live zonder uw akkoord."
+        },
+        {
+          "title": "Van u",
+          "text": "Na de bouw is het van u. Stopt u, dan houdt u een basisversie die u zelf beheert."
+        }
+      ],
+      "price": "€1.950 per maand voor draaien, onderhoud en verbetering. Geen licentie. Excl. btw.",
+      "compare": "Dat is minder dan wat een online marketeer in loondienst kost."
     },
-    "clients": {
-      "label": "Voor wie we werken",
-      "title": "Een handvol bedrijven tegelijk.",
-      "intro": "Van uitgeverij tot financieel adviseur, lokaal en internationaal. Verschillende sectoren, steeds hetzelfde patroon.",
-      "note": "Klanten worden alleen bij naam genoemd met hun toestemming. Cijfers: AskBodhi-analyses, 2026."
+    "midCta": {
+      "title": "Wat kan een AI-collega bij u overnemen?",
+      "text": "Dat bekijken we samen in 30 minuten.",
+      "button": "Plan een gesprek"
+    },
+    "results": {
+      "title": "Resultaten bij klanten",
+      "stats": [
+        {
+          "value": "2×+",
+          "label": "betere gemiddelde positie in Google, jaar op jaar",
+          "who": "Uitgeverij- en drukkerijgroep"
+        },
+        {
+          "value": "~2×",
+          "label": "klikratio binnen één maand",
+          "who": "EximPe, internationale betalingen"
+        }
+      ],
+      "sectors": [
+        "Uitgeverij",
+        "Financieel advies",
+        "Internationale betalingen"
+      ],
+      "sectorsLabel": "Sectoren",
+      "storiesTitle": "Wat we deden",
+      "note": "Klanten worden alleen bij naam genoemd met hun toestemming. Cijfers afgerond, uit Google Search Console, 2026."
     },
     "working": {
-      "label": "Zo werken we samen",
-      "title": "Geen kleine lettertjes. In maand drie kunt u opzeggen.",
+      "title": "Zo werken we samen",
       "steps": [
         {
           "when": "Maand 1",
           "title": "Diagnose",
-          "text": "Waar uw geld en tijd naartoe gaan, en wat het oplevert. U krijgt het zwart op wit."
+          "text": "We brengen in kaart waar uw geld en tijd heen gaan, en wat het oplevert."
         },
         {
           "when": "Maand 2–6",
           "title": "Vindbaarheid herstellen",
-          "text": "De grootste lekken eerst. Elke maand ziet u wat er veranderd is en wat het oplevert."
+          "text": "We pakken de grootste problemen eerst aan en laten elke maand zien wat er veranderde."
         },
         {
           "when": "Maand 3",
           "title": "Evaluatie",
-          "text": "We bespreken de resultaten. Niet tevreden? Zeg in maand drie schriftelijk op. Dan stoppen we eind maand vier."
+          "text": "We bespreken de resultaten, en u kunt schriftelijk opzeggen per eind maand vier."
         },
         {
           "when": "Vanaf maand 7",
           "title": "Doorbouwen",
-          "text": "Uw AI-collega neemt het herhaalwerk over. Daarna pakken we de processen aan."
+          "text": "Uw AI-collega neemt herhaalwerk over, daarna pakken we uw processen aan."
         }
       ],
-      "price": "Maand 1 t/m 6 vanaf €2.450, daarna €1.950 per maand",
-      "priceNote": "Looptijd negen maanden, met een opzegmoment in maand drie. Geen stilzwijgende verlenging. Excl. btw."
-    },
-    "notUs": {
-      "label": "Wat we niet doen",
-      "title": "Liever eerlijk vooraf.",
-      "text": "We werken met een handvol Nederlandse bedrijven tegelijk, vaak zonder eigen marketing- of IT-afdeling. Past het niet, dan zeggen we dat in het eerste gesprek.",
-      "items": [
-        "Geen SEO-bureau dat stopt bij posities",
-        "Geen advertentiebureau dat verdient aan uw mediabudget",
-        "Geen softwareleverancier met een standaardpakket",
-        "Geen losse audits die in een la verdwijnen",
-        "Geen automatisering voordat de groei staat",
-        "Geen social media, logo-ontwerp of losse artikelen"
-      ]
+      "priceA": "Maand 1 t/m 6: vanaf €2.450 per maand.",
+      "priceB": "Vanaf maand 7: €1.950 per maand.",
+      "priceNote": "Looptijd negen maanden, opzegmoment in maand drie, geen stilzwijgende verlenging. Bedragen excl. btw.",
+      "fit": "We passen het best bij Nederlandse mkb-bedrijven zonder eigen marketing- of IT-afdeling. Past het niet, dan zeggen we dat in het eerste gesprek."
     },
     "faq": {
-      "label": "Vragen",
-      "title": "Wat ondernemers ons als eerste vragen",
+      "eyebrow": "Vragen",
+      "title": "Veelgestelde vragen",
       "items": [
         {
           "q": "Wat doet AskBodhi precies?",
-          "a": "We zorgen dat mkb-bedrijven gevonden worden in Google en in AI-assistenten zoals ChatGPT (SEO en GEO). Staat dat fundament, dan bouwen we een eigen AI-collega voor uw bedrijf en halen we handwerk uit uw processen. Eén samenwerking, altijd in die volgorde."
-        },
-        {
-          "q": "Wat is een AI-collega?",
-          "a": "Een AI-agent die wij bouwen en trainen voor uw bedrijf. Hij schrijft concepten voor uw pagina's en houdt elke week bij of Google en ChatGPT u noemen, of uw concurrent. U bepaalt zijn taken. Er gaat niets live zonder uw akkoord."
-        },
-        {
-          "q": "Wat bedoelen jullie met verspilling?",
-          "a": "Alles waar u geld of tijd in steekt dat geen klanten of omzet oplevert. Een advertentiebudget dat het werk doet van organisch verkeer dat ontbreekt of wegzakt, bezoekers die nooit kopen, en handwerk dat een systeem of AI beter kan doen."
+          "a": "We zorgen dat mkb-bedrijven gevonden worden in Google en in AI-assistenten zoals ChatGPT. Werkt dat, dan bouwen we een eigen AI-collega en maatwerk voor uw processen. Altijd in die volgorde."
         },
         {
           "q": "Wat is GEO?",
-          "a": "GEO staat voor Generative Engine Optimization: zorgen dat AI-assistenten zoals ChatGPT, Perplexity en Google AI Overviews uw bedrijf noemen als iemand om advies vraagt. Het bouwt voort op een goed SEO-fundament, daarom doen we die twee samen."
+          "a": "GEO staat voor Generative Engine Optimization. Het zorgt dat ChatGPT, Perplexity en Google AI Overviews uw bedrijf noemen als iemand om advies vraagt. Steeds meer kopers beginnen hun zoektocht daar."
+        },
+        {
+          "q": "Wat is een AI-collega?",
+          "a": "Een AI-agent die wij bouwen en trainen op uw bedrijf. Die schrijft concepten voor uw pagina's en meet elke week of Google en ChatGPT u noemen. Niets gaat live zonder uw akkoord."
         },
         {
           "q": "Is dit niet gewoon een SEO-bureau?",
-          "a": "We doen SEO en GEO, en daar beginnen we altijd. Het verschil zit in wat daarna komt. Een SEO-bureau stopt bij posities. Wij bouwen door: aan een eigen AI-collega en aan processen met minder handwerk."
+          "a": "We beginnen met SEO en GEO, en bouwen daarna door aan uw AI-collega en uw processen. Advertenties beheren we niet, we adviseren alleen waar ze zich terugverdienen. Het doel is een lagere advertentierekening."
         },
         {
-          "q": "Wat betaal ik vanaf maand 7?",
-          "a": "In maand 1 tot en met 6 betaalt u de bouwfase, vanaf €2.450 per maand. Vanaf maand 7 betaalt u €1.950 per maand. Daarvoor laten wij uw AI-collega draaien, onderhouden en verbeteren we hem. Het is geen licentie. Alle bedragen zijn exclusief btw."
+          "q": "Wat kost het?",
+          "a": "Maand 1 tot en met 6 kosten vanaf €2.450 per maand. Vanaf maand 7 betaalt u €1.950 per maand voor draaien, onderhoud en verbetering van uw AI-collega. Alle bedragen zijn excl. btw."
         },
         {
-          "q": "Zit ik er voor altijd aan vast?",
-          "a": "Nee. De samenwerking duurt negen maanden en wordt niet stilzwijgend verlengd. Daarna kiest u zelf of wij uw AI-collega blijven onderhouden. Stopt u? Dan houdt u een basisversie die u zelf beheert. Daarmee past u uw website aan en ziet u uw Google-cijfers. Onze updates en de overige functies stoppen."
-        },
-        {
-          "q": "Doen jullie ook Google Ads?",
-          "a": "Nee, we beheren geen advertenties. We adviseren wanneer ze zich terugverdienen naast organisch verkeer. Het doel is een lagere advertentierekening, niet een hogere."
-        },
-        {
-          "q": "We hebben geen CTO of marketingafdeling. Is dat een probleem?",
-          "a": "Nee, juist dan zijn we nuttig. We nemen de keuzes over groei en AI voor onze rekening die anders bij niemand liggen. Als externe partner, niet als interim-kracht."
-        },
-        {
-          "q": "Van wie is de AI-collega?",
-          "a": "Van u, zodra de bouw volledig is betaald. Dat geldt ook voor uw website, uw content en uw gegevens. Onze algemene methode en techniek blijven van ons. U mag blijven gebruiken wat daarvan in uw AI-collega zit."
+          "q": "Van wie is het, en zit ik eraan vast?",
+          "a": "Wat we bouwen, is van u zodra het is betaald. Onze algemene methode en techniek blijven van ons. De looptijd is negen maanden, met een opzegmoment in maand drie en zonder stilzwijgende verlenging."
         },
         {
           "q": "Wanneer zien we resultaat?",
-          "a": "De eerste meetbare beweging zien we doorgaans in maand twee. In maand één spreken we af wat we meten, in maand drie bespreken we samen of het werkt."
+          "a": "De eerste meetbare beweging zien we doorgaans in maand twee. In maand één spreken we af wat we meten. In maand drie bespreken we samen of het werkt."
         }
       ]
     },
     "cta": {
-      "title": "Zie waar u klanten misloopt.",
-      "text": "<n>14</n> stappen, ongeveer <n>10</n> minuten. U ziet waar de grootste verspilling zit en wat u als eerste aanpakt. Gratis.",
+      "title": "Zie waar kopers u missen.",
+      "text": "Vul uw website in. In ongeveer een minuut ziet u waar u klanten verliest, met bewijs. Gratis.",
       "primary": "Doe de gratis scan",
-      "textOneScreen": "Eén scherm, geen vragenlijst. U ziet waar kopers u missen, met bewijs erbij. Daarna kunt u een gesprek plannen, als u dat wilt.",
       "call": "Plan een gesprek van 30 min",
       "callShort": "Gesprek",
       "whatsapp": "WhatsApp ons",
-      "whatsappMessage": "Hallo AskBodhi, ik wil graag weten wat jullie voor ons bedrijf kunnen doen."
-    },
-    "scanBand": {
-      "title": "Vinden uw klanten u, of uw concurrent?",
-      "text": "<n>14</n> stappen, ongeveer <n>10</n> minuten. Gratis.",
-      "textOneScreen": "Vul uw website in en zie waar kopers u missen, met bewijs. Gratis."
-    },
-    "midCta": {
-      "engine": {
-        "title": "Wat zou een AI-collega bij u overnemen?",
-        "text": "In 30 minuten kijken we welk herhaalwerk hij bij u kan doen, en wat u zelf blijft beslissen."
-      }
+      "whatsappMessage": "Hallo AskBodhi, ik wil graag weten wat u voor ons bedrijf kunt doen.",
+      "company": "Gevestigd in Hilversum · KvK 42104155"
     }
   },
   "footer": {
-    "tagline": "Word gevonden in Google én ChatGPT. Groei zonder verspilling.",
-    "services": "Wat we bouwen",
+    "tagline": "Groei zonder verspilling.",
+    "services": "Wat we doen",
     "serviceLinks": [
       {
         "name": "Gevonden worden in Google en AI",
-        "href": "/#approach"
+        "href": "/#services"
       },
       {
         "name": "Uw eigen AI-collega",
@@ -338,21 +297,21 @@
       },
       {
         "name": "Maatwerk voor uw processen",
-        "href": "/#approach"
+        "href": "/#services"
       }
     ],
     "company": "Bedrijf",
     "companyLinks": [
       {
-        "name": "Klanten",
-        "href": "/#clients"
+        "name": "Resultaten",
+        "href": "/#results"
       },
       {
         "name": "Gratis scan",
         "href": "/assessment"
       },
       {
-        "name": "Kennismaking",
+        "name": "Plan een gesprek",
         "href": "/contact"
       }
     ],
@@ -378,28 +337,29 @@
     "copyright": "© {year} 64 B.V. Alle rechten voorbehouden."
   },
   "contact": {
-    "label": "Kennismaking",
-    "title": "Plan een kennismaking",
-    "description": "Vertel kort waar uw bedrijf staat. We reageren met een voorstel voor een gesprek van 30 minuten. Geen verkooppraatje: past het niet, dan zeggen we dat.",
-    "successTitle": "Dank u wel.",
-    "successMessage": "We hebben uw bericht ontvangen en nemen contact met u op om een moment te plannen.",
+    "label": "Gesprek",
+    "title": "Plan een gesprek van 30 minuten",
+    "description": "We kijken samen waar uw bedrijf klanten, geld of tijd verliest, en wat u als eerste aanpakt. Past het niet, dan zeggen we dat.",
+    "bookButton": "Kies een moment in de agenda",
+    "whatsapp": "WhatsApp ons",
+    "whatsappMessage": "Hallo AskBodhi, ik wil graag een gesprek plannen.",
+    "formIntro": "Of stuur ons een bericht. We reageren met een voorstel voor een moment.",
+    "successTitle": "Dank u.",
+    "successMessage": "We hebben uw bericht ontvangen en stellen een moment voor.",
     "form": {
       "nameLabel": "Uw naam",
       "namePlaceholder": "Uw naam",
       "emailLabel": "E-mailadres",
       "emailPlaceholder": "u@bedrijf.nl",
       "websiteLabel": "Website",
-      "websitePlaceholder": "https://uwbedrijf.nl",
+      "websitePlaceholder": "uwbedrijf.nl",
       "messageLabel": "Waar wilt u het over hebben?",
-      "messagePlaceholder": "Bijvoorbeeld: ons organisch verkeer daalt, we zijn afhankelijk van advertenties, of we willen weten wat AI voor ons kan doen.",
+      "messagePlaceholder": "Bijvoorbeeld: ons verkeer uit Google daalt, of we willen weten wat AI voor ons kan doen.",
       "submitButton": "Verstuur",
       "submittingButton": "Bezig met versturen…",
       "disclaimer": "We gebruiken uw gegevens alleen om op uw bericht te reageren. Zie onze <link>privacyverklaring</link>.",
-      "error": "Er ging iets mis bij het versturen. Probeer het opnieuw of mail naar info@askbodhi.ai."
-    },
-    "bookButton": "Kies direct een moment in de agenda",
-    "whatsapp": "WhatsApp ons",
-    "whatsappMessage": "Hallo AskBodhi, ik wil graag een kennismaking plannen."
+      "error": "Het versturen is niet gelukt. Probeer het opnieuw of mail naar info@askbodhi.ai."
+    }
   },
   "assessmentForm": {
     "intro": {
@@ -598,7 +558,9 @@
   "scanForm": {
     "label": "Uw website",
     "placeholder": "uwbedrijf.nl",
-    "submit": "Scan mijn website"
+    "submit": "Scan mijn website",
+    "hint": "Gratis. In ongeveer een minuut ziet u waar kopers u missen.",
+    "call": "Of plan een gesprek van 30 minuten"
   },
   "report": {
     "aria": "Voorbeeld van een scanrapport",
@@ -617,14 +579,17 @@
     "seconds": "{value} s"
   },
   "notFound": {
-    "title": "Deze pagina bestaat niet (meer)",
+    "title": "Deze pagina bestaat niet",
     "text": "Misschien is het adres veranderd of zit er een tikfout in. Vanaf de homepage vindt u alles terug.",
     "home": "Naar de homepage",
     "scan": "Doe de gratis scan"
   },
   "reportOneScreen": {
-    "aria": "Voorbeeld van een scanresultaat",
-    "for": "Scan van",
+    "aria": "Voorbeeld van een scanrapport",
+    "for": "Scanrapport",
+    "domain": "uwbedrijf.nl",
+    "date": "Gemeten in Google, AI-antwoorden en op mobiel",
+    "example": "Voorbeeld",
     "heading": "Hier missen kopers u",
     "first": "Pak dit eerst aan",
     "you": "U",
@@ -635,20 +600,20 @@
     },
     "ai": {
       "title": "AI-antwoorden",
-      "text": "AI noemt u bij geen van de 5 geteste vragen, en uw concurrent bij 4."
+      "text": "AI noemt u bij geen van de 5 geteste vragen, uw concurrent bij 4."
     },
     "mobile": {
       "title": "Mobiele website",
-      "text": "Uw homepage laadt in 4,8 seconden. 2,5 is goed."
+      "text": "Uw homepage laadt in 4,8 seconden. Onder 2,5 is goed."
     }
   },
   "oneScan": {
     "form": {
       "heading": "Waar missen kopers uw bedrijf?",
-      "lead": "Eén scherm, geen vragenlijst. We meten hoe u gevonden wordt in Google en in AI-antwoorden, en hoe snel uw website is op mobiel.",
+      "lead": "We meten hoe u gevonden wordt in Google en in AI-antwoorden, en hoe snel uw website is op mobiel. Gratis, in ongeveer een minuut.",
       "points": [
         "Gratis, klaar in ongeveer een minuut",
-        "Bewijs per onderwerp, geen cijfer uit de lucht",
+        "Bewijs per onderwerp",
         "Daarna een gesprek, alleen als u dat wilt"
       ],
       "website": "Uw website",
@@ -675,11 +640,11 @@
       "metaTitle": "Uw scanresultaat",
       "for": "Scan van",
       "headingLeaks": "Hier missen kopers u",
-      "headingNone": "Geen grote lekken gevonden",
+      "headingNone": "We vonden geen grote problemen",
       "headingWaiting": "We meten uw website",
-      "waiting": "Dit duurt meestal minder dan een minuut. Deze pagina werkt zichzelf bij.",
+      "waiting": "Dit duurt meestal ongeveer een minuut. Deze pagina werkt zichzelf bij.",
       "private": "Alleen wie deze link heeft, kan dit resultaat openen. Bewaar hem gerust.",
-      "leaksHeading": "De grootste lekken",
+      "leaksHeading": "De grootste problemen",
       "first": "Pak dit eerst aan",
       "notMeasured": "niet gemeten",
       "notMeasuredText": "Deze meting is niet gelukt. Dat zegt niets over uw website; we kijken er in het gesprek zelf naar.",

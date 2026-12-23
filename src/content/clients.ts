@@ -1,85 +1,64 @@
 /*
- * Client showcase. Purpose: show how we work, not divulge client data.
- * Rules: high level only (multiples, direction), no raw client metrics, no page counts.
- * Named only with written consent (EximPe: yes; others anonymised).
- * Figures are rounded from Google Search Console, 2026. Ahrefs disagrees with GSC
- * on EximPe traffic, so no visit counts are shown.
+ * Client stories on the homepage (Results section). Purpose: show how we work, not divulge client data.
+ * Rules: high level only (multiples, direction), no raw client metrics, no page counts, at most two sentences.
+ * Named only with written consent (EximPe: yes; others anonymised). No logos.
+ * Figures are rounded from Google Search Console, 2026. Ahrefs disagrees with GSC on EximPe traffic,
+ * so no visit counts are shown. The source note lives in messages → home.results.note.
  */
 
 export type ClientCard = {
-  flag: string;
   sector: string;
-  status: string;
   title: string;
   text: string;
   highlight?: { value: string; label: string };
-  open?: string;
   did: string[];
 };
 
-export const CLIENTS: Record<"nl" | "en", { didLabel: string; openLabel: string; note: string; cards: ClientCard[] }> = {
+export const CLIENTS: Record<"nl" | "en", { cards: ClientCard[] }> = {
   nl: {
-    didLabel: "Wat we doen",
-    openLabel: "Nog open",
-    note: "Klanten worden alleen bij naam genoemd met hun toestemming. Cijfers afgerond, uit Google Search Console, 2026.",
     cards: [
       {
-        flag: "🇳🇱",
         sector: "Uitgeverij- en drukkerijgroep",
-        status: "Loopt nu",
-        title: "Posities fors omhoog. Daarna zochten we uit waar de klikken bleven.",
-        text: "De posities in Google verbeterden flink, maar het aantal klikken groeide niet mee: AI-overzichten beantwoorden steeds meer zoekvragen zelf. We hebben de leadmeting op orde gebracht, zodat alleen echte aanvragen meetellen, en de site wordt opnieuw gebouwd.",
-        highlight: { value: "2×+", label: "betere gemiddelde positie in Google dan een jaar eerder" },
+        title: "Posities fors omhoog, daarna de klikken terugvinden",
+        text: "De posities in Google verbeterden flink, maar AI-overzichten beantwoorden steeds meer zoekvragen zelf. We brachten de leadmeting op orde en bouwen de site opnieuw.",
+        highlight: { value: "2×+", label: "betere gemiddelde positie in Google, jaar op jaar" },
         did: ["SEO", "GEO-diagnose", "Leadmeting", "Herbouw"],
       },
       {
-        flag: "🇳🇱",
         sector: "Financieel adviseur · 't Gooi",
-        status: "Loopt nu",
-        title: "Een nieuwe website in drie maanden. En die is van hen.",
-        text: "Gebouwd om gevonden te worden in zoekmachines en AI-antwoorden, met lokale pagina's waar die nog ontbraken. Een adviseur keurt elke adviespagina in het CMS goed voordat die online gaat. Die stap zit in het systeem, niet in iemands geheugen. Code, content en hosting zijn bij oplevering van de klant.",
+        title: "Een nieuwe website in drie maanden, van hen",
+        text: "Gebouwd om gevonden te worden in Google en in AI-antwoorden, met lokale pagina's. Een adviseur keurt elke adviespagina goed voordat die online gaat.",
         did: ["SEO", "GEO", "Goedkeuring in het CMS", "Eigendom"],
       },
       {
-        flag: "🇮🇳",
         sector: "EximPe · internationale betalingen",
-        status: "2026",
         title: "Van blogverkeer naar tools die kopers gebruiken",
-        text: "We hebben de site omgebouwd van vooral blogartikelen naar handelstools en betaalpagina's die naar elkaar verwijzen. Google toont die pagina's nu veel vaker, en na nieuwe titels en beschrijvingen werd er ongeveer twee keer zo vaak doorgeklikt. Betere posities hielpen daarbij mee.",
-        highlight: { value: "~2×", label: "klikratio binnen één maand, na nieuwe titels en beschrijvingen" },
+        text: "We bouwden de site om van blogartikelen naar handelstools en betaalpagina's. Na nieuwe titels en beschrijvingen werd er ongeveer twee keer zo vaak doorgeklikt.",
+        highlight: { value: "~2×", label: "klikratio binnen één maand" },
         did: ["SEO", "Contentstructuur", "Conversie"],
       },
     ],
   },
   en: {
-    didLabel: "What we do",
-    openLabel: "Still open",
-    note: "Clients are named only with their consent. Figures rounded, from Google Search Console, 2026.",
     cards: [
       {
-        flag: "🇳🇱",
         sector: "Publishing and print group",
-        status: "Running now",
-        title: "Rankings up sharply. Then we found where the clicks went.",
-        text: "Google rankings improved substantially, but clicks didn't follow: AI Overviews now answer more of these searches directly. We fixed lead tracking so real enquiries are counted, and the site is being rebuilt.",
+        title: "Rankings up sharply, then finding the clicks again",
+        text: "Google rankings improved a lot, but AI overviews now answer more and more searches themselves. We fixed the lead tracking and are rebuilding the site.",
         highlight: { value: "2×+", label: "better average Google position, year on year" },
         did: ["SEO", "GEO diagnosis", "Lead tracking", "Rebuild"],
       },
       {
-        flag: "🇳🇱",
         sector: "Financial adviser · 't Gooi",
-        status: "Running now",
-        title: "A new website in three months. And they own it.",
-        text: "Built for search and AI answers, with local pages where there were none. An adviser signs off every advice page inside the CMS, so that step isn't left to memory. Code, content and hosting belong to the client at handover.",
-        did: ["SEO", "GEO", "Sign-off in the CMS", "Ownership"],
+        title: "A new website in three months, and they own it",
+        text: "Built to be found in Google and in AI answers, with local pages. An adviser approves every advice page before it goes live.",
+        did: ["SEO", "GEO", "Approval in the CMS", "Ownership"],
       },
       {
-        flag: "🇮🇳",
-        sector: "EximPe · cross-border payments",
-        status: "2026",
+        sector: "EximPe · international payments",
         title: "From blog traffic to tools buyers use",
-        text: "We moved the site from blog posts to trade tools and payment pages that link to each other. Google now shows those pages far more often, and after title and snippet fixes, people clicked through about twice as often. Better rankings helped too.",
-        highlight: { value: "~2×", label: "click-through rate in one month, after title and snippet fixes" },
+        text: "We rebuilt the site from blog posts into trade tools and payment pages. After new titles and descriptions, people clicked through about twice as often.",
+        highlight: { value: "~2×", label: "click-through rate within one month" },
         did: ["SEO", "Content structure", "Conversion"],
       },
     ],

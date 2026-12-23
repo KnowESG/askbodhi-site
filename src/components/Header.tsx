@@ -8,10 +8,10 @@ import LogoMark from "./LogoMark";
 import CallLink from "./CallLink";
 
 const ANCHORS = [
-  { href: "/#leaks", key: "leaks" },
-  { href: "/#approach", key: "approach" },
+  { href: "/#problems", key: "problems" },
+  { href: "/#services", key: "services" },
   { href: "/#engine", key: "engine" },
-  { href: "/#clients", key: "clients" },
+  { href: "/#results", key: "results" },
   { href: "/#faq", key: "faq" },
 ] as const;
 

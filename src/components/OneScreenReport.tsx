@@ -7,19 +7,20 @@ import "./scan-report.css";
 const YOU = 4;
 const COMPETITOR = 31;
 
-/** Example result of the one-screen scan: evidence per topic, no score. Shown when ONE_SCREEN_SCAN is on. */
+/** Example result of the free scan, styled as a printed report page: evidence per topic, no score. */
 export default function OneScreenReport() {
   const t = useTranslations("reportOneScreen");
-  const report = useTranslations("report");
 
   return (
-    <section className="sr" aria-label={t("aria")}>
-      <div className="sr__top">
-        <LogoMark size={30} />
-        <p>
-          {t("for")} <strong>{report("domain")}</strong>
-        </p>
-        <span className="sr__example">{report("example")}</span>
+    <section className="sr sr--sheet" aria-label={t("aria")}>
+      <div className="sr__head">
+        <LogoMark size={28} />
+        <div>
+          <p className="sr__doc">{t("for")}</p>
+          <p className="sr__domain">{t("domain")}</p>
+          <p className="sr__meta">{t("date")}</p>
+        </div>
+        <span className="sr__example">{t("example")}</span>
       </div>
       {/* Example text, so no real headings: they would mix with the page outline */}
       <p className="sr__title">{t("heading")}</p>
