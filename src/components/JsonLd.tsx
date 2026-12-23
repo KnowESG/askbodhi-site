@@ -23,8 +23,8 @@ const copy = {
   nl: {
     slogan: "Word gevonden in Google én ChatGPT.",
     orgDescription:
-      "AskBodhi is een groeipartner in SEO en GEO voor het Nederlandse mkb. We zorgen dat een bedrijf gevonden wordt in Google en in AI-assistenten zoals ChatGPT. Staat dat fundament, dan bouwen we een eigen AI-collega die het bedrijf zelf bezit, en maatwerk dat handwerk uit de processen haalt.",
-    serviceName: "Groeipartnerschap: vindbaarheid eerst",
+      "AskBodhi helpt het Nederlandse mkb groeien met drie dingen: gevonden worden in Google en AI-assistenten zoals ChatGPT (SEO en GEO), een eigen AI-collega die het bedrijf zelf bezit, en maatwerk: AI en koppelingen voor de processen. Meestal begint het bij vindbaarheid; een AI-collega of maatwerk kan ook los.",
+    serviceName: "Vindbaarheid, AI-collega en maatwerk",
     services: [
       {
         name: "Gevonden worden in Google en AI",
@@ -32,22 +32,22 @@ const copy = {
           "SEO en GEO: techniek, pagina's en autoriteit voor betere posities in Google, en genoemd worden in ChatGPT, Perplexity en Google AI Overviews. Plus conversie en advies over wanneer advertenties zich terugverdienen.",
       },
       {
-        name: "Uw eigen AI-collega",
+        name: "AI-collega",
         description:
-          "Een AI-agent die AskBodhi bouwt en traint voor het bedrijf (techniek: de Bodhi Engine). Schrijft concepten en controleert elke week of Google en ChatGPT het bedrijf noemen of een concurrent. Er gaat niets live zonder akkoord, en de klant bezit hem.",
+          "Een AI-agent die AskBodhi bouwt en traint op de gegevens van het bedrijf (techniek: de Bodhi Engine). Controleert elke dag of aanvragen aankomen, beantwoordt vragen over de eigen cijfers met de bron erbij, maakt websitewijzigingen klaar ter goedkeuring, houdt concurrenten in beeld en meet elke week of Google en ChatGPT het bedrijf noemen. Niets gaat live zonder akkoord; de klant bezit het."
       },
       {
-        name: "Maatwerk voor uw processen",
+        name: "Maatwerk: AI en koppelingen",
         description:
-          "AI en koppelingen voor offertes, klantvragen en administratie: minder overtypen, meer tijd voor klanten.",
+          "Tools en koppelingen op maat voor een concreet probleem, zoals goedkeuringsstappen in de website, leadmeting en het voorbereiden van offertes en klantvragen. Vaste prijs na een gesprek; na betaling eigendom van de klant. Kan los, zonder SEO-traject."
       },
     ],
   },
   en: {
     slogan: "Get found in Google and ChatGPT.",
     orgDescription:
-      "AskBodhi is an SEO and GEO growth partner for Dutch SMEs. We make sure a company gets found in Google and in AI assistants such as ChatGPT. Once that foundation stands, we build an AI colleague the company owns, and custom work that takes manual tasks out of its processes.",
-    serviceName: "Growth partnership: findability first",
+      "AskBodhi helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT (SEO and GEO), an AI colleague the company owns, and custom work: AI and integrations for its processes. It usually starts with findability; an AI colleague or custom work can also start on its own.",
+    serviceName: "Findability, AI colleague and custom work",
     services: [
       {
         name: "Get found in Google and AI",
@@ -55,14 +55,14 @@ const copy = {
           "SEO and GEO: technical work, pages and authority for better Google rankings, and being named in ChatGPT, Perplexity and Google AI Overviews. Plus conversion, and advice on when ads pay for themselves.",
       },
       {
-        name: "Your own AI colleague",
+        name: "AI colleague",
         description:
-          "An AI agent AskBodhi builds and trains for the company (technology: the Bodhi Engine). It drafts content and checks every week whether Google and ChatGPT name the company or a competitor. Nothing goes live without approval, and the client owns it.",
+          "An AI agent AskBodhi builds and trains on the company's data (technology: the Bodhi Engine). It checks every day that enquiries arrive, answers questions about the company's own numbers with the source, prepares website changes for approval, keeps competitors in view and measures every week whether Google and ChatGPT name the company. Nothing goes live without approval; the client owns it."
       },
       {
-        name: "Custom work for your processes",
+        name: "Custom work: AI and integrations",
         description:
-          "AI and integrations for quotes, customer questions and admin: less retyping, more time for customers.",
+          "Tools and integrations built for a specific problem, such as approval steps in the website, lead tracking, and preparing quotes and customer questions. Fixed price after a conversation; owned by the client once paid. Can start on its own, without an SEO project."
       },
     ],
   },

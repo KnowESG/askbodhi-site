@@ -1,13 +1,14 @@
 # AskBodhi
 
-> Get found in Google and ChatGPT. AskBodhi (askbodhi.ai) is an SEO and GEO growth partner for Dutch SMEs, a trade name of 64 B.V. in Hilversum, the Netherlands. It first makes sure a company gets found in Google and in AI assistants such as ChatGPT, Perplexity and Google AI Overviews. Once that works, it builds the company its own AI colleague, and custom work that takes manual tasks out of its processes.
+> Get found in Google and ChatGPT. AskBodhi (askbodhi.ai) helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT, Perplexity and Google AI Overviews (SEO and GEO); an AI colleague of their own; and custom work: AI tools and integrations for their processes. A trade name of 64 B.V. in Hilversum, the Netherlands.
 
 Key facts:
 - Market: small and mid-sized companies in the Netherlands, often without their own marketing or IT team. Website in Dutch and English.
-- Order of work: month 1 diagnosis; months 2–6 findability in Google and AI (SEO, GEO, conversion, advice on ads); from month 7 the client's own AI colleague; custom process work once the client is found well.
-- The AI colleague drafts content and checks every week whether Google and ChatGPT name the company or a competitor. Nothing goes live without the client's approval. The underlying technology is called the Bodhi Engine.
-- Terms: nine-month term with a written-notice exit in month three, no automatic renewal. Partnerships from approx. €2,450 a month excl. VAT.
-- The client owns what is built for them once paid for: the AI colleague, website, content and data. AskBodhi sells no software licences.
+- Entry points: most clients start with findability (SEO and GEO), but an AI colleague or custom work can also start on its own, from month one.
+- The AI colleague (technology: the Bodhi Engine) checks every day that website enquiries arrive, answers questions about the client's own numbers with the source, prepares website changes for approval, keeps competitors in view, and measures every week whether Google and ChatGPT name the client. Nothing goes live without the client's approval.
+- Custom work: tools and integrations for a specific problem, for example approval steps in a website or lead tracking. Fixed price after a conversation.
+- Growth partnership terms: from approx. €2,450 a month excl. VAT in months 1–6, then €1,950 a month; nine-month term with an option to cancel in month three, no automatic renewal.
+- The client owns what is built for them once paid for. AskBodhi sells no software licences.
 - Not offered: ad management, standalone audits, social media, logo design, one-off articles.
 
 ## Pages
