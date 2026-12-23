@@ -358,3 +358,13 @@
 
 /* Hero headline: break between phrases ("Grow without / the waste."), never leave one word alone */
 .ab-hero h1, .ab-hero h1 em { text-wrap: balance; }
+
+/* Trust line: a dot before every item, so a wrapped line never starts with a stray separator */
+.ab-trust { gap: 6px 20px; }
+.ab-trust li::before, .ab-trust li + li::before {
+  content: ""; display: inline-block; width: 5px; height: 5px; border-radius: 50%;
+  background: var(--color-teal-bright); margin-right: 8px; vertical-align: middle;
+}
+
+/* Numbers inside sentences: body font with even-width digits. The mono font gave "4.8" a full-width point ("4 . 8"). */
+.ab-num { font-family: inherit; font-variant-numeric: tabular-nums; }
