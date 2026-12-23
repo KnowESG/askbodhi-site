@@ -267,34 +267,21 @@ export async function Engine({ locale }: { locale: string }) {
 
 /* ---------------- Mid-page call to action ---------------- */
 
-/** A short break between sections: book a call or take the scan. `topic` picks the copy in home.midCta. */
-export async function MidCta({ locale, topic }: { locale: string; topic: "engine" | "clients" }) {
+/** A short break after the AI colleague: book a call. The scan already has its own moments (hero, after the leaks, the end). */
+export async function MidCta({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home" });
   return (
-    <section className="ab-mid" aria-labelledby={`mid-${topic}-title`}>
+    <section className="ab-mid" aria-labelledby="mid-engine-title">
       <div className="ab-wrap ab-mid__inner">
         <div>
-          <h2 id={`mid-${topic}-title`}>{t(`midCta.${topic}.title`)}</h2>
-          <p>{t(`midCta.${topic}.text`)}</p>
+          <h2 id="mid-engine-title">{t("midCta.engine.title")}</h2>
+          <p>{t("midCta.engine.text")}</p>
         </div>
         <div className="ab-mid__btns">
-          {topic === "engine" ? (
-            <>
-              <CallLink place={`mid-${topic}`} className="ab-btn ab-btn--primary">
-                {t("cta.call")}
-                <Arrow />
-              </CallLink>
-              <Link href="/assessment" className="ab-btn ab-btn--ghost">{t("cta.primary")}</Link>
-            </>
-          ) : (
-            <>
-              <Link href="/assessment" className="ab-btn ab-btn--primary">
-                {t("cta.primary")}
-                <Arrow />
-              </Link>
-              <CallLink place={`mid-${topic}`} className="ab-btn ab-btn--ghost">{t("cta.call")}</CallLink>
-            </>
-          )}
+          <CallLink place="mid-engine" className="ab-btn ab-btn--primary">
+            {t("cta.call")}
+            <Arrow />
+          </CallLink>
         </div>
       </div>
     </section>
@@ -326,9 +313,9 @@ export async function Working({ locale }: { locale: string }) {
             <strong>{t("price")}</strong>
             <span>{t("priceNote")}</span>
           </p>
-          <Link href="/assessment" className="ab-btn ab-btn--primary">
-            {cta("primary")}
-          </Link>
+          <CallLink place="price" className="ab-btn ab-btn--primary">
+            {cta("call")}
+          </CallLink>
         </div>
       </div>
     </section>

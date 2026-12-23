@@ -35,9 +35,8 @@ export default async function Home({ params }: Props) {
           <ScanBand locale={locale} />
           <Approach locale={locale} />
           <Engine locale={locale} />
-          <MidCta locale={locale} topic="engine" />
+          <MidCta locale={locale} />
           <Clients locale={locale} />
-          <MidCta locale={locale} topic="clients" />
           <Working locale={locale} />
           <NotUs locale={locale} />
           <Faq locale={locale} />
