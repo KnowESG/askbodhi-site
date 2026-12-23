@@ -35,3 +35,14 @@
   .sr { padding: 20px; }
   .sr__title { font-size: 24px; }
 }
+
+/* One-screen scan example: evidence per topic */
+.sr__finding { padding: 14px 0; border-top: 1px solid var(--color-stone-200); }
+.sr .sr__finding p { margin-top: 4px; font-size: 15px; color: var(--color-stone-700); }
+.sr .sr__finding .sr__topic { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0; font-size: 16px; font-weight: 600; color: var(--color-charcoal); }
+.sr p.sr__title { margin: 14px 0; }
+.sr__versus { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 4px 10px; margin-top: 8px; font-size: 13px; color: var(--color-stone-600); }
+.sr__versus i { height: 8px; border-radius: 4px; background: var(--color-stone-200); overflow: hidden; }
+.sr__versus b { display: block; height: 100%; border-radius: 4px; background: var(--color-stone-500); }
+.sr__versus .is-you b { background: var(--color-ember); }
+.sr__versus em { font-family: var(--font-mono); font-style: normal; color: var(--color-charcoal); }
