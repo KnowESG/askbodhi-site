@@ -2,10 +2,14 @@ import type { ReactNode } from "react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import ExampleReport from "@/components/ExampleReport";
+import { MonoNumbers } from "@/components/MonoNumbers";
+import OneScreenReport from "@/components/OneScreenReport";
 import WebsiteForm from "@/components/WebsiteForm";
+import { ONE_SCREEN_SCAN } from "@/lib/flags";
+import "./offer.css";
 
 /*
- * Homepage v7, "Groeien zonder verspilling". Server components only, so every word
+ * Homepage v8: found in Google and AI first, then the AI colleague and custom work. Server components only, so every word
  * is in the HTML that Google and AI crawlers receive. Copy lives in messages/*.json → home.
  */
 
@@ -42,7 +46,7 @@ export async function Hero({ locale }: { locale: string }) {
           </ul>
         </div>
         <div className="ab-hero__report">
-          <ExampleReport />
+          {ONE_SCREEN_SCAN ? <OneScreenReport /> : <ExampleReport />}
         </div>
       </div>
     </section>
@@ -53,11 +57,6 @@ export async function Hero({ locale }: { locale: string }) {
 
 // 25 of ~700 visitors showed buying intent (client data, 2026)
 const BUYER_SHARE = `${(25 / 700) * 100}%`;
-
-/** Numbers are always set in the mono font. */
-function withMonoNumbers(text: string) {
-  return text.split(/(\d+)/).map((part, i) => (i % 2 ? <span key={i} className="ab-num">{part}</span> : part));
-}
 
 export async function Leaks({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home" });
@@ -85,9 +84,9 @@ export async function Leaks({ locale }: { locale: string }) {
                   <li key={name} className="ab-leak__row">{name} <span>{place}</span></li>
                 ))}
               </ul>
-              <p className="ab-leak__divider">{withMonoNumbers(t("leaks.one.divider"))}</p>
+              <p className="ab-leak__divider"><MonoNumbers text={t("leaks.one.divider")} /></p>
               <p className="ab-leak__row ab-leak__row--loss">
-                {t("leaks.one.you")} <span>{withMonoNumbers(t("leaks.one.youPlace"))}</span>
+                {t("leaks.one.you")} <span><MonoNumbers text={t("leaks.one.youPlace")} /></span>
               </p>
               <p className="ab-leak__note">{t("leaks.one.note")}</p>
             </div>
@@ -108,8 +107,8 @@ export async function Leaks({ locale }: { locale: string }) {
               <div className="ab-leak__bar" aria-hidden="true">
                 <span style={{ width: BUYER_SHARE }} />
               </div>
-              <p className="ab-leak__buyers">{withMonoNumbers(t("leaks.two.buyers"))}</p>
-              <p className="ab-leak__note">{withMonoNumbers(t("leaks.two.note"))}</p>
+              <p className="ab-leak__buyers"><MonoNumbers text={t("leaks.two.buyers")} /></p>
+              <p className="ab-leak__note"><MonoNumbers text={t("leaks.two.note")} /></p>
             </div>
             <div>
               <h3>{t("leaks.two.title")}</h3>
@@ -152,7 +151,7 @@ export async function ScanBand({ locale }: { locale: string }) {
       <div className="ab-wrap ab-band__inner">
         <div>
           <h2 id="band-title">{t("scanBand.title")}</h2>
-          <p>{t.rich("scanBand.text", { n })}</p>
+          <p>{t.rich(ONE_SCREEN_SCAN ? "scanBand.textOneScreen" : "scanBand.text", { n })}</p>
         </div>
         <Link href="/assessment" className="ab-btn ab-btn--primary">
           {t("cta.primary")}
@@ -163,13 +162,14 @@ export async function ScanBand({ locale }: { locale: string }) {
   );
 }
 
-/* ---------------- Approach ---------------- */
+/* ---------------- What we build: one partnership, three parts ---------------- */
 
-type Step = { num: string; when: string; tag: string; title: string; text: string; notice: string };
+type Part = { when: string; title: string; text: string };
 
 export async function Approach({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.approach" });
-  const steps = t.raw("steps") as Step[];
+  const parts = t.raw("main.parts") as Array<{ name: string; text: string }>;
+  const next = t.raw("next") as Part[];
   return (
     <section id="approach" className="ab-section" aria-labelledby="approach-title">
       <div className="ab-wrap">
@@ -180,57 +180,83 @@ export async function Approach({ locale }: { locale: string }) {
           </div>
           <p className="ab-lead">{t("intro")}</p>
         </div>
-        <ol className="ab-steps">
-          {steps.map((s) => (
-            <li className="ab-step" key={s.num}>
-              <div className="ab-step__num">
-                <strong>{s.num}</strong>
-                <span>{s.when}</span>
-              </div>
-              <div className="ab-step__body">
-                <p className="ab-step__tag">{s.tag}</p>
-                <h3>{s.title}</h3>
-                <p className="ab-step__text">{s.text}</p>
-              </div>
-              <div className="ab-notice">
-                <p className="ab-notice__label">{t("noticeLabel")}</p>
-                <p className="ab-notice__text">{s.notice}</p>
-              </div>
-            </li>
+        <div className="ab-offer">
+          <article className="ab-offer__card ab-offer__card--main">
+            <div>
+              <p className="ab-offer__when">{t("main.when")}</p>
+              <h3>{t("main.title")}</h3>
+              <p className="ab-offer__text">{t("main.text")}</p>
+            </div>
+            <ul>
+              {parts.map((p) => (
+                <li key={p.name}>
+                  <strong>{p.name}</strong>{" "}
+                  {p.text}
+                </li>
+              ))}
+            </ul>
+          </article>
+          {next.map((p) => (
+            <article className="ab-offer__card" key={p.title}>
+              <p className="ab-offer__when"><MonoNumbers text={p.when} /></p>
+              <h3>{p.title}</h3>
+              <p className="ab-offer__text">{p.text}</p>
+            </article>
           ))}
-        </ol>
+        </div>
       </div>
     </section>
   );
 }
 
-/* ---------------- Engine ---------------- */
+/* ---------------- The client's own AI colleague ---------------- */
 
 export async function Engine({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.engine" });
-  const roles = t.raw("roles") as Array<{ title: string; text: string }>;
-  const icons = [
-    <svg key="w" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F766E" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z" /><path d="M13.5 6.5l4 4" /></svg>,
-    <svg key="e" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F766E" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></svg>,
-  ];
+  const points = t.raw("points") as Array<{ title: string; text: string }>;
+  const rows = t.raw("example.rows") as Array<{ task: string; setting: string }>;
   return (
     <section id="engine" className="ab-section ab-section--tint" aria-labelledby="engine-title">
-      <div className="ab-wrap ab-engine">
-        <div className="ab-engine__text">
+      <div className="ab-wrap ab-agent">
+        <div>
           <p className="ab-eyebrow">{t("label")}</p>
-          <h2 id="engine-title" className="ab-h2">
-            {t("titleA")} <em>{t("titleB")}</em>
-          </h2>
-          <p className="ab-engine__body">{t("text")}</p>
+          <h2 id="engine-title" className="ab-h2">{t("title")}</h2>
+          <p className="ab-agent__intro">{t("text")}</p>
+          <ul className="ab-agent__points">
+            {points.map((p) => (
+              <li key={p.title}>
+                <strong>{p.title}</strong>{" "}
+                <MonoNumbers text={p.text} />
+              </li>
+            ))}
+          </ul>
+          <p className="ab-agent__tech">{t("tech")}</p>
         </div>
-        <div className="ab-roles">
-          {roles.map((r, i) => (
-            <div className="ab-role" key={r.title}>
-              {icons[i]}
-              <h3>{r.title}</h3>
-              <p className="ab-role__text">{r.text}</p>
+
+        {/* Drawn example, not a screenshot. The "buttons" are plain text on purpose. */}
+        <div className="ab-screen">
+          <div className="ab-screen__top">
+            <p>{t("example.title")}</p>
+            <span className="ab-screen__tag">{t("example.tag")}</span>
+          </div>
+          <div className="ab-screen__body">
+            <p className="ab-screen__h">{t("example.waiting")}</p>
+            <div className="ab-screen__draft">
+              <p className="ab-screen__title">{t("example.draft")}</p>
+              <p>{t("example.draftFor")}</p>
+              <span className="is-main">{t("example.approve")}</span>
+              <span>{t("example.edit")}</span>
             </div>
-          ))}
+            <p className="ab-screen__h">{t("example.tasks")}</p>
+            <dl>
+              {rows.map((r) => (
+                <div key={r.task}>
+                  <dt>{r.task}</dt>
+                  <dd>{r.setting}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
         </div>
       </div>
     </section>
@@ -334,7 +360,7 @@ export async function FinalCta({ locale }: { locale: string }) {
         <div className="ab-cta">
           <div className="ab-cta__text">
             <h2 id="cta-title" className="ab-h2">{t("title")}</h2>
-            <p className="ab-cta__body">{t.rich("text", { n })}</p>
+            <p className="ab-cta__body">{t.rich(ONE_SCREEN_SCAN ? "textOneScreen" : "text", { n })}</p>
           </div>
           <div className="ab-cta__btns">
             <Link href="/assessment" className="ab-btn ab-btn--primary">

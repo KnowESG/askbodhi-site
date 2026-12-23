@@ -27,8 +27,8 @@
   },
   "nav": {
     "leaks": "Where it leaks",
-    "approach": "Approach",
-    "engine": "Bodhi Engine",
+    "approach": "What we build",
+    "engine": "AI colleague",
     "clients": "Clients",
     "faq": "FAQ",
     "cta": "Take the free scan",
@@ -39,17 +39,17 @@
   },
   "home": {
     "hero": {
-      "badge": "AI-first growth partner for Dutch SMEs",
-      "titleA": "Grow without",
-      "titleB": "the waste.",
-      "sub": "Organic traffic is thin or falling, so you pay for every click. The visitors who do come rarely buy. And your team spends hours on work AI could do.",
-      "promise": "We find where it leaks and fix it. In that order.",
+      "badge": "SEO and GEO growth partner for Dutch SMEs",
+      "titleA": "Get found in Google and ChatGPT.",
+      "titleB": "Grow without the waste.",
+      "sub": "When buyers find your competitor first, you end up paying for every click. AskBodhi first repairs how you get found, with SEO and GEO. Then we build your own AI colleague and take manual work out of your processes.",
+      "promise": "We always start with the diagnosis.",
       "ctaPrimary": "Take the free scan",
       "ctaSecondary": "How we work",
       "trust": [
-        "Senior team",
+        "What we build for you is yours",
         "A handful of clients at a time",
-        "Exit after three months"
+        "Exit point in month three"
       ]
     },
     "leaks": {
@@ -114,52 +114,96 @@
       }
     },
     "approach": {
-      "label": "Our approach",
-      "title": "Three steps. Always in this order.",
-      "intro": "AskBodhi is an AI-first growth partner for Dutch SMEs. We combine SEO, GEO (findability in ChatGPT, Perplexity and Google AI Overviews) and SEA with process optimisation. We start where results are measurable fastest, and only go a step further once that works.",
-      "noticeLabel": "What you notice",
-      "steps": [
+      "label": "What we build",
+      "title": "One partnership. Getting found comes first.",
+      "intro": "We always start with the diagnosis. Only once customers find you do we build further.",
+      "main": {
+        "when": "Every partnership starts here",
+        "title": "Get found in Google and AI",
+        "text": "Your customer searches Google or asks ChatGPT. We make sure your company is there, for the questions buyers ask.",
+        "parts": [
+          {
+            "name": "SEO",
+            "text": "the technology, pages and authority that win rankings back"
+          },
+          {
+            "name": "GEO",
+            "text": "being named in ChatGPT, Perplexity and Google AI Overviews"
+          },
+          {
+            "name": "Conversion",
+            "text": "visitors who want to buy, and pages that help them choose"
+          },
+          {
+            "name": "Advice on ads",
+            "text": "pay only where it earns itself back"
+          }
+        ]
+      },
+      "next": [
         {
-          "num": "01",
-          "when": "Months 1–6",
-          "tag": "SEO · GEO · SEA",
-          "title": "Stop the waste in search",
-          "text": "We map which traffic actually brings in revenue. Then we rebuild how Google and AI assistants like ChatGPT and Perplexity find you. Ads stay only where they pay for themselves.",
-          "notice": "Organic traffic growing again, less reliance on ads, and more enquiries from the right customers. First movement typically in month two."
-        },
-        {
-          "num": "02",
           "when": "From month 7",
-          "tag": "The Bodhi Engine",
-          "title": "Hand over the repetitive work",
-          "text": "Once the foundation is in place, we build a digital colleague on your business. It drafts, watches your market and reports in plain language. Your team approves and stays in charge.",
-          "notice": "Marketing keeps moving when your team is busy. Without hiring."
+          "title": "Your own AI colleague",
+          "text": "It writes drafts and checks every week whether customers find you. You decide what it does."
         },
         {
-          "num": "03",
-          "when": "Once growth is proven",
-          "tag": "Processes · AI architecture",
-          "title": "Cut what adds no value",
-          "text": "We walk through the rest of the business with you: quotes, customer questions, admin, hand-offs between people and systems. What adds no value disappears or goes to AI. What stays gets simpler.",
-          "notice": "Your people spend their time on customers and craft, not on retyping and chasing."
+          "when": "Once customers find you",
+          "title": "Custom work for your processes",
+          "text": "AI and integrations for quotes, customer questions and admin. Less retyping, more time for customers."
         }
       ]
     },
     "engine": {
-      "label": "The Bodhi Engine",
-      "titleA": "A digital colleague.",
-      "titleB": "And it's yours.",
-      "text": "Not a chatbot and not a subscription to someone else's software. We build it on your data, teach it how your company communicates and hand you the keys. If we ever stop working together, it stays with you.",
-      "roles": [
+      "label": "From month 7",
+      "title": "Your own AI colleague. Yours, and you are the boss.",
+      "text": "We build and train an AI agent for your company.",
+      "points": [
         {
-          "title": "It writes",
-          "text": "Pages, articles, FAQs and the structured data AI assistants read. Nothing goes live without your team's approval."
+          "title": "What it does",
+          "text": "It writes drafts for your pages. And it checks every week whether Google and ChatGPT name you, or your competitor."
         },
         {
-          "title": "It keeps watch",
-          "text": "Your Google positions every week, whether ChatGPT and Perplexity name you or a competitor, and a plain-language summary once a month."
+          "title": "Who decides",
+          "text": "You. You set its tasks, and nothing goes live without your approval."
+        },
+        {
+          "title": "Who owns it",
+          "text": "You do, once the build is paid in full."
+        },
+        {
+          "title": "What you pay for each month",
+          "text": "€1,950, excl. VAT. For that we run it, maintain it and improve it. It is not a licence."
+        },
+        {
+          "title": "If you stop",
+          "text": "You keep a basic version that you manage yourself. With it you change your website and see your Google figures. Our updates and the other functions stop."
         }
-      ]
+      ],
+      "tech": "Technology: the Bodhi Engine by AskBodhi.",
+      "example": {
+        "title": "Your AI colleague",
+        "tag": "Example",
+        "waiting": "Waiting for your approval",
+        "draft": "FAQs about delivery times",
+        "draftFor": "Draft for your product page",
+        "approve": "Approve",
+        "edit": "View and edit",
+        "tasks": "Its tasks, set by you",
+        "rows": [
+          {
+            "task": "Write drafts",
+            "setting": "On"
+          },
+          {
+            "task": "Check Google and ChatGPT",
+            "setting": "Every week"
+          },
+          {
+            "task": "Put live",
+            "setting": "Only after your approval"
+          }
+        ]
+      }
     },
     "clients": {
       "label": "Who we work for",
@@ -169,7 +213,7 @@
     },
     "working": {
       "label": "Working together",
-      "title": "No licences. No small print. You can stop after three months.",
+      "title": "No small print. You can give notice in month three.",
       "steps": [
         {
           "when": "Month 1",
@@ -178,31 +222,31 @@
         },
         {
           "when": "Months 2–6",
-          "title": "Fix and build",
+          "title": "Repair how you get found",
           "text": "Biggest leaks first. Every month you see what changed and what it delivered."
         },
         {
           "when": "Month 3",
           "title": "Review",
-          "text": "We go through the results. Not happy? Give written notice and we stop. It's in the contract."
+          "text": "We go through the results. Not happy? Give written notice in month three. We then stop at the end of month four."
         },
         {
           "when": "Month 7 onwards",
           "title": "Keep building",
-          "text": "Your Bodhi Engine takes over the repetitive work. Then we turn to your processes."
+          "text": "Your AI colleague takes over the repetitive work. Then we turn to your processes."
         }
       ],
-      "price": "Partnerships from approx. €2,450 a month",
-      "priceNote": "Nine-month term, exit after three. Excl. VAT."
+      "price": "Months 1 to 6 from €2,450, then €1,950 a month",
+      "priceNote": "Nine-month term, with an exit point in month three. No automatic renewal. Excl. VAT."
     },
     "notUs": {
       "label": "What we don't do",
       "title": "Better to be clear up front.",
       "text": "We work with a handful of Dutch companies at a time, often without their own marketing or IT team. If it's not a fit, we'll say so on the first call.",
       "items": [
-        "Not an SEO shop that only chases rankings",
+        "Not an SEO agency that stops at rankings",
         "Not an ad agency earning on your media budget",
-        "Not a software vendor. We don't sell licences",
+        "Not a software vendor with a standard package",
         "No standalone audits that end up in a drawer",
         "No automation before growth is in place",
         "No social media, logo design or one-off articles"
@@ -214,7 +258,11 @@
       "items": [
         {
           "q": "What exactly does AskBodhi do?",
-          "a": "AskBodhi is an AI-first growth partner for Dutch SMEs. We find where your company loses money and time and fix it in a fixed order: first findability in Google and AI assistants (SEO, GEO and SEA), then a digital colleague of your own for the repetitive work, then cutting work that adds no value."
+          "a": "We make sure small and mid-sized companies get found in Google and in AI assistants such as ChatGPT (SEO and GEO). Once that foundation stands, we build your own AI colleague and take manual work out of your processes. One partnership, always in that order."
+        },
+        {
+          "q": "What is an AI colleague?",
+          "a": "An AI agent that we build and train for your company. It writes drafts for your pages and checks every week whether Google and ChatGPT name you, or your competitor. You set its tasks. Nothing goes live without your approval."
         },
         {
           "q": "What exactly do you mean by waste?",
@@ -226,19 +274,27 @@
         },
         {
           "q": "Isn't this just an SEO agency?",
-          "a": "We start with findability because that's where results show fastest. But we don't stop there: next we take over the repetitive work, then we look at your processes."
+          "a": "We do SEO and GEO, and we always start there. The difference is what comes next. An SEO agency stops at rankings. We keep building: your own AI colleague, and processes with less manual work."
+        },
+        {
+          "q": "What do I pay from month 7?",
+          "a": "Months 1 to 6 are the build phase, from €2,450 per month. From month 7 you pay €1,950 per month. For that we run, maintain and improve your AI colleague. It is not a licence. All amounts exclude VAT."
+        },
+        {
+          "q": "Am I tied to this forever?",
+          "a": "No. The partnership runs for nine months and does not renew automatically. After that you choose whether we keep maintaining your AI colleague. If you stop, you keep a basic version that you manage yourself. With it you change your website and see your Google figures. Our updates and the other functions stop."
         },
         {
           "q": "Do you run Google Ads?",
-          "a": "We decide together when ads are worth it and plan them alongside organic. The goal is a lower ad bill, not a higher one."
+          "a": "No, we do not manage ad campaigns. We advise when ads earn themselves back alongside organic traffic. The goal is a lower ad bill, not a higher one."
         },
         {
           "q": "We don't have a CTO or a marketing team. Is that a problem?",
           "a": "No, that's when we're most useful. We take on the growth and AI decisions that otherwise sit with nobody. As an external partner, not an interim hire."
         },
         {
-          "q": "Who owns the Bodhi Engine?",
-          "a": "You do. Your content, your data, your website and the engine we build on them. No licence that stops when we stop."
+          "q": "Who owns the AI colleague?",
+          "a": "You do, once the build is paid in full. The same goes for your website, your content and your data. Our general method and technology stay ours. You may keep using whatever part of it sits inside your AI colleague."
         },
         {
           "q": "When will we see results?",
@@ -247,30 +303,32 @@
       ]
     },
     "cta": {
-      "title": "Where is your company leaking money?",
-      "text": "<n>14</n> steps, about <n>10</n> minutes. You see where the biggest waste sits and what to tackle first. Free, and no sales call afterwards.",
+      "title": "See where you lose customers.",
+      "text": "<n>14</n> steps, about <n>10</n> minutes. You see where the biggest waste sits and what to tackle first. Free.",
       "primary": "Take the free scan",
-      "secondary": "Book an intro call"
+      "secondary": "Book an intro call",
+      "textOneScreen": "One screen, no questionnaire. You see where buyers miss you, with the evidence. After that you can book a call, if you want one."
     },
     "scanBand": {
-      "title": "Which leak costs you the most?",
-      "text": "<n>14</n> steps, about <n>10</n> minutes. Free."
+      "title": "Do customers find you, or your competitor?",
+      "text": "<n>14</n> steps, about <n>10</n> minutes. Free.",
+      "textOneScreen": "Enter your website and see where buyers miss you, with evidence. Free."
     }
   },
   "footer": {
-    "tagline": "Grow without the waste.",
-    "services": "Approach",
+    "tagline": "Get found. Grow without the waste.",
+    "services": "What we build",
     "serviceLinks": [
       {
-        "name": "Stop the waste in search",
+        "name": "Get found in Google and AI",
         "href": "/#approach"
       },
       {
-        "name": "The Bodhi Engine",
+        "name": "Your own AI colleague",
         "href": "/#engine"
       },
       {
-        "name": "Cut what adds no value",
+        "name": "Custom work for your processes",
         "href": "/#approach"
       }
     ],
@@ -552,7 +610,7 @@
   "scanForm": {
     "label": "Your website",
     "placeholder": "yourcompany.com",
-    "submit": "Take the free scan"
+    "submit": "Scan my website"
   },
   "report": {
     "aria": "Example of a scan report",
@@ -575,5 +633,25 @@
     "text": "The address may have changed, or there may be a typo in it. You can find everything from the homepage.",
     "home": "Go to the homepage",
     "scan": "Take the free scan"
+  },
+  "reportOneScreen": {
+    "aria": "Example of a scan result",
+    "for": "Scan of",
+    "heading": "Where buyers miss you",
+    "first": "Fix this first",
+    "you": "You",
+    "competitor": "Competitor",
+    "google": {
+      "title": "Google",
+      "text": "You are on page 1 for 4 keywords, your competitor for 31."
+    },
+    "ai": {
+      "title": "AI answers",
+      "text": "AI names you in none of the 5 questions we tested, and your competitor in 4."
+    },
+    "mobile": {
+      "title": "Mobile website",
+      "text": "Your homepage loads in 4.8 seconds. 2.5 is good."
+    }
   }
 }

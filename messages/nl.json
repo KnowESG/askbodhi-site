@@ -27,8 +27,8 @@
   },
   "nav": {
     "leaks": "Waar het lekt",
-    "approach": "Aanpak",
-    "engine": "Bodhi Engine",
+    "approach": "Wat we bouwen",
+    "engine": "AI-collega",
     "clients": "Klanten",
     "faq": "Vragen",
     "cta": "Doe de gratis scan",
@@ -39,17 +39,17 @@
   },
   "home": {
     "hero": {
-      "badge": "AI-first groeipartner voor het mkb",
-      "titleA": "Groeien zonder",
-      "titleB": "verspilling.",
-      "sub": "Organisch verkeer is er nauwelijks of het daalt, dus u betaalt voor elke klik. De bezoekers die wel komen, kopen zelden. En uw team besteedt uren aan werk dat AI kan doen.",
-      "promise": "Wij zoeken uit waar het lekt en dichten het. In die volgorde.",
+      "badge": "Groeipartner in SEO en GEO voor het mkb",
+      "titleA": "Word gevonden in Google én ChatGPT.",
+      "titleB": "Groei zonder verspilling.",
+      "sub": "Vinden kopers eerst uw concurrent, dan betaalt u voor elke klik. AskBodhi herstelt eerst uw vindbaarheid met SEO en GEO. Daarna bouwen we uw eigen AI-collega en halen we handwerk uit uw processen.",
+      "promise": "We beginnen altijd met de diagnose.",
       "ctaPrimary": "Doe de gratis scan",
       "ctaSecondary": "Zo pakken we het aan",
       "trust": [
-        "Senior team",
+        "Wat we voor u bouwen, is van u",
         "Een handvol klanten tegelijk",
-        "Na drie maanden opzegbaar"
+        "Opzegmoment in maand drie"
       ]
     },
     "leaks": {
@@ -114,52 +114,96 @@
       }
     },
     "approach": {
-      "label": "Onze aanpak",
-      "title": "Drie stappen. Altijd in deze volgorde.",
-      "intro": "AskBodhi is een AI-first groeipartner voor Nederlandse mkb-bedrijven. We combineren SEO, GEO (vindbaarheid in ChatGPT, Perplexity en Google AI Overviews) en SEA met procesoptimalisatie. We beginnen waar het resultaat het snelst meetbaar is, en gaan pas een stap verder als dat werkt.",
-      "noticeLabel": "Wat u merkt",
-      "steps": [
+      "label": "Wat we bouwen",
+      "title": "Eén samenwerking. Vindbaarheid eerst.",
+      "intro": "We beginnen altijd met de diagnose. Pas als u gevonden wordt, bouwen we verder.",
+      "main": {
+        "when": "Hier begint elke samenwerking",
+        "title": "Gevonden worden in Google en AI",
+        "text": "Uw klant zoekt in Google of vraagt het aan ChatGPT. We zorgen dat uw bedrijf daar staat, bij de vragen waar kopers mee komen.",
+        "parts": [
+          {
+            "name": "SEO",
+            "text": "techniek, pagina's en autoriteit die posities terugbrengen"
+          },
+          {
+            "name": "GEO",
+            "text": "genoemd worden in ChatGPT, Perplexity en Google AI Overviews"
+          },
+          {
+            "name": "Conversie",
+            "text": "bezoekers die willen kopen, en pagina's die hen helpen kiezen"
+          },
+          {
+            "name": "Advies over advertenties",
+            "text": "alleen betalen waar het zich terugverdient"
+          }
+        ]
+      },
+      "next": [
         {
-          "num": "01",
-          "when": "Maand 1–6",
-          "tag": "SEO · GEO · SEA",
-          "title": "Stop de verspilling in zoeken",
-          "text": "We brengen in kaart welk verkeer echt omzet oplevert. Daarna bouwen we uw vindbaarheid in Google en in AI-assistenten zoals ChatGPT en Perplexity opnieuw op. Advertenties houden we alleen waar ze zich terugverdienen.",
-          "notice": "Organisch verkeer dat weer groeit, minder afhankelijkheid van advertenties en meer aanvragen van de juiste klanten. Eerste beweging doorgaans in maand twee."
-        },
-        {
-          "num": "02",
           "when": "Vanaf maand 7",
-          "tag": "De Bodhi Engine",
-          "title": "Draag het herhaalwerk over",
-          "text": "Staat het fundament, dan bouwen we een digitale collega op uw bedrijf. Die schrijft concepten, houdt uw markt in de gaten en rapporteert in gewone taal. Uw team keurt goed en houdt de regie.",
-          "notice": "Het marketingwerk loopt door, ook als uw team het druk heeft. Zonder extra mensen aan te nemen."
+          "title": "Uw eigen AI-collega",
+          "text": "Hij schrijft concepten en controleert elke week of klanten u vinden. U bepaalt wat hij doet."
         },
         {
-          "num": "03",
-          "when": "Als groei bewezen is",
-          "tag": "Processen · AI-architectuur",
-          "title": "Schrap wat geen waarde toevoegt",
-          "text": "We lopen met u door de rest van het bedrijf: offertes, klantvragen, administratie, overdrachten tussen mensen en systemen. Wat geen waarde toevoegt, verdwijnt of gaat naar AI. Wat blijft, wordt eenvoudiger.",
-          "notice": "Uw mensen besteden hun tijd aan klanten en vakwerk, niet aan overtypen en najagen."
+          "when": "Zodra u goed gevonden wordt",
+          "title": "Maatwerk voor uw processen",
+          "text": "AI en koppelingen voor offertes, klantvragen en administratie. Minder overtypen, meer tijd voor klanten."
         }
       ]
     },
     "engine": {
-      "label": "De Bodhi Engine",
-      "titleA": "Een digitale collega.",
-      "titleB": "En hij is van u.",
-      "text": "Geen chatbot en geen abonnement op andermans software. We bouwen hem op uw gegevens, leren hem hoe uw bedrijf communiceert en geven u de sleutels. Stoppen we ooit met samenwerken, dan blijft hij bij u.",
-      "roles": [
+      "label": "Vanaf maand 7",
+      "title": "Uw eigen AI-collega. Van u, en u bent de baas.",
+      "text": "Wij bouwen en trainen een AI-agent voor uw bedrijf.",
+      "points": [
         {
-          "title": "Hij schrijft",
-          "text": "Pagina's, artikelen, veelgestelde vragen en de gestructureerde gegevens die AI-assistenten lezen. Niets gaat live zonder akkoord van uw team."
+          "title": "Wat hij doet",
+          "text": "Hij schrijft concepten voor uw pagina's. En hij houdt elke week bij of Google en ChatGPT u noemen, of uw concurrent."
         },
         {
-          "title": "Hij houdt de wacht",
-          "text": "Elke week uw posities in Google, of ChatGPT en Perplexity u of een concurrent noemen, en één keer per maand een overzicht in gewone taal."
+          "title": "Wie beslist",
+          "text": "U. U bepaalt zijn taken, en er gaat niets live zonder uw akkoord."
+        },
+        {
+          "title": "Van wie hij is",
+          "text": "Van u, zodra de bouw volledig is betaald."
+        },
+        {
+          "title": "Waar u maandelijks voor betaalt",
+          "text": "€1.950, excl. btw. Daarvoor laten wij hem draaien, onderhouden en verbeteren we hem. Het is geen licentie."
+        },
+        {
+          "title": "Als u stopt",
+          "text": "U houdt een basisversie die u zelf beheert. Daarmee past u uw website aan en ziet u uw Google-cijfers. Onze updates en de overige functies stoppen."
         }
-      ]
+      ],
+      "tech": "Techniek: de Bodhi Engine van AskBodhi.",
+      "example": {
+        "title": "Uw AI-collega",
+        "tag": "Voorbeeld",
+        "waiting": "Wacht op uw akkoord",
+        "draft": "Veelgestelde vragen over levertijd",
+        "draftFor": "Concept voor uw productpagina",
+        "approve": "Akkoord",
+        "edit": "Bekijk en pas aan",
+        "tasks": "Zijn taken, door u ingesteld",
+        "rows": [
+          {
+            "task": "Concepten schrijven",
+            "setting": "Aan"
+          },
+          {
+            "task": "Google en ChatGPT controleren",
+            "setting": "Elke week"
+          },
+          {
+            "task": "Live zetten",
+            "setting": "Alleen na uw akkoord"
+          }
+        ]
+      }
     },
     "clients": {
       "label": "Voor wie we werken",
@@ -169,7 +213,7 @@
     },
     "working": {
       "label": "Zo werken we samen",
-      "title": "Geen licenties. Geen kleine lettertjes. Na drie maanden kunt u stoppen.",
+      "title": "Geen kleine lettertjes. In maand drie kunt u opzeggen.",
       "steps": [
         {
           "when": "Maand 1",
@@ -178,31 +222,31 @@
         },
         {
           "when": "Maand 2–6",
-          "title": "Herstellen en bouwen",
+          "title": "Vindbaarheid herstellen",
           "text": "De grootste lekken eerst. Elke maand ziet u wat er veranderd is en wat het oplevert."
         },
         {
           "when": "Maand 3",
           "title": "Evaluatie",
-          "text": "We bespreken de resultaten. Niet tevreden? Schriftelijk opzeggen en we stoppen. Zo staat het in het contract."
+          "text": "We bespreken de resultaten. Niet tevreden? Zeg in maand drie schriftelijk op. Dan stoppen we eind maand vier."
         },
         {
           "when": "Vanaf maand 7",
           "title": "Doorbouwen",
-          "text": "Uw Bodhi Engine neemt het herhaalwerk over. Daarna pakken we de processen aan."
+          "text": "Uw AI-collega neemt het herhaalwerk over. Daarna pakken we de processen aan."
         }
       ],
-      "price": "Samenwerkingen vanaf ca. €2.450 per maand",
-      "priceNote": "Looptijd negen maanden, opzegbaar na drie. Bedragen excl. btw."
+      "price": "Maand 1 t/m 6 vanaf €2.450, daarna €1.950 per maand",
+      "priceNote": "Looptijd negen maanden, met een opzegmoment in maand drie. Geen stilzwijgende verlenging. Excl. btw."
     },
     "notUs": {
       "label": "Wat we niet doen",
       "title": "Liever eerlijk vooraf.",
       "text": "We werken met een handvol Nederlandse bedrijven tegelijk, vaak zonder eigen marketing- of IT-afdeling. Past het niet, dan zeggen we dat in het eerste gesprek.",
       "items": [
-        "Geen SEO-bureau dat alleen op posities stuurt",
+        "Geen SEO-bureau dat stopt bij posities",
         "Geen advertentiebureau dat verdient aan uw mediabudget",
-        "Geen softwareleverancier. We verkopen geen licenties",
+        "Geen softwareleverancier met een standaardpakket",
         "Geen losse audits die in een la verdwijnen",
         "Geen automatisering voordat de groei staat",
         "Geen social media, logo-ontwerp of losse artikelen"
@@ -214,7 +258,11 @@
       "items": [
         {
           "q": "Wat doet AskBodhi precies?",
-          "a": "AskBodhi is een AI-first groeipartner voor het Nederlandse mkb. We zoeken uit waar uw bedrijf geld en tijd verliest en dichten dat in vaste volgorde: eerst vindbaarheid in Google en AI-assistenten (SEO, GEO en SEA), dan een eigen digitale collega voor het herhaalwerk, daarna het schrappen van werk zonder waarde."
+          "a": "We zorgen dat mkb-bedrijven gevonden worden in Google en in AI-assistenten zoals ChatGPT (SEO en GEO). Staat dat fundament, dan bouwen we een eigen AI-collega voor uw bedrijf en halen we handwerk uit uw processen. Eén samenwerking, altijd in die volgorde."
+        },
+        {
+          "q": "Wat is een AI-collega?",
+          "a": "Een AI-agent die wij bouwen en trainen voor uw bedrijf. Hij schrijft concepten voor uw pagina's en houdt elke week bij of Google en ChatGPT u noemen, of uw concurrent. U bepaalt zijn taken. Er gaat niets live zonder uw akkoord."
         },
         {
           "q": "Wat bedoelen jullie met verspilling?",
@@ -226,19 +274,27 @@
         },
         {
           "q": "Is dit niet gewoon een SEO-bureau?",
-          "a": "We beginnen bij vindbaarheid, omdat daar het resultaat het snelst meetbaar is. Maar we stoppen daar niet: daarna nemen we het herhaalwerk over en kijken we naar uw processen."
+          "a": "We doen SEO en GEO, en daar beginnen we altijd. Het verschil zit in wat daarna komt. Een SEO-bureau stopt bij posities. Wij bouwen door: aan een eigen AI-collega en aan processen met minder handwerk."
+        },
+        {
+          "q": "Wat betaal ik vanaf maand 7?",
+          "a": "In maand 1 tot en met 6 betaalt u de bouwfase, vanaf €2.450 per maand. Vanaf maand 7 betaalt u €1.950 per maand. Daarvoor laten wij uw AI-collega draaien, onderhouden en verbeteren we hem. Het is geen licentie. Alle bedragen zijn exclusief btw."
+        },
+        {
+          "q": "Zit ik er voor altijd aan vast?",
+          "a": "Nee. De samenwerking duurt negen maanden en wordt niet stilzwijgend verlengd. Daarna kiest u zelf of wij uw AI-collega blijven onderhouden. Stopt u? Dan houdt u een basisversie die u zelf beheert. Daarmee past u uw website aan en ziet u uw Google-cijfers. Onze updates en de overige functies stoppen."
         },
         {
           "q": "Doen jullie ook Google Ads?",
-          "a": "We bepalen samen wanneer advertenties de moeite waard zijn en plannen ze naast organisch. Het doel is een lagere advertentierekening, niet een hogere."
+          "a": "Nee, we beheren geen advertenties. We adviseren wanneer ze zich terugverdienen naast organisch verkeer. Het doel is een lagere advertentierekening, niet een hogere."
         },
         {
           "q": "We hebben geen CTO of marketingafdeling. Is dat een probleem?",
           "a": "Nee, juist dan zijn we nuttig. We nemen de keuzes over groei en AI voor onze rekening die anders bij niemand liggen. Als externe partner, niet als interim-kracht."
         },
         {
-          "q": "Van wie is de Bodhi Engine?",
-          "a": "Van u. Uw content, uw gegevens, uw website en de engine die we daarop bouwen. Er is geen licentie die stopt als wij stoppen."
+          "q": "Van wie is de AI-collega?",
+          "a": "Van u, zodra de bouw volledig is betaald. Dat geldt ook voor uw website, uw content en uw gegevens. Onze algemene methode en techniek blijven van ons. U mag blijven gebruiken wat daarvan in uw AI-collega zit."
         },
         {
           "q": "Wanneer zien we resultaat?",
@@ -247,30 +303,32 @@
       ]
     },
     "cta": {
-      "title": "Waar lekt uw bedrijf geld?",
-      "text": "<n>14</n> stappen, ongeveer <n>10</n> minuten. U ziet waar de grootste verspilling zit en wat u als eerste aanpakt. Gratis, en zonder verkoopgesprek achteraf.",
+      "title": "Zie waar u klanten misloopt.",
+      "text": "<n>14</n> stappen, ongeveer <n>10</n> minuten. U ziet waar de grootste verspilling zit en wat u als eerste aanpakt. Gratis.",
       "primary": "Doe de gratis scan",
-      "secondary": "Plan een kennismaking"
+      "secondary": "Plan een kennismaking",
+      "textOneScreen": "Eén scherm, geen vragenlijst. U ziet waar kopers u missen, met bewijs erbij. Daarna kunt u een gesprek plannen, als u dat wilt."
     },
     "scanBand": {
-      "title": "Welk lek kost u het meest?",
-      "text": "<n>14</n> stappen, ongeveer <n>10</n> minuten. Gratis."
+      "title": "Vinden uw klanten u, of uw concurrent?",
+      "text": "<n>14</n> stappen, ongeveer <n>10</n> minuten. Gratis.",
+      "textOneScreen": "Vul uw website in en zie waar kopers u missen, met bewijs. Gratis."
     }
   },
   "footer": {
-    "tagline": "Groeien zonder verspilling.",
-    "services": "Aanpak",
+    "tagline": "Word gevonden. Groei zonder verspilling.",
+    "services": "Wat we bouwen",
     "serviceLinks": [
       {
-        "name": "Stop de verspilling in zoeken",
+        "name": "Gevonden worden in Google en AI",
         "href": "/#approach"
       },
       {
-        "name": "De Bodhi Engine",
+        "name": "Uw eigen AI-collega",
         "href": "/#engine"
       },
       {
-        "name": "Schrap wat geen waarde toevoegt",
+        "name": "Maatwerk voor uw processen",
         "href": "/#approach"
       }
     ],
@@ -552,7 +610,7 @@
   "scanForm": {
     "label": "Uw website",
     "placeholder": "uwbedrijf.nl",
-    "submit": "Doe de gratis scan"
+    "submit": "Scan mijn website"
   },
   "report": {
     "aria": "Voorbeeld van een scanrapport",
@@ -575,5 +633,25 @@
     "text": "Misschien is het adres veranderd of zit er een tikfout in. Vanaf de homepage vindt u alles terug.",
     "home": "Naar de homepage",
     "scan": "Doe de gratis scan"
+  },
+  "reportOneScreen": {
+    "aria": "Voorbeeld van een scanresultaat",
+    "for": "Scan van",
+    "heading": "Hier missen kopers u",
+    "first": "Pak dit eerst aan",
+    "you": "U",
+    "competitor": "Concurrent",
+    "google": {
+      "title": "Google",
+      "text": "U staat op pagina 1 met 4 zoekwoorden, uw concurrent met 31."
+    },
+    "ai": {
+      "title": "AI-antwoorden",
+      "text": "AI noemt u bij geen van de 5 geteste vragen, en uw concurrent bij 4."
+    },
+    "mobile": {
+      "title": "Mobiele website",
+      "text": "Uw homepage laadt in 4,8 seconden. 2,5 is goed."
+    }
   }
 }
