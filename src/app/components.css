@@ -111,7 +111,7 @@
 .ab-mobile a { display: block; padding: 12px 4px; color: var(--color-stone-700); text-decoration: none; font-size: 16px; }
 .ab-mobile .ab-header__cta { display: flex; justify-content: center; min-height: 52px; margin-top: 8px; color: #fff; }
 .ab-mobile .ab-mobile__contact { display: flex; justify-content: center; align-items: center; min-height: 52px; margin-top: 4px; box-sizing: border-box; border: 1px solid #D6D3D1; border-radius: 10px; background: var(--color-white); font-weight: 600; color: var(--color-charcoal); }
-@media (max-width: 960px) {
+@media (max-width: 1100px) {
   .ab-nav, .ab-header__right .ab-header__cta { display: none; }
   .ab-burger { display: inline-flex; }
 }

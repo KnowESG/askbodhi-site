@@ -2,7 +2,7 @@
   "meta": {
     "home": {
       "title": "Get found in Google and ChatGPT | AskBodhi",
-      "description": "AskBodhi finds where your business loses customers, money and time, and builds what fixes it. Start with the free scan."
+      "description": "Get found in Google and ChatGPT, an AI colleague of your own and custom work for your processes. For SMEs. Take the free scan."
     },
     "contact": {
       "title": "Book a 30-minute call",
@@ -14,7 +14,7 @@
     },
     "privacy": {
       "title": "Privacy statement",
-      "description": "How AskBodhi (64 B.V.) processes personal data you share through this website: which data, why, for how long, and your rights."
+      "description": "How AskBodhi (64 B.V.) processes personal data you share through this website. Which data, why, for how long and what your rights are."
     },
     "terms": {
       "title": "Terms and conditions",
@@ -26,7 +26,6 @@
     }
   },
   "nav": {
-    "problems": "Problems",
     "services": "What we do",
     "engine": "AI colleague",
     "results": "Results",
@@ -35,7 +34,8 @@
     "call": "Book a call",
     "menu": "Open or close menu",
     "home": "AskBodhi.ai, to the homepage",
-    "languageLabel": "Language"
+    "languageLabel": "Language",
+    "custom": "Custom work"
   },
   "home": {
     "hero": {
@@ -106,7 +106,7 @@
     },
     "services": {
       "title": "What we do for you",
-      "statement": "We always start with how findable you are. Only when that works do we build further.",
+      "statement": "Getting found is usually the first step. If you need something else, we start there.",
       "cols": [
         {
           "title": "Get found in Google and AI",
@@ -128,17 +128,63 @@
               "name": "Advice on ads",
               "text": "Only pay where it pays for itself."
             }
-          ]
+          ],
+          "link": {
+            "label": "More about findability",
+            "href": "/assessment"
+          }
         },
         {
           "title": "Your own AI colleague",
-          "text": "Writes drafts and checks every week whether you're being found. Nothing goes live without your approval.",
-          "parts": []
+          "text": "An AI agent on your own data. Nothing goes live without your approval.",
+          "parts": [
+            {
+              "name": "No enquiry lost",
+              "text": "Checked every day."
+            },
+            {
+              "name": "Your numbers in plain language",
+              "text": "Ask a question, get an answer with its source."
+            },
+            {
+              "name": "Changes without a web developer",
+              "text": "You say what should change and approve it."
+            },
+            {
+              "name": "Competitors in view",
+              "text": "What they change and where they rank above you."
+            }
+          ],
+          "link": {
+            "label": "More about the AI colleague",
+            "href": "/#engine"
+          }
         },
         {
-          "title": "Custom work for your processes",
-          "text": "AI and integrations for quotes, customer questions and admin, built for how your business works.",
-          "parts": []
+          "title": "Custom work for your business",
+          "text": "AI and integrations, built for how your business works.",
+          "parts": [
+            {
+              "name": "Preparing quotes and customer questions",
+              "text": "AI drafts the first version, you check it."
+            },
+            {
+              "name": "Connecting systems",
+              "text": "No more retyping data."
+            },
+            {
+              "name": "Approval steps in your website",
+              "text": "Nothing goes online without sign-off."
+            },
+            {
+              "name": "A tool of your own for your problem",
+              "text": "Fixed price, and yours once paid."
+            }
+          ],
+          "link": {
+            "label": "More about custom work",
+            "href": "/#maatwerk"
+          }
         }
       ]
     },
@@ -166,10 +212,6 @@
       ],
       "points": [
         {
-          "title": "What it does",
-          "text": "Writes drafts for your pages and measures every week whether Google and ChatGPT name you, or your competitor."
-        },
-        {
           "title": "You decide",
           "text": "You set the tasks. Nothing goes live without your approval."
         },
@@ -179,7 +221,30 @@
         }
       ],
       "price": "€1,950 a month for running, maintenance and improvements. No licence. Excl. VAT.",
-      "compare": "That is less than an online marketer on your payroll costs."
+      "compare": "That is less than an online marketer on your payroll costs.",
+      "jobsLabel": "What your AI colleague does",
+      "jobs": [
+        {
+          "title": "No enquiry lost",
+          "text": "Checks every day that each enquiry through your website really arrived. If not, you hear the same day."
+        },
+        {
+          "title": "Ask your own numbers",
+          "text": "Ask a question in plain language, such as 'how many enquiries came via Google?'. You get an answer from your own data, with the source."
+        },
+        {
+          "title": "Changes in plain language",
+          "text": "You say what should change on your website. Your AI colleague prepares it, you look at the preview and approve."
+        },
+        {
+          "title": "Competitors in view",
+          "text": "Sees what competitors change and which searches they rank above you for."
+        },
+        {
+          "title": "Staying found",
+          "text": "Writes drafts for your pages and measures every week whether Google and ChatGPT name you, or your competitor."
+        }
+      ]
     },
     "midCta": {
       "title": "What could an AI colleague take over for you?",
@@ -236,7 +301,9 @@
       "priceA": "Months 1–6: from €2,450 a month.",
       "priceB": "From month 7: €1,950 a month.",
       "priceNote": "Nine-month term, option to cancel in month three, no automatic renewal. Amounts excl. VAT.",
-      "fit": "We fit best with Dutch SMEs without their own marketing or IT team. If it's not a fit, we say so on the first call."
+      "fit": "We work with a handful of Dutch SMEs at a time, often without their own marketing or IT team. If it's not a fit, we say so on the first call.",
+      "intro": "This is how a growth partnership runs. An AI colleague or custom work can also start on its own, from month one.",
+      "priceC": "Custom work: fixed price after a conversation."
     },
     "faq": {
       "eyebrow": "Questions",
@@ -244,7 +311,7 @@
       "items": [
         {
           "q": "What exactly does AskBodhi do?",
-          "a": "We make sure SMEs get found in Google and in AI assistants such as ChatGPT. Once that works, we build your own AI colleague and custom work for your processes. Always in that order."
+          "a": "We help SMEs grow with SEO and GEO, an AI colleague and custom work such as integrations. SEO and GEO make you findable in Google and in AI assistants. We usually start with findability, but you can also start straight away with an AI colleague or custom work."
         },
         {
           "q": "What is GEO?",
@@ -252,23 +319,27 @@
         },
         {
           "q": "What is an AI colleague?",
-          "a": "An AI agent we build and train on your business. It writes drafts for your pages and measures every week whether Google and ChatGPT name you. Nothing goes live without your approval."
+          "a": "An AI agent we build and train on your business. It checks your enquiries, answers questions about your numbers, prepares changes and keeps competitors in view. Nothing goes live without your approval."
+        },
+        {
+          "q": "Can you build something without an SEO project?",
+          "a": "Yes. Tell us on a call what you want to solve. You get a proposal with a fixed price, and it's yours once paid."
         },
         {
           "q": "Isn't this just an SEO agency?",
-          "a": "We start with SEO and GEO, then build on with your AI colleague and your processes. We don't manage ads; we only advise where they pay for themselves. The aim is a lower ad bill."
+          "a": "We do SEO and GEO, but we don't manage ads. The difference is what we build alongside it: your own AI colleague and custom work for your processes."
         },
         {
           "q": "What does it cost?",
-          "a": "Months 1 to 6 cost from €2,450 a month. From month 7 you pay €1,950 a month for running, maintaining and improving your AI colleague. All amounts are excl. VAT."
+          "a": "A growth partnership costs from €2,450 a month in months 1 to 6. After that, your AI colleague costs €1,950 a month. Custom work gets a fixed price after a conversation, and all amounts are excl. VAT."
         },
         {
           "q": "Who owns it, and am I locked in?",
-          "a": "What we build is yours once it has been paid for. Our general method and technology remain ours. The term is nine months, with an option to cancel in month three and no automatic renewal."
+          "a": "What we build for you becomes your property once it has been paid for. Our general method and technology remain ours. A growth partnership runs nine months, with an option to cancel in month three and no automatic renewal."
         },
         {
           "q": "When will we see results?",
-          "a": "We usually see the first measurable movement in month two. In month one we agree what we measure. In month three we review together whether it works."
+          "a": "For findability, we usually see the first measurable movement in month two. In month one we agree what we measure. In month three we review together whether it works."
         }
       ]
     },
@@ -281,6 +352,56 @@
       "whatsapp": "WhatsApp us",
       "whatsappMessage": "Hi AskBodhi, I'd like to know what you can do for our business.",
       "company": "Based in Hilversum · Chamber of Commerce (KvK) 42104155"
+    },
+    "custom": {
+      "title": "Need something else? We build it.",
+      "lead": "Every business works differently. So we build tools and integrations for the problem you have now. What we build is yours.",
+      "exampleLabel": "Example",
+      "examples": [
+        {
+          "title": "Sign-off for every advice page",
+          "text": "At a financial adviser, an adviser approves every page before it goes online. The step lives in the system, not in someone's memory.",
+          "example": false
+        },
+        {
+          "title": "Only real enquiries count",
+          "text": "At a publishing group we fixed lead tracking, so only real enquiries are counted.",
+          "example": false
+        },
+        {
+          "title": "Quotes and customer questions prepared",
+          "text": "AI drafts the first version from your own data. Your team checks and sends it.",
+          "example": true
+        },
+        {
+          "title": "Systems that talk to each other",
+          "text": "No more retyping data between your website, mailbox and admin.",
+          "example": true
+        }
+      ],
+      "stepsLabel": "How it works",
+      "steps": [
+        {
+          "name": "Conversation",
+          "text": "You tell us what needs to improve."
+        },
+        {
+          "name": "Proposal",
+          "text": "What we build, what it delivers, a fixed price."
+        },
+        {
+          "name": "Build",
+          "text": "In short steps; you see the progress along the way."
+        },
+        {
+          "name": "Yours",
+          "text": "After payment it's yours."
+        }
+      ],
+      "ctaTitle": "Tell us what you want to build",
+      "call": "Book a call",
+      "whatsapp": "WhatsApp us",
+      "whatsappMessage": "Hello AskBodhi, I'd like to have something built for our business."
     }
   },
   "footer": {
@@ -296,8 +417,8 @@
         "href": "/#engine"
       },
       {
-        "name": "Custom work for your processes",
-        "href": "/#services"
+        "name": "Custom work for your business",
+        "href": "/#maatwerk"
       }
     ],
     "company": "Company",

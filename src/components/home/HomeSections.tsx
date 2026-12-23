@@ -17,7 +17,8 @@ import "./home.css";
  *   1 Hero            text + report sheet
  *   2 Problems        three columns divided by lines, one restrained illustration each
  *   3 What we do      big statement + three columns
- *   4 AI colleague    two columns: points + process diagram; then the mid-page call
+ *   4 AI colleague    two columns: jobs + points + process diagram; then the mid-page call
+ *   4b Custom work    two-column examples, four steps, its own call band (#maatwerk)
  *   5 Results         the one dark band, large numbers; client stories below
  *   6 Working         timeline + price
  *   7 FAQ + final call
@@ -125,7 +126,7 @@ export async function Problems({ locale }: { locale: string }) {
 
 /* ---------------- 3 What we do ---------------- */
 
-type ServiceCol = { title: string; text: string; parts: Array<{ name: string; text: string }> };
+type ServiceCol = { title: string; text: string; parts: Array<{ name: string; text: string }>; link: { label: string; href: string } };
 
 export async function Services({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.services" });
@@ -140,16 +141,17 @@ export async function Services({ locale }: { locale: string }) {
             <div key={c.title}>
               <h3>{c.title}</h3>
               <p className="hp-text">{c.text}</p>
-              {c.parts.length > 0 && (
-                <dl className="hp-parts">
-                  {c.parts.map((p) => (
-                    <div key={p.name}>
-                      <dt>{p.name}</dt>
-                      <dd>{p.text}</dd>
-                    </div>
-                  ))}
-                </dl>
-              )}
+              <dl className="hp-parts">
+                {c.parts.map((p) => (
+                  <div key={p.name}>
+                    <dt>{p.name}</dt>
+                    <dd>{p.text}</dd>
+                  </div>
+                ))}
+              </dl>
+              <Link href={c.link.href} className="hp-more">
+                {c.link.label} <span aria-hidden="true">→</span>
+              </Link>
             </div>
           ))}
         </div>
@@ -162,6 +164,7 @@ export async function Services({ locale }: { locale: string }) {
 
 export async function Engine({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.engine" });
+  const jobs = t.raw("jobs") as Array<{ title: string; text: string }>;
   const points = t.raw("points") as Array<{ title: string; text: string }>;
   const steps = t.raw("steps") as Array<{ name: string; text: string }>;
   return (
@@ -170,6 +173,15 @@ export async function Engine({ locale }: { locale: string }) {
         <div>
           <h2 id="engine-title" className="hp-h2">{t("title")}</h2>
           <p className="hp-lead">{t("lead")}</p>
+          <h3 className="hp-sub">{t("jobsLabel")}</h3>
+          <dl className="hp-points hp-points--jobs">
+            {jobs.map((j) => (
+              <div key={j.title}>
+                <dt>{j.title}</dt>
+                <dd>{j.text}</dd>
+              </div>
+            ))}
+          </dl>
           <dl className="hp-points">
             {points.map((p) => (
               <div key={p.title}>
@@ -221,6 +233,60 @@ export async function MidCta({ locale }: { locale: string }) {
   );
 }
 
+/* ---------------- Custom work (anchor #maatwerk) ---------------- */
+
+type CustomExample = { title: string; text: string; example: boolean };
+
+export async function Custom({ locale }: { locale: string }) {
+  const t = await getTranslations({ locale, namespace: "home.custom" });
+  const examples = t.raw("examples") as CustomExample[];
+  const steps = t.raw("steps") as Array<{ name: string; text: string }>;
+  return (
+    <section id="maatwerk" className="hp-section hp-custom" aria-labelledby="custom-title">
+      <div className="ab-wrap">
+        <h2 id="custom-title" className="hp-h2">{t("title")}</h2>
+        <p className="hp-lead">{t("lead")}</p>
+
+        <ul className="hp-examples">
+          {examples.map((e) => (
+            <li key={e.title}>
+              <h3>
+                {e.title}
+                {e.example && <span className="hp-example-tag">{t("exampleLabel")}</span>}
+              </h3>
+              <p className="hp-text">{e.text}</p>
+            </li>
+          ))}
+        </ul>
+
+        <h3 className="hp-sub">{t("stepsLabel")}</h3>
+        <ol className="hp-steps">
+          {steps.map((s, i) => (
+            <li key={s.name}>
+              <span className="hp-num" aria-hidden="true">{i + 1}</span>
+              <strong>{s.name}</strong>
+              <span>{s.text}</span>
+            </li>
+          ))}
+        </ol>
+
+        <div className="hp-custom__cta">
+          <p>{t("ctaTitle")}</p>
+          <div className="hp-final__btns">
+            <CallLink place="custom" className="ab-btn ab-btn--primary">
+              {t("call")}
+              <Arrow />
+            </CallLink>
+            <WhatsAppLink place="custom" className="ab-btn ab-btn--ghost ab-btn--wa" label={t("whatsapp")} message={t("whatsappMessage")}>
+              {t("whatsapp")}
+            </WhatsAppLink>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /* ---------------- 5 Results (the one dark band) ---------------- */
 
 export async function Results({ locale }: { locale: string }) {
@@ -256,11 +322,6 @@ export async function Results({ locale }: { locale: string }) {
         <div className="hp-cols">
           {data.cards.map((c) => (
             <article key={c.title}>
-              {c.highlight && (
-                <p className="hp-stories__result">
-                  <span className="ab-mono">{c.highlight.value}</span> {c.highlight.label}
-                </p>
-              )}
               <p className="hp-stories__sector">{c.sector}</p>
               <h4>{c.title}</h4>
               <p className="hp-text">{c.text}</p>
@@ -283,6 +344,7 @@ export async function Working({ locale }: { locale: string }) {
     <section className="hp-section hp-working" aria-labelledby="working-title">
       <div className="ab-wrap">
         <h2 id="working-title" className="hp-h2">{t("title")}</h2>
+        <p className="hp-lead">{t("intro")}</p>
         <ol className="hp-timeline">
           {steps.map((s) => (
             <li key={s.title}>
@@ -297,6 +359,8 @@ export async function Working({ locale }: { locale: string }) {
             <MonoNumbers text={t("priceA")} />
             <br />
             <MonoNumbers text={t("priceB")} />
+            <br />
+            {t("priceC")}
           </p>
           <p className="hp-text">{t("priceNote")}</p>
           <p className="hp-text">{t("fit")}</p>

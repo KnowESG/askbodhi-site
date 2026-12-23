@@ -2,7 +2,7 @@
   "meta": {
     "home": {
       "title": "Word gevonden in Google én ChatGPT | AskBodhi",
-      "description": "AskBodhi zoekt uit waar uw bedrijf klanten, geld en tijd verliest, en bouwt wat dat oplost. Begin met de gratis scan."
+      "description": "Gevonden worden in Google en ChatGPT, een eigen AI-collega en maatwerk voor uw processen. Voor het mkb. Doe de gratis scan."
     },
     "contact": {
       "title": "Plan een gesprek van 30 minuten",
@@ -14,7 +14,7 @@
     },
     "privacy": {
       "title": "Privacyverklaring",
-      "description": "Hoe AskBodhi (64 B.V.) persoonsgegevens verwerkt die u via deze website deelt: welke gegevens, waarom, hoe lang en welke rechten u heeft."
+      "description": "Hoe AskBodhi (64 B.V.) persoonsgegevens verwerkt die u via deze website deelt. Welke gegevens, waarom, hoe lang en welke rechten u heeft."
     },
     "terms": {
       "title": "Algemene voorwaarden",
@@ -26,7 +26,6 @@
     }
   },
   "nav": {
-    "problems": "Problemen",
     "services": "Wat we doen",
     "engine": "AI-collega",
     "results": "Resultaten",
@@ -35,7 +34,8 @@
     "call": "Plan een gesprek",
     "menu": "Menu openen of sluiten",
     "home": "AskBodhi.ai, naar de homepage",
-    "languageLabel": "Taal"
+    "languageLabel": "Taal",
+    "custom": "Maatwerk"
   },
   "home": {
     "hero": {
@@ -106,7 +106,7 @@
     },
     "services": {
       "title": "Wat we voor u doen",
-      "statement": "We beginnen altijd bij uw vindbaarheid. Pas als dat werkt, bouwen we verder.",
+      "statement": "Gevonden worden is meestal de eerste stap. Heeft u iets anders nodig, dan beginnen we daar.",
       "cols": [
         {
           "title": "Gevonden worden in Google en AI",
@@ -128,17 +128,63 @@
               "name": "Advies over advertenties",
               "text": "Alleen betalen waar het zich terugverdient."
             }
-          ]
+          ],
+          "link": {
+            "label": "Meer over vindbaarheid",
+            "href": "/assessment"
+          }
         },
         {
           "title": "Uw eigen AI-collega",
-          "text": "Schrijft concepten en controleert elke week of u gevonden wordt. Niets gaat live zonder uw akkoord.",
-          "parts": []
+          "text": "Een AI-agent op uw eigen gegevens. Niets gaat live zonder uw akkoord.",
+          "parts": [
+            {
+              "name": "Geen aanvraag meer kwijt",
+              "text": "Elke dag gecontroleerd."
+            },
+            {
+              "name": "Uw cijfers in gewone taal",
+              "text": "Stel een vraag, krijg antwoord met de bron erbij."
+            },
+            {
+              "name": "Wijzigingen zonder webbouwer",
+              "text": "U zegt wat er moet veranderen en keurt goed."
+            },
+            {
+              "name": "Concurrenten in beeld",
+              "text": "Wat zij veranderen en waar zij boven u staan."
+            }
+          ],
+          "link": {
+            "label": "Meer over de AI-collega",
+            "href": "/#engine"
+          }
         },
         {
-          "title": "Maatwerk voor uw processen",
-          "text": "AI en koppelingen voor offertes, klantvragen en administratie, gebouwd voor hoe uw bedrijf werkt.",
-          "parts": []
+          "title": "Maatwerk voor uw bedrijf",
+          "text": "AI en koppelingen, gebouwd voor hoe uw bedrijf werkt.",
+          "parts": [
+            {
+              "name": "Offertes en klantvragen voorbereiden",
+              "text": "AI maakt de eerste versie, u controleert."
+            },
+            {
+              "name": "Systemen aan elkaar koppelen",
+              "text": "Geen gegevens meer overtypen."
+            },
+            {
+              "name": "Goedkeuringsstappen in uw website",
+              "text": "Niets online zonder akkoord."
+            },
+            {
+              "name": "Een eigen tool voor uw probleem",
+              "text": "Vaste prijs, en na betaling van u."
+            }
+          ],
+          "link": {
+            "label": "Meer over maatwerk",
+            "href": "/#maatwerk"
+          }
         }
       ]
     },
@@ -166,10 +212,6 @@
       ],
       "points": [
         {
-          "title": "Wat het doet",
-          "text": "Schrijft concepten voor uw pagina's en meet elke week of Google en ChatGPT u noemen, of uw concurrent."
-        },
-        {
           "title": "U beslist",
           "text": "U bepaalt de taken. Niets gaat live zonder uw akkoord."
         },
@@ -179,7 +221,30 @@
         }
       ],
       "price": "€1.950 per maand voor draaien, onderhoud en verbetering. Geen licentie. Excl. btw.",
-      "compare": "Dat is minder dan wat een online marketeer in loondienst kost."
+      "compare": "Dat is minder dan wat een online marketeer in loondienst kost.",
+      "jobsLabel": "Wat uw AI-collega doet",
+      "jobs": [
+        {
+          "title": "Geen aanvraag meer kwijt",
+          "text": "Controleert elke dag of elke aanvraag via uw website echt is aangekomen. Zo niet, dan hoort u het dezelfde dag."
+        },
+        {
+          "title": "Vraag het uw eigen cijfers",
+          "text": "Stel een vraag in gewone taal, zoals 'hoeveel aanvragen kwamen er via Google?'. U krijgt antwoord uit uw eigen gegevens, met de bron erbij."
+        },
+        {
+          "title": "Wijzigingen in gewone taal",
+          "text": "U zegt wat er op uw website moet veranderen. Uw AI-collega maakt het klaar, u bekijkt het voorbeeld en keurt goed."
+        },
+        {
+          "title": "Concurrenten in beeld",
+          "text": "Ziet wat concurrenten veranderen en bij welke zoekvragen zij boven u staan."
+        },
+        {
+          "title": "Gevonden blijven",
+          "text": "Schrijft concepten voor uw pagina's en meet elke week of Google en ChatGPT u noemen, of uw concurrent."
+        }
+      ]
     },
     "midCta": {
       "title": "Wat kan een AI-collega bij u overnemen?",
@@ -236,7 +301,9 @@
       "priceA": "Maand 1 t/m 6: vanaf €2.450 per maand.",
       "priceB": "Vanaf maand 7: €1.950 per maand.",
       "priceNote": "Looptijd negen maanden, opzegmoment in maand drie, geen stilzwijgende verlenging. Bedragen excl. btw.",
-      "fit": "We passen het best bij Nederlandse mkb-bedrijven zonder eigen marketing- of IT-afdeling. Past het niet, dan zeggen we dat in het eerste gesprek."
+      "fit": "We werken met een handvol Nederlandse mkb-bedrijven tegelijk, vaak zonder eigen marketing- of IT-afdeling. Past het niet, dan zeggen we dat in het eerste gesprek.",
+      "intro": "Zo verloopt een groeitraject. Een AI-collega of maatwerk kan ook los, vanaf de eerste maand.",
+      "priceC": "Maatwerk: vaste prijs na een gesprek."
     },
     "faq": {
       "eyebrow": "Vragen",
@@ -244,7 +311,7 @@
       "items": [
         {
           "q": "Wat doet AskBodhi precies?",
-          "a": "We zorgen dat mkb-bedrijven gevonden worden in Google en in AI-assistenten zoals ChatGPT. Werkt dat, dan bouwen we een eigen AI-collega en maatwerk voor uw processen. Altijd in die volgorde."
+          "a": "We helpen mkb-bedrijven groeien met SEO en GEO, een eigen AI-collega, en maatwerk zoals koppelingen en tools. SEO en GEO maken u vindbaar in Google en in AI-assistenten. Meestal beginnen we bij vindbaarheid, maar u kunt ook direct met een AI-collega of maatwerk starten."
         },
         {
           "q": "Wat is GEO?",
@@ -252,23 +319,27 @@
         },
         {
           "q": "Wat is een AI-collega?",
-          "a": "Een AI-agent die wij bouwen en trainen op uw bedrijf. Die schrijft concepten voor uw pagina's en meet elke week of Google en ChatGPT u noemen. Niets gaat live zonder uw akkoord."
+          "a": "Een AI-agent die wij bouwen en trainen op uw bedrijf. Die controleert uw aanvragen, beantwoordt vragen over uw cijfers, maakt wijzigingen klaar en houdt concurrenten in beeld. Niets gaat live zonder uw akkoord."
+        },
+        {
+          "q": "Kunnen jullie iets bouwen zonder SEO-traject?",
+          "a": "Ja. Vertel in een gesprek wat u wilt oplossen. U krijgt een voorstel met een vaste prijs, en na betaling is het van u."
         },
         {
           "q": "Is dit niet gewoon een SEO-bureau?",
-          "a": "We beginnen met SEO en GEO, en bouwen daarna door aan uw AI-collega en uw processen. Advertenties beheren we niet, we adviseren alleen waar ze zich terugverdienen. Het doel is een lagere advertentierekening."
+          "a": "We doen SEO en GEO, maar advertenties beheren we niet. Het verschil zit in wat we daarnaast bouwen: uw eigen AI-collega en maatwerk voor uw processen."
         },
         {
           "q": "Wat kost het?",
-          "a": "Maand 1 tot en met 6 kosten vanaf €2.450 per maand. Vanaf maand 7 betaalt u €1.950 per maand voor draaien, onderhoud en verbetering van uw AI-collega. Alle bedragen zijn excl. btw."
+          "a": "Een groeitraject kost vanaf €2.450 per maand in maand 1 t/m 6, daarna €1.950 per maand voor uw AI-collega. Maatwerk krijgt een vaste prijs na een gesprek. Alle bedragen zijn excl. btw."
         },
         {
           "q": "Van wie is het, en zit ik eraan vast?",
-          "a": "Wat we bouwen, is van u zodra het is betaald. Onze algemene methode en techniek blijven van ons. De looptijd is negen maanden, met een opzegmoment in maand drie en zonder stilzwijgende verlenging."
+          "a": "Wat we voor u bouwen, wordt uw eigendom zodra het is betaald. Onze algemene methode en techniek blijven van ons. Een groeitraject duurt negen maanden, met een opzegmoment in maand drie en zonder stilzwijgende verlenging."
         },
         {
           "q": "Wanneer zien we resultaat?",
-          "a": "De eerste meetbare beweging zien we doorgaans in maand twee. In maand één spreken we af wat we meten. In maand drie bespreken we samen of het werkt."
+          "a": "Bij vindbaarheid zien we de eerste meetbare beweging doorgaans in maand twee. In maand één spreken we af wat we meten. In maand drie bespreken we samen of het werkt."
         }
       ]
     },
@@ -281,6 +352,56 @@
       "whatsapp": "WhatsApp ons",
       "whatsappMessage": "Hallo AskBodhi, ik wil graag weten wat u voor ons bedrijf kunt doen.",
       "company": "Gevestigd in Hilversum · KvK 42104155"
+    },
+    "custom": {
+      "title": "Iets anders nodig? Wij bouwen het.",
+      "lead": "Elk bedrijf werkt anders. Daarom bouwen we tools en koppelingen op maat, voor het probleem dat u nu heeft. Wat we bouwen, is van u.",
+      "exampleLabel": "Voorbeeld",
+      "examples": [
+        {
+          "title": "Goedkeuring voor elke adviespagina",
+          "text": "Bij een financieel adviseur keurt een adviseur elke pagina goed voordat die online gaat. De stap zit in het systeem, niet in iemands geheugen.",
+          "example": false
+        },
+        {
+          "title": "Alleen echte aanvragen tellen",
+          "text": "Bij een uitgeversgroep brachten we de leadmeting op orde, zodat alleen echte aanvragen meetellen.",
+          "example": false
+        },
+        {
+          "title": "Offertes en klantvragen voorbereid",
+          "text": "AI maakt de eerste versie op basis van uw eigen gegevens. Uw team controleert en verstuurt.",
+          "example": true
+        },
+        {
+          "title": "Systemen die met elkaar praten",
+          "text": "Geen gegevens meer overtypen tussen uw website, mailbox en administratie.",
+          "example": true
+        }
+      ],
+      "stepsLabel": "Zo werkt het",
+      "steps": [
+        {
+          "name": "Gesprek",
+          "text": "U vertelt wat er beter moet."
+        },
+        {
+          "name": "Voorstel",
+          "text": "Wat we bouwen, wat het oplevert, een vaste prijs."
+        },
+        {
+          "name": "Bouwen",
+          "text": "In korte stappen, u ziet tussentijds wat er staat."
+        },
+        {
+          "name": "Van u",
+          "text": "Na betaling is het uw eigendom."
+        }
+      ],
+      "ctaTitle": "Vertel ons wat u wilt bouwen",
+      "call": "Plan een gesprek",
+      "whatsapp": "WhatsApp ons",
+      "whatsappMessage": "Hallo AskBodhi, ik wil graag iets laten bouwen voor ons bedrijf."
     }
   },
   "footer": {
@@ -296,8 +417,8 @@
         "href": "/#engine"
       },
       {
-        "name": "Maatwerk voor uw processen",
-        "href": "/#services"
+        "name": "Maatwerk voor uw bedrijf",
+        "href": "/#maatwerk"
       }
     ],
     "company": "Bedrijf",
