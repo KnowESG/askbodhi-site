@@ -115,5 +115,12 @@ export async function deliverLead(lead: {
     }
   });
 
-  return results.some((result) => result.status === "fulfilled");
+  if (results.some((result) => result.status === "fulfilled")) return true;
+
+  // Local development without Resend or Upstash: let the flow continue so it can be tested.
+  // Production never gets here quietly: there a lead that reached nobody is an error.
+  const nothingConfigured =
+    !process.env.RESEND_API_KEY && !process.env.KV_REST_API_URL && process.env.NODE_ENV === "development";
+  if (nothingConfigured) console.warn(`[Lead] ${id}: not delivered, no lead delivery configured (development only)`);
+  return nothingConfigured;
 }

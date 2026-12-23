@@ -9,8 +9,8 @@
       "description": "Vertel kort waar uw bedrijf staat. We reageren met een voorstel voor een kennismaking van 30 minuten, zonder verkooppraatje."
     },
     "assessment": {
-      "title": "Gratis scan: waar lekt uw bedrijf geld?",
-      "description": "In 14 stappen, ongeveer 10 minuten, ziet u waar de grootste verspilling zit in zoeken, AI-vindbaarheid en bedrijfsvoering, en wat u eerst aanpakt."
+      "title": "Gratis scan: waar missen kopers uw bedrijf?",
+      "description": "Vul uw website in en zie in ongeveer een minuut hoe u gevonden wordt in Google en in AI-antwoorden, en hoe snel uw site is op mobiel. Met bewijs per onderwerp. Gratis."
     },
     "privacy": {
       "title": "Privacyverklaring",
@@ -324,7 +324,7 @@
       },
       "clients": {
         "title": "Benieuwd waar uw bedrijf staat?",
-        "text": "De gratis scan meet hoe u gevonden wordt in Google en hoe snel uw website is op mobiel."
+        "text": "De gratis scan laat zien hoe u gevonden wordt in Google en in AI-antwoorden, en hoe snel uw website is op mobiel."
       }
     }
   },
@@ -635,7 +635,7 @@
     "competitor": "Concurrent",
     "google": {
       "title": "Google",
-      "text": "U staat op pagina 1 met 4 zoekwoorden, uw concurrent met 31."
+      "text": "U staat met 4 zoekwoorden in de top 3 van Google, uw concurrent met 31."
     },
     "ai": {
       "title": "AI-antwoorden",
@@ -644,6 +644,100 @@
     "mobile": {
       "title": "Mobiele website",
       "text": "Uw homepage laadt in 4,8 seconden. 2,5 is goed."
+    }
+  },
+  "oneScan": {
+    "form": {
+      "heading": "Waar missen kopers uw bedrijf?",
+      "lead": "Eén scherm, geen vragenlijst. We meten hoe u gevonden wordt in Google en in AI-antwoorden, en hoe snel uw website is op mobiel.",
+      "points": [
+        "Gratis, klaar in ongeveer een minuut",
+        "Bewijs per onderwerp, geen cijfer uit de lucht",
+        "Daarna een gesprek, alleen als u dat wilt"
+      ],
+      "website": "Uw website",
+      "websitePlaceholder": "uwbedrijf.nl",
+      "websiteError": "Vul een geldig webadres in, bijvoorbeeld uwbedrijf.nl.",
+      "reading": "We lezen uw website…",
+      "check": "Dit haalden we van uw website. Klopt het? Pas het gerust aan.",
+      "company": "Bedrijfsnaam",
+      "product": "Wat u verkoopt",
+      "productHint": "Zoals een koper ernaar zoekt, bijvoorbeeld \"zonnepanelen\" of \"boekhoudsoftware\".",
+      "region": "Waar u klanten zoekt",
+      "regionPlaceholder": "Nederland",
+      "email": "Uw e-mailadres",
+      "emailPlaceholder": "u@bedrijf.nl",
+      "privacy": "We gebruiken uw gegevens alleen voor uw scan en om die met u te bespreken. Lees onze <link>privacyverklaring</link>.",
+      "submit": "Toon mijn resultaat",
+      "submitting": "Even geduld…",
+      "errors": {
+        "rate_limited": "U heeft vandaag al een paar scans gedaan. Probeer het morgen opnieuw of mail naar info@askbodhi.ai.",
+        "generic": "Dat lukte niet. Probeer het opnieuw of mail naar info@askbodhi.ai."
+      }
+    },
+    "report": {
+      "metaTitle": "Uw scanresultaat",
+      "for": "Scan van",
+      "headingLeaks": "Hier missen kopers u",
+      "headingNone": "Geen grote lekken gevonden",
+      "headingWaiting": "We meten uw website",
+      "waiting": "Dit duurt meestal minder dan een minuut. Deze pagina werkt zichzelf bij.",
+      "private": "Alleen wie deze link heeft, kan dit resultaat openen. Bewaar hem gerust.",
+      "leaksHeading": "De grootste lekken",
+      "first": "Pak dit eerst aan",
+      "notMeasured": "niet gemeten",
+      "notMeasuredText": "Deze meting is niet gelukt. Dat zegt niets over uw website; we kijken er in het gesprek zelf naar.",
+      "measuring": "wordt gemeten…",
+      "leak": {
+        "ai": "AI-assistenten noemen u bij {mentioned} van de {asked} vragen die kopers stellen.",
+        "aiCompetitor": "{competitor} wordt wel genoemd.",
+        "google": "U staat met {top3} zoekwoorden in de top 3 van Google.",
+        "googleCompetitor": "{competitor} staat er met {competitorTop3}.",
+        "speed": "Uw homepage laadt op mobiel in {seconds} seconden. Onder 2,5 is goed; daarboven haken bezoekers af."
+      },
+      "google": {
+        "title": "Google",
+        "top3": "Zoekwoorden in de top 3",
+        "keywords": "Zoekwoorden in de top 100",
+        "traffic": "Bezoekers uit Google per maand (schatting)",
+        "you": "U",
+        "source": "Bron: Ahrefs, Google in {country}."
+      },
+      "ai": {
+        "title": "AI-antwoorden",
+        "summary": "AI noemt u bij {mentioned} van de {asked} vragen.",
+        "intro": "Deze vragen stelden we, zonder uw bedrijfsnaam:",
+        "yes": "Noemt u",
+        "no": "Noemt u niet",
+        "instead": "Noemt wel: {list}",
+        "source": "Bron: Perplexity, een AI-assistent die op het web zoekt."
+      },
+      "speed": {
+        "title": "Mobiele website",
+        "text": "Uw homepage laadt op mobiel in {seconds} seconden.",
+        "good": "Onder 2,5 seconden is goed.",
+        "source": "Bron: Google PageSpeed Insights."
+      },
+      "next": {
+        "heading": "De volgende stap: een gesprek van 30 minuten",
+        "text": "We lopen de uitkomst samen door en vertellen wat u als eerste kunt aanpakken. Past een samenwerking niet, dan zeggen we dat.",
+        "call": "Plan een gesprek van 30 min",
+        "whatsapp": "Stel een vraag via WhatsApp",
+        "whatsappMessage": "Hallo AskBodhi, ik heb net de scan gedaan voor {domain} en heb een vraag."
+      },
+      "challenge": {
+        "question": "Wat is uw grootste uitdaging?",
+        "optional": "Optioneel, één klik.",
+        "options": {
+          "leads": "Meer aanvragen",
+          "ads": "Minder afhankelijk van advertenties",
+          "ai": "Gevonden worden in AI",
+          "time": "Tijd besparen met AI"
+        },
+        "thanks": "Dank u. We nemen dit mee in het gesprek."
+      },
+      "headingNothing": "We konden uw website nu niet meten",
+      "nothingText": "In het gesprek kijken we er zelf naar, en vertellen we wat we zien."
     }
   }
 }

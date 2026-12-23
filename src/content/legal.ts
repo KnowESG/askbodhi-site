@@ -32,7 +32,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
           blocks: [
             { type: "ul", items: [
               "Kennismakingsformulier: uw naam, e-mailadres, website en uw bericht.",
-              "Gratis scan: uw antwoorden op de vragen, uw naam, e-mailadres, bedrijfsnaam, website, de meetresultaten van uw website en de berekende score. Uw contactgegevens ontvangen we al zodra de meting start, ook als u de scan niet afmaakt.",
+              "Gratis scan: uw website, bedrijfsnaam, wat u verkoopt, uw regio, uw e-mailadres en de meetresultaten van uw website. Uw gegevens ontvangen we zodra u op de knop drukt, ook als u daarna de pagina sluit. Het resultaat staat op een pagina met een lang, willekeurig adres; daarop staan geen naam of e-mailadres. Die pagina bewaren we 180 dagen.",
               "Herkomst van uw bezoek: als u een formulier of de scan verstuurt, sturen we mee via welke website of campagne u bij ons kwam (de verwijzende website en campagnelabels in de link). Dat bewaren we alleen in uw browser zolang het tabblad openstaat, zonder cookie.",
               "Technische gegevens: onze hostingprovider registreert standaard serverlogs, zoals IP-adres, browsertype en tijdstip, om de website veilig en beschikbaar te houden. Om misbruik van de scan te beperken, bewaren we een versleutelde (gehashte) vorm van uw IP-adres hoogstens twee dagen.",
               "Bezoekstatistieken: Vercel Web Analytics telt anoniem welke pagina's bezocht worden en welke knoppen worden gebruikt, zoals het starten van de scan. Dat werkt zonder cookies en zonder dat we u als persoon kunnen herkennen.",
@@ -57,7 +57,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
             { type: "ul", items: [
               "Vercel Inc. host deze website. Vercel kan gegevens buiten de Europese Economische Ruimte verwerken; daarvoor gelden de standaardcontractbepalingen van de Europese Commissie.",
               "Resend verstuurt de e-mail waarmee uw formulier of scan bij ons binnenkomt. Upstash bewaart er een kopie van, zodat geen aanvraag verloren gaat. Beide verwerken daarvoor de gegevens die u invult. Dat kan ook buiten de Europese Economische Ruimte gebeuren; daarvoor gelden de standaardcontractbepalingen van de Europese Commissie.",
-              "Voor de gratis scan sturen we het adres van uw website, en als u die invult uw bedrijfsnaam, naar Ahrefs, Google PageSpeed Insights en Perplexity om uw vindbaarheid te analyseren. Uw naam en e-mailadres sturen we daar niet heen.",
+              "Voor de gratis scan sturen we het adres van uw website, wat u verkoopt en uw regio naar Ahrefs, Google PageSpeed Insights en Perplexity om uw vindbaarheid te meten. Perplexity krijgt daarvoor ook de titel en omschrijving van uw homepage. Uw e-mailadres sturen we daar niet heen.",
             ] },
           ],
         },
@@ -96,7 +96,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
           blocks: [
             { type: "ul", items: [
               "Intro call form: your name, email address, website and message.",
-              "Free scan: your answers, your name, email address, company name, website, the measurements of your website and the calculated score. We receive your contact details as soon as the measurement starts, also if you don't finish the scan.",
+              "Free scan: your website, company name, what you sell, your region, your email address and the measurements of your website. We receive your details as soon as you press the button, also if you then close the page. The result is on a page with a long, random address; it shows no name or email address. We keep that page for 180 days.",
               "Where your visit came from: when you send a form or the scan, we include which website or campaign brought you to us (the referring website and campaign tags in the link). This is kept only in your browser while the tab is open, without a cookie.",
               "Technical data: our hosting provider keeps standard server logs, such as IP address, browser type and time, to keep the website secure and available. To limit misuse of the scan, we keep an encrypted (hashed) form of your IP address for no more than two days.",
               "Visitor statistics: Vercel Web Analytics anonymously counts which pages are visited and which buttons are used, such as starting the scan. It works without cookies and without us being able to recognise you as a person.",
@@ -121,7 +121,7 @@ export const LEGAL: Record<"privacy" | "voorwaarden" | "colofon", Record<"nl" | 
             { type: "ul", items: [
               "Vercel Inc. hosts this website. Vercel may process data outside the European Economic Area under the European Commission's standard contractual clauses.",
               "Resend sends the email that brings your form or scan to us. Upstash keeps a copy, so no request gets lost. Both process the details you enter for this purpose. This may also happen outside the European Economic Area, under the European Commission's standard contractual clauses.",
-              "For the free scan we send your website address, and your company name if you enter it, to Ahrefs, Google PageSpeed Insights and Perplexity to analyse your findability. We don't send them your name or email address.",
+              "For the free scan we send your website address, what you sell and your region to Ahrefs, Google PageSpeed Insights and Perplexity to measure your findability. For this, Perplexity also receives the title and description of your homepage. We don't send them your email address.",
             ] },
           ],
         },

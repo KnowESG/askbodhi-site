@@ -34,10 +34,24 @@ src/lib/leads.ts               Lead email (Resend) plus stored copy (Upstash)
 src/lib/kv.ts                  Upstash client, also used for scan limits
 src/lib/events.ts              Conversion events for Vercel Web Analytics
 src/lib/source.ts              Referrer and campaign tags, sent along with a lead
-src/lib/flags.ts               ONE_SCREEN_SCAN: switch for the new one-screen scan
+src/lib/flags.ts               ONE_SCREEN_SCAN: one-screen scan (on) or the old 14-step scan (off)
+src/lib/scan/                  One-screen scan: measurements, storage, limits, leaks
+src/components/scan/           One-screen scan form and the report page view
+src/app/[locale]/scan/[id]/    Report page: long random address, noindex, not in the sitemap
 src/content/legal.ts           Privacy statement, terms, colofon (NL and EN)
 src/components/JsonLd.tsx      Organization, services, website and FAQ structured data
 ```
+
+## The free scan
+
+One screen: website, then company, product and region (pre-filled from the homepage, editable), then email.
+- While the visitor types, the free part runs: reading the homepage and mobile speed (`/api/scan/start`).
+- "Show my result" delivers the lead first, then runs the paid part: Google top-3 rankings in the visitor's
+  country against the strongest competitor (Ahrefs) and five buyer questions to Perplexity without the company
+  name (`/api/scan/[id]/submit`).
+- The report shows evidence per topic and the three biggest leaks in plain words. No overall score. A failed
+  lookup reads "not measured", never 0. Reports hold no name or email and are kept for 180 days.
+- Limits: 8 starts per visitor per 10 minutes, 5 full scans per visitor per day, `SCAN_MONTHLY_CAP` paid scans a month.
 
 ## Measurement and privacy
 

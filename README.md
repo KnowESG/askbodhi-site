@@ -20,10 +20,12 @@ Website of AskBodhi, an SEO and GEO growth partner for Dutch SMEs. Dutch is the 
 | Route | What it is |
 |---|---|
 | `/nl`, `/en` | Homepage: hero with website field, three leaks, what we build, the AI colleague, clients, how we work, FAQ |
-| `/[locale]/assessment` | Free scan (website measurement plus short questions). `?site=` pre-fills the website. |
+| `/[locale]/assessment` | Free one-screen scan. `?site=` pre-fills the website. |
+| `/[locale]/scan/[id]` | A visitor's scan report: private link, `noindex`, not in the sitemap |
 | `/[locale]/contact` | Book a call: calendar link and WhatsApp when configured, plus a contact form |
 | `/[locale]/privacy`, `/voorwaarden`, `/colofon` | Legal pages (`src/content/legal.ts`) |
-| `/api/scan` | Measures a website: Ahrefs, Google PageSpeed, Perplexity. Shared limits per visitor and a monthly cap. |
+| `/api/scan/start`, `/api/scan/[id]`, `/api/scan/[id]/submit` | One-screen scan: Ahrefs, Google PageSpeed, Perplexity. Shared limits per visitor and a monthly cap. |
+| `/api/scan` | Measurements for the old 14-step scan (only used when `ONE_SCREEN_SCAN` is off) |
 | `/api/assessment`, `/api/contact` | Lead delivery: email via Resend plus a stored copy in Upstash (`src/lib/leads.ts`) |
 | `/og-nl.png`, `/og-en.png` | Share images, rendered at build time (`src/lib/og.tsx`) |
 | `/robots.txt`, `/sitemap.xml`, `/llms.txt` | Crawlers, including AI crawlers |

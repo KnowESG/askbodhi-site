@@ -1,9 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { createHash } from 'node:crypto';
-import { kv } from '@/lib/kv';
+import { allowLegacyScan, clientIp as getClientIp, takeBudget } from '@/lib/scan/limits';
 
 /* ═══════════════════════════════════════════════════════════════════
-   /api/scan — Real-data diagnostic endpoint for AskBodhi Assessment
+   /api/scan — measurements for the OLD 14-step scan (ONE_SCREEN_SCAN off).
+   The one-screen scan uses /api/scan/start and /api/scan/[id]/submit.
 
    Calls three APIs in parallel:
    1. Ahrefs v3  → Domain Rating, Organic Keywords, Traffic, Competitors
@@ -20,48 +20,7 @@ import { kv } from '@/lib/kv';
    ═══════════════════════════════════════════════════════════════════ */
 
 // ─── Limits & cache ───────────────────────────────────────────
-const rateLimitMap = new Map<string, number>(); // fallback when Upstash is not configured
-const RATE_LIMIT_MS = 5 * 60 * 1000; // 5 minutes
-const DAILY_LIMIT = Number(process.env.SCAN_DAILY_LIMIT_PER_VISITOR) || 5;
-const MONTHLY_CAP = Number(process.env.SCAN_MONTHLY_CAP) || 300;
-
-/** No raw IP addresses are stored, only a salted hash. */
-function visitorKey(ip: string) {
-  return createHash('sha256').update(`${process.env.SCAN_HASH_SALT || 'askbodhi'}:${ip}`).digest('hex').slice(0, 32);
-}
-
-type LimitResult = 'ok' | 'visitor';
-
-async function checkLimits(ip: string): Promise<LimitResult> {
-  const id = visitorKey(ip);
-  // SET NX with expiry: succeeds only if this visitor has not scanned in the last 5 minutes.
-  const recent = await kv<string>(['SET', `scan:recent:${id}`, '1', 'PX', RATE_LIMIT_MS, 'NX']);
-  if (recent === null) {
-    const stored = await kv<number>(['EXISTS', `scan:recent:${id}`]);
-    if (stored === null) {
-      // Store not configured or down: per-instance fallback.
-      const last = rateLimitMap.get(id) ?? 0;
-      if (Date.now() - last < RATE_LIMIT_MS) return 'visitor';
-      rateLimitMap.set(id, Date.now());
-      return 'ok';
-    }
-    return 'visitor';
-  }
-  const day = new Date().toISOString().slice(0, 10);
-  const daily = await kv<number>(['INCR', `scan:day:${day}:${id}`]);
-  if (daily === 1) await kv(['EXPIRE', `scan:day:${day}:${id}`, 2 * 24 * 60 * 60]);
-  if (daily !== null && daily > DAILY_LIMIT) return 'visitor';
-  return 'ok';
-}
-
-/** Counts one paid scan against the monthly cap. Returns false when the cap is reached. */
-async function takeBudget(): Promise<boolean> {
-  const month = new Date().toISOString().slice(0, 7);
-  const used = await kv<number>(['INCR', `scan:month:${month}`]);
-  if (used === 1) await kv(['EXPIRE', `scan:month:${month}`, 40 * 24 * 60 * 60]);
-  return used === null || used <= MONTHLY_CAP;
-}
-
+// Limits are shared with the one-screen scan: src/lib/scan/limits.ts
 const domainCache = new Map<string, { data: ScanResponse; ts: number }>();
 const CACHE_TTL_MS = 24 * 60 * 60 * 1000; // 24 hours
 
@@ -376,11 +335,8 @@ export async function POST(req: NextRequest) {
     const fullUrl = ensureUrl(rawDomain);
 
     // ── Rate limiting ──
-    const clientIp =
-      req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ||
-      req.headers.get('x-real-ip') ||
-      'unknown';
-    if ((await checkLimits(clientIp)) !== 'ok') {
+    const clientIp = getClientIp(req.headers);
+    if (!(await allowLegacyScan(clientIp))) {
       return NextResponse.json(
         { error: 'Rate limited. Please wait a few minutes.' },
         { status: 429 }

@@ -9,8 +9,8 @@
       "description": "Tell us briefly where your company stands. We reply with a proposal for a 30-minute intro call, without a sales pitch."
     },
     "assessment": {
-      "title": "Free scan: where is your company leaking money?",
-      "description": "In 14 steps, about 10 minutes, see where the biggest waste sits in search, AI visibility and operations, and what to tackle first."
+      "title": "Free scan: where do buyers miss your company?",
+      "description": "Enter your website and see in about a minute how you get found in Google and in AI answers, and how fast your site is on mobile. With evidence per topic. Free."
     },
     "privacy": {
       "title": "Privacy statement",
@@ -324,7 +324,7 @@
       },
       "clients": {
         "title": "Curious where your company stands?",
-        "text": "The free scan measures how you get found in Google and how fast your website is on mobile."
+        "text": "The free scan shows how you get found in Google and in AI answers, and how fast your website is on mobile."
       }
     }
   },
@@ -635,7 +635,7 @@
     "competitor": "Competitor",
     "google": {
       "title": "Google",
-      "text": "You are on page 1 for 4 keywords, your competitor for 31."
+      "text": "You're in Google's top 3 for 4 keywords, your competitor for 31."
     },
     "ai": {
       "title": "AI answers",
@@ -644,6 +644,100 @@
     "mobile": {
       "title": "Mobile website",
       "text": "Your homepage loads in 4.8 seconds. 2.5 is good."
+    }
+  },
+  "oneScan": {
+    "form": {
+      "heading": "Where do buyers miss your company?",
+      "lead": "One screen, no questionnaire. We measure how you get found in Google and in AI answers, and how fast your website is on mobile.",
+      "points": [
+        "Free, ready in about a minute",
+        "Evidence per topic, no made-up score",
+        "Then a call, only if you want one"
+      ],
+      "website": "Your website",
+      "websitePlaceholder": "yourcompany.com",
+      "websiteError": "Enter a valid web address, for example yourcompany.com.",
+      "reading": "Reading your website…",
+      "check": "This is what we found on your website. Is it right? Feel free to change it.",
+      "company": "Company name",
+      "product": "What you sell",
+      "productHint": "The way a buyer searches for it, for example \"solar panels\" or \"accounting software\".",
+      "region": "Where you look for customers",
+      "regionPlaceholder": "the Netherlands",
+      "email": "Your email address",
+      "emailPlaceholder": "you@company.com",
+      "privacy": "We only use your details for your scan and to discuss it with you. Read our <link>privacy statement</link>.",
+      "submit": "Show my result",
+      "submitting": "One moment…",
+      "errors": {
+        "rate_limited": "You've already run a few scans today. Please try again tomorrow or email info@askbodhi.ai.",
+        "generic": "That didn't work. Please try again or email info@askbodhi.ai."
+      }
+    },
+    "report": {
+      "metaTitle": "Your scan result",
+      "for": "Scan of",
+      "headingLeaks": "This is where buyers miss you",
+      "headingNone": "No big leaks found",
+      "headingWaiting": "We're measuring your website",
+      "waiting": "This usually takes less than a minute. This page updates by itself.",
+      "private": "Only people with this link can open this result. Feel free to keep it.",
+      "leaksHeading": "The biggest leaks",
+      "first": "Fix this first",
+      "notMeasured": "not measured",
+      "notMeasuredText": "This measurement didn't work. That says nothing about your website; we'll look at it ourselves in the call.",
+      "measuring": "measuring…",
+      "leak": {
+        "ai": "AI assistants name you in {mentioned} of the {asked} questions buyers ask.",
+        "aiCompetitor": "{competitor} does get named.",
+        "google": "You rank in the top 3 of Google for {top3} keywords.",
+        "googleCompetitor": "{competitor} does for {competitorTop3}.",
+        "speed": "Your homepage takes {seconds} seconds to load on mobile. Under 2.5 is good; above that, visitors drop off."
+      },
+      "google": {
+        "title": "Google",
+        "top3": "Keywords in the top 3",
+        "keywords": "Keywords in the top 100",
+        "traffic": "Visits from Google per month (estimate)",
+        "you": "You",
+        "source": "Source: Ahrefs, Google in {country}."
+      },
+      "ai": {
+        "title": "AI answers",
+        "summary": "AI names you in {mentioned} of the {asked} questions.",
+        "intro": "We asked these questions, without your company name:",
+        "yes": "Names you",
+        "no": "Doesn't name you",
+        "instead": "Names: {list}",
+        "source": "Source: Perplexity, an AI assistant that searches the web."
+      },
+      "speed": {
+        "title": "Mobile website",
+        "text": "Your homepage takes {seconds} seconds to load on mobile.",
+        "good": "Under 2.5 seconds is good.",
+        "source": "Source: Google PageSpeed Insights."
+      },
+      "next": {
+        "heading": "Next step: a 30-minute call",
+        "text": "We go through the outcome together and tell you what to tackle first. If working together isn't a fit, we say so.",
+        "call": "Book a 30-minute call",
+        "whatsapp": "Ask a question on WhatsApp",
+        "whatsappMessage": "Hi AskBodhi, I just ran the scan for {domain} and have a question."
+      },
+      "challenge": {
+        "question": "What's your biggest challenge?",
+        "optional": "Optional, one click.",
+        "options": {
+          "leads": "More enquiries",
+          "ads": "Less dependent on ads",
+          "ai": "Getting found in AI",
+          "time": "Saving time with AI"
+        },
+        "thanks": "Thank you. We'll bring this into the call."
+      },
+      "headingNothing": "We couldn't measure your website right now",
+      "nothingText": "We'll look at it ourselves in the call and tell you what we see."
     }
   }
 }

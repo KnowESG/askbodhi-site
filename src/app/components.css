@@ -355,3 +355,6 @@
 /* Header with two buttons: keep every item on one line, drop the call button when space runs out */
 .ab-nav a, .ab-header__cta { white-space: nowrap; }
 @media (max-width: 1360px) { .ab-nav { gap: 22px; } .ab-header__bar { gap: 18px; } }
+
+/* Hero headline: break between phrases ("Grow without / the waste."), never leave one word alone */
+.ab-hero h1, .ab-hero h1 em { text-wrap: balance; }

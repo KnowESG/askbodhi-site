@@ -13,6 +13,6 @@ Key facts:
 ## Pages
 - [Homepage (Dutch)](https://askbodhi.ai/nl): Word gevonden in Google én ChatGPT. Groei zonder verspilling.
 - [Homepage (English)](https://askbodhi.ai/en): Get found in Google and ChatGPT. Grow without the waste.
-- [Free scan](https://askbodhi.ai/nl/assessment): measures a website's Google visibility and mobile speed, and asks short questions about the business
+- [Free scan](https://askbodhi.ai/nl/assessment): one screen; measures Google rankings, whether AI assistants name the company for five buyer questions, and mobile speed
 - [Book a call](https://askbodhi.ai/nl/contact)
 - [Company details](https://askbodhi.ai/nl/colofon): 64 B.V., KvK 42104155, VAT NL869749481B01
