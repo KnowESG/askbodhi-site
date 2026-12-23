@@ -9,7 +9,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import CallLink from "@/components/CallLink";
 import WhatsAppLink from "@/components/WhatsAppLink";
-import { BOOKING_URL } from "@/lib/contact";
+import { BOOKING_URL, WHATSAPP_NUMBER } from "@/lib/contact";
 import { trackEvent } from "@/lib/events";
 import { getSource } from "@/lib/source";
 
@@ -56,7 +56,7 @@ export default function ContactPage() {
             </WhatsAppLink>
           </div>
 
-          <p className="ab-contact-intro">{t("contact.formIntro")}</p>
+          <p className="ab-contact-intro">{BOOKING_URL || WHATSAPP_NUMBER ? t("contact.formIntro") : t("contact.formIntroOnly")}</p>
 
           {submitted ? (
             <div

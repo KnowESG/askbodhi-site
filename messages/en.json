@@ -359,7 +359,8 @@
       "submittingButton": "Sending…",
       "disclaimer": "We only use your details to reply to your message. See our <link>privacy statement</link>.",
       "error": "Sending didn't work. Please try again or email info@askbodhi.ai."
-    }
+    },
+    "formIntroOnly": "Send us a message. We reply with a proposed time."
   },
   "scanForm": {
     "label": "Your website",

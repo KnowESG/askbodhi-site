@@ -31,7 +31,8 @@
 
 /* ---------- 1 Hero ---------- */
 .ab-hero { padding-block: 88px 96px; }
-.ab-hero__inner { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 56px 72px; }
+.ab-hero__inner { gap: 48px 72px; }
+@media (min-width: 961px) { .ab-hero__inner { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } }
 .ab-hero h1 { font-size: clamp(38px, 4.3vw, 60px); line-height: 1.06; letter-spacing: -0.025em; margin: 0; max-width: none; }
 .ab-hero__sub { font-size: 20px; line-height: 1.55; margin: 28px 0 0; max-width: 34em; }
 .ab-site { margin-top: 36px; }
@@ -48,6 +49,7 @@
 }
 .sr--sheet .sr__head { display: flex; align-items: flex-start; gap: 12px; padding-bottom: 18px; border-bottom: 2px solid var(--color-charcoal); }
 .sr--sheet .sr__head svg { flex: none; }
+.sr--sheet .sr__head > div { min-width: 0; overflow-wrap: anywhere; }
 .sr--sheet .sr__head p { margin: 0; }
 .sr--sheet .sr__doc { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-stone-600); }
 .sr--sheet .sr__domain { font-size: 16px; color: var(--color-charcoal); font-weight: 600; }
@@ -59,7 +61,7 @@
 
 /* ---------- 2 Problems ---------- */
 .hp-num { display: block; font-family: var(--font-mono); font-size: 15px; color: var(--color-teal); margin-bottom: 14px; }
-.hp-problems .hp-cols h3 { min-height: 2.5em; }
+@media (min-width: 901px) { .hp-problems .hp-cols h3 { min-height: 2.5em; } }
 .hp-fig { margin: 24px 0 0; padding: 18px 0 0; border-top: 1px solid var(--color-stone-200); font-size: 14px; line-height: 1.45; color: var(--color-stone-700); }
 .hp-fig p, .hp-fig ul { margin: 0; }
 .hp-fig ul { list-style: none; padding: 0; }

@@ -249,3 +249,8 @@
 
 /* Contact page: calendar first, then the form */
 .ab-contact-intro { font-size: 17px; color: var(--color-stone-700); margin: 0 0 24px; }
+
+/* Touch targets of at least 44px without changing the look: the logo link and the language switch */
+.ab-logo { min-height: 44px; }
+.ab-lang a { position: relative; }
+.ab-lang a::after { content: ""; position: absolute; inset: -10px -2px; }

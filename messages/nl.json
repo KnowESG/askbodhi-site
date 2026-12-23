@@ -359,7 +359,8 @@
       "submittingButton": "Bezig met versturen…",
       "disclaimer": "We gebruiken uw gegevens alleen om op uw bericht te reageren. Zie onze <link>privacyverklaring</link>.",
       "error": "Het versturen is niet gelukt. Probeer het opnieuw of mail naar info@askbodhi.ai."
-    }
+    },
+    "formIntroOnly": "Stuur ons een bericht. We reageren met een voorstel voor een moment."
   },
   "scanForm": {
     "label": "Uw website",
