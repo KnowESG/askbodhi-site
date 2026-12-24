@@ -122,7 +122,7 @@
         },
         {
           "title": "Custom work",
-          "text": "Tools and integrations for how your business works.",
+          "text": "Custom software, from internal tool to SaaS product.",
           "link": {
             "label": "More about custom work",
             "href": "/#maatwerk"
@@ -281,26 +281,27 @@
     },
     "custom": {
       "title": "Need something else? We build it.",
-      "lead": "Software built around how your business works. Fixed price up front. Once paid, it's yours.",
-      "kindsLabel": "What we often build",
+      "lead": "From an internal tool to a complete SaaS product. We build it end to end. Fixed price up front. Once paid, it's yours.",
+      "kindsLabel": "What we build",
       "kinds": [
         {
-          "title": "Integrations",
-          "text": "Your systems talk to each other. No more retyping data."
+          "title": "SaaS products",
+          "text": "Your own software, ready to sell to customers."
         },
         {
-          "title": "Reports",
-          "text": "The weekly report builds itself, from your own numbers."
+          "title": "Web apps and client portals",
+          "text": "Customers order, track and arrange everything online."
         },
         {
-          "title": "Enquiry and quote tools",
-          "text": "Customers ask. You get everything complete."
+          "title": "Internal systems",
+          "text": "Your processes, numbers and reports in one system."
         },
         {
-          "title": "AI on your documents",
-          "text": "Answers from your own manuals, files and emails."
+          "title": "Integrations and AI agents",
+          "text": "Systems talk to each other. AI takes over the repeat work."
         }
       ],
+      "kindsNote": "Something else in mind? If it can be done in software, we build it.",
       "casesLabel": "What we have built",
       "caseKeys": {
         "problem": "The problem",
@@ -327,22 +328,22 @@
       "steps": [
         {
           "title": "Conversation",
-          "text": "You tell us what should work better. We ask questions."
+          "text": "You tell us what you want to achieve. We ask questions."
         },
         {
           "title": "Proposal",
           "text": "What we build, the fixed price and the planning."
         },
         {
-          "title": "Build",
+          "title": "Design and build",
           "text": "You see progress along the way and test with us."
         },
         {
-          "title": "Yours",
-          "text": "The code and your data are yours."
+          "title": "Live and yours",
+          "text": "It goes live. The code and the data are yours."
         }
       ],
-      "ctaText": "Tell us what should work better. After one call you know if it's possible.",
+      "ctaText": "Tell us what you want to build. After one call you know if and how it can be done.",
       "call": "Book a call",
       "whatsapp": "WhatsApp us",
       "whatsappMessage": "Hi AskBodhi, I'd like to have something built for our business."

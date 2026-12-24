@@ -23,7 +23,7 @@ const copy = {
   nl: {
     slogan: "Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd.",
     orgDescription:
-      "AskBodhi helpt het Nederlandse mkb groeien met drie dingen: gevonden worden in Google en AI-assistenten zoals ChatGPT (SEO en GEO), een eigen AI-collega die het bedrijf zelf bezit, en maatwerk: AI en koppelingen voor de processen. Meestal begint het bij vindbaarheid; een AI-collega of maatwerk kan ook los.",
+      "AskBodhi helpt het Nederlandse mkb groeien met drie dingen: gevonden worden in Google en AI-assistenten zoals ChatGPT (SEO en GEO), een eigen AI-collega die het bedrijf zelf bezit, en maatwerk: software van begin tot eind, van interne tool tot SaaS-product. Meestal begint het bij vindbaarheid; een AI-collega of maatwerk kan ook los.",
     serviceName: "Vindbaarheid, AI-collega en maatwerk",
     services: [
       {
@@ -37,16 +37,16 @@ const copy = {
           "Een AI-agent die AskBodhi bouwt en traint op de gegevens van het bedrijf (techniek: de Bodhi Engine). Controleert elke dag of aanvragen aankomen, beantwoordt vragen over de eigen cijfers met de bron erbij, maakt websitewijzigingen klaar ter goedkeuring, houdt concurrenten in beeld en meet elke week of Google en ChatGPT het bedrijf noemen. Niets gaat live zonder akkoord; de klant bezit het."
       },
       {
-        name: "Maatwerk: AI en koppelingen",
+        name: "Maatwerk: software op maat",
         description:
-          "Tools en koppelingen op maat voor een concreet probleem, zoals goedkeuringsstappen in de website, leadmeting en het voorbereiden van offertes en klantvragen. Vaste prijs na een gesprek; na betaling eigendom van de klant. Kan los, zonder SEO-traject."
+          "Software van begin tot eind: SaaS-producten, webapps en klantportalen, interne systemen, koppelingen en AI-agents. Gebouwde voorbeelden: een goedkeuringsstap in de website van een adviseur en leadmeting voor een uitgeversgroep. Vaste prijs na een gesprek; na betaling eigendom van de klant. Kan los, zonder SEO-traject."
       },
     ],
   },
   en: {
     slogan: "More customers and less manual work, with AI built for your business.",
     orgDescription:
-      "AskBodhi helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT (SEO and GEO), an AI colleague the company owns, and custom work: AI and integrations for its processes. It usually starts with findability; an AI colleague or custom work can also start on its own.",
+      "AskBodhi helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT (SEO and GEO), an AI colleague the company owns, and custom work: software built end to end, from internal tools to SaaS products. It usually starts with findability; an AI colleague or custom work can also start on its own.",
     serviceName: "Findability, AI colleague and custom work",
     services: [
       {
@@ -60,9 +60,9 @@ const copy = {
           "An AI agent AskBodhi builds and trains on the company's data (technology: the Bodhi Engine). It checks every day that enquiries arrive, answers questions about the company's own numbers with the source, prepares website changes for approval, keeps competitors in view and measures every week whether Google and ChatGPT name the company. Nothing goes live without approval; the client owns it."
       },
       {
-        name: "Custom work: AI and integrations",
+        name: "Custom work: custom software",
         description:
-          "Tools and integrations built for a specific problem, such as approval steps in the website, lead tracking, and preparing quotes and customer questions. Fixed price after a conversation; owned by the client once paid. Can start on its own, without an SEO project."
+          "Software built end to end: SaaS products, web apps and client portals, internal systems, integrations and AI agents. Built examples: an approval step in an adviser's website and lead tracking for a publishing group. Fixed price after a conversation; owned by the client once paid. Can start on its own, without an SEO project."
       },
     ],
   },

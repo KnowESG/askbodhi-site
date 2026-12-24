@@ -268,6 +268,7 @@ export async function Custom({ locale }: { locale: string }) {
             </li>
           ))}
         </ul>
+        <p className="hp-kinds__note">{t("kindsNote")}</p>
 
         <h3 className="hp-custom__label">{t("casesLabel")}</h3>
         <ul className="hp-cases">

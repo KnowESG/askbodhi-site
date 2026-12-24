@@ -122,7 +122,7 @@
         },
         {
           "title": "Maatwerk",
-          "text": "Tools en koppelingen voor hoe uw bedrijf werkt.",
+          "text": "Software op maat, van interne tool tot SaaS-product.",
           "link": {
             "label": "Meer over maatwerk",
             "href": "/#maatwerk"
@@ -281,26 +281,27 @@
     },
     "custom": {
       "title": "Iets anders nodig? Wij bouwen het.",
-      "lead": "Software op maat van hoe uw bedrijf werkt. Vaste prijs vooraf. Na betaling is het van u.",
-      "kindsLabel": "Wat we vaak bouwen",
+      "lead": "Van een interne tool tot een compleet SaaS-product. Wij bouwen het van begin tot eind. Vaste prijs vooraf. Na betaling is het van u.",
+      "kindsLabel": "Wat we bouwen",
       "kinds": [
         {
-          "title": "Koppelingen",
-          "text": "Uw systemen praten met elkaar. Geen gegevens meer overtypen."
+          "title": "SaaS-producten",
+          "text": "Uw eigen software, klaar om aan klanten te verkopen."
         },
         {
-          "title": "Rapportages",
-          "text": "Het weekrapport maakt zichzelf, uit uw eigen cijfers."
+          "title": "Webapps en klantportalen",
+          "text": "Klanten bestellen, volgen en regelen alles online."
         },
         {
-          "title": "Aanvraag- en offertetools",
-          "text": "Klanten vragen aan. U krijgt alles compleet binnen."
+          "title": "Interne systemen",
+          "text": "Uw processen, cijfers en rapportages in één systeem."
         },
         {
-          "title": "AI op uw documenten",
-          "text": "Antwoord uit uw eigen handleidingen, dossiers en mails."
+          "title": "Koppelingen en AI‑agents",
+          "text": "Systemen praten met elkaar. AI neemt het herhaalwerk over."
         }
       ],
+      "kindsNote": "Iets anders in gedachten? Als het in software kan, bouwen wij het.",
       "casesLabel": "Wat we al bouwden",
       "caseKeys": {
         "problem": "Het probleem",
@@ -327,22 +328,22 @@
       "steps": [
         {
           "title": "Gesprek",
-          "text": "U vertelt wat er beter moet. Wij stellen vragen."
+          "text": "U vertelt wat u wilt bereiken. Wij stellen vragen."
         },
         {
           "title": "Voorstel",
           "text": "Wat we bouwen, de vaste prijs en de planning."
         },
         {
-          "title": "Bouwen",
+          "title": "Ontwerp en bouw",
           "text": "U ziet tussendoor wat er staat en test mee."
         },
         {
-          "title": "Van u",
-          "text": "De code en uw gegevens zijn van u."
+          "title": "Live en van u",
+          "text": "Het gaat live. De code en de gegevens zijn van u."
         }
       ],
-      "ctaText": "Vertel wat er beter moet. In één gesprek weet u of het kan.",
+      "ctaText": "Vertel wat u wilt bouwen. Na één gesprek weet u of en hoe het kan.",
       "call": "Plan een gesprek",
       "whatsapp": "WhatsApp ons",
       "whatsappMessage": "Hallo AskBodhi, ik wil graag iets laten bouwen voor ons bedrijf."

@@ -1,9 +1,9 @@
 # AskBodhi
 
-> More customers and less manual work, with AI built for your business. AskBodhi (askbodhi.ai) helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT, Perplexity and Google AI Overviews (SEO and GEO); an AI colleague of their own; and custom work: AI tools and integrations for their processes. A trade name of 64 B.V. in Hilversum, the Netherlands.
+> More customers and less manual work, with AI built for your business. AskBodhi (askbodhi.ai) helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT, Perplexity and Google AI Overviews (SEO and GEO); an AI colleague of their own; and custom work: software built end to end, from internal tools to complete SaaS products. A trade name of 64 B.V. in Hilversum, the Netherlands.
 
 Key facts:
-- Three offers: getting found in Google and AI (SEO and GEO), an AI colleague of your own, and custom work (tools and integrations). Clients can start with any of the three.
+- Three offers: getting found in Google and AI (SEO and GEO), an AI colleague of your own, and custom work (custom software: SaaS products, web apps and client portals, internal systems, integrations and AI agents). Clients can start with any of the three.
 - AI colleague (technology: the Bodhi Engine): no enquiry lost (checked daily), answers from your own numbers with the source, website changes in plain words with a preview to approve, competitors in view, and a weekly check whether Google and ChatGPT name you. Nothing goes live without approval.
 - Custom work: a fixed price up front; the client owns it once paid. Examples: an approval step built into an adviser's website, lead tracking fixed for a publishing group.
 - Prices (excl. VAT): growth partnership months 1–6 from €2,450 a month, then €1,950 a month; nine months, cancel in month three, no automatic renewal. Custom work: fixed price.

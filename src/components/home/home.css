@@ -204,6 +204,7 @@
 .hp-kinds li { padding: 22px 20px; background: var(--color-white); border: 1px solid var(--color-stone-200); border-top: 3px solid var(--color-teal); border-radius: 10px; transition: transform 0.2s ease, box-shadow 0.2s ease; }
 .hp-kinds li:hover { box-shadow: 0 10px 24px -14px rgba(28, 25, 23, 0.25); }
 @media (prefers-reduced-motion: no-preference) { .hp-kinds li:hover { transform: translateY(-3px); } }
+.hp-kinds__note { margin: 18px 0 0; font-size: 17px; font-weight: 600; color: var(--color-teal); }
 .hp-kinds p { margin: 8px 0 0; font-size: 16px; line-height: 1.5; color: var(--color-stone-700); }
 /* What we have built: problem, build, result */
 .hp-cases { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
