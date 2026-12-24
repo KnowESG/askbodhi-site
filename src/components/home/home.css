@@ -121,7 +121,7 @@
 @media (max-width: 900px) { .hp-engine__grid { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---------- 5 Results: the one dark band (deep teal; white figures, teal-line secondary text) ---------- */
-.hp-dark { background: var(--color-teal-dark); color: var(--color-teal-line); padding-block: 96px 72px; }
+.hp-dark { background: var(--color-teal-dark); color: var(--color-teal-line); padding-block: 96px; }
 .hp-dark .hp-h2 { color: var(--color-white); margin: 0; }
 .hp-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 64px; margin: 56px 0 0; }
 .hp-stats dd { margin: 0; display: flex; flex-direction: column; gap: 8px; }
@@ -129,12 +129,10 @@
 .hp-stats__label { font-size: 19px; color: var(--color-white); max-width: 28ch; }
 .hp-stats__who { font-size: 14px; color: var(--color-teal-line); }
 .hp-sectors { margin: 56px 0 0; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.18); font-size: 15px; letter-spacing: 0.04em; color: var(--color-teal-line); }
-.hp-stories { padding-block: 64px 96px; }
+.hp-stories { margin-top: 56px; }
 .hp-stories .hp-cols { margin-top: 0; }
-.hp-stories__result { margin: 0 0 14px; font-size: 15px; color: var(--color-stone-600); }
-.hp-stories__result .ab-mono { display: block; font-size: 36px; line-height: 1.1; color: var(--color-teal); }
-.hp-stories__sector { margin: 0 0 6px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-stone-600); }
-.hp-tags { margin: 14px 0 0; font-size: 14px; color: var(--color-teal); }
+.hp-stories__sector { margin: 0 0 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-teal-line); }
+.hp-tags { margin: 16px 0 0; font-size: 14px; color: var(--color-teal-line); }
 @media (max-width: 760px) { .hp-stats { grid-template-columns: minmax(0, 1fr); } .hp-dark { padding-block: 64px 48px; } }
 
 /* ---------- 6 How we work together ---------- */
@@ -203,3 +201,106 @@
 @media (max-width: 520px) { .hp-steps { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 760px) { .hp-custom__cta .hp-final__btns .ab-btn { width: 100%; } }
 @media (max-width: 380px) { .ab-hero { padding-top: 28px; } .ab-hero h1 { font-size: 30px; } .ab-hero__sub { font-size: 17px; margin-top: 16px; } .ab-site { margin-top: 24px; } }
+
+/* Client stories inside the results band */
+.hp-dark .hp-stories .hp-cols > * { border-left-color: rgba(255, 255, 255, 0.18); padding-top: 24px; border-top: 2px solid var(--color-teal-bright); }
+.hp-dark .hp-stories .hp-cols > *:first-child { border-left: 0; }
+.hp-dark .hp-stories h4 { color: var(--color-white); }
+.hp-dark .hp-stories .hp-text { color: var(--color-teal-line); }
+.hp-dark .hp-note { color: var(--color-teal-line); }
+@media (max-width: 900px) {
+  .hp-dark .hp-stories .hp-cols > * { border-top: 2px solid var(--color-teal-bright); padding-top: 24px; margin-top: 32px; }
+  .hp-dark .hp-stories .hp-cols > *:first-child { margin-top: 0; }
+}
+
+/* ============================================================
+   Animation that explains how things work. Rules: the default
+   (no animation) is always the finished state; everything sits
+   behind prefers-reduced-motion; scroll-linked parts only run
+   where the browser supports animation-timeline. Flat colours only.
+   ============================================================ */
+@keyframes hp-grow { from { transform: scaleX(0); } }
+@keyframes hp-in { from { opacity: 0; transform: translateY(10px); } }
+@keyframes hp-pop { from { opacity: 0; transform: scale(0.4); } }
+@keyframes hp-drop { from { opacity: 0; transform: translateY(-28px); } }
+@keyframes hp-type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes hp-fade-out { to { opacity: 0; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* ---------- Hero report: a scan that runs once on load (about 5 s) ---------- */
+  .sr--animated .sr__domain span { display: inline-block; animation: hp-type 0.9s steps(14, end) 0.3s both; }
+  .sr--animated .sr__progress {
+    display: block; height: 2px; margin-top: -2px; background: var(--color-teal); transform-origin: left;
+    animation: hp-grow 1.3s ease-in-out 1.1s both, hp-fade-out 0.3s ease 2.5s forwards;
+  }
+  .sr--animated .sr__title { animation: hp-in 0.5s ease-out 2.3s both; }
+  .sr--animated .sr__finding { animation: hp-in 0.5s ease-out both; }
+  .sr--animated .sr__title + .sr__finding { animation-delay: 2.6s; }
+  .sr--animated .sr__title + .sr__finding + .sr__finding { animation-delay: 3.2s; }
+  .sr--animated .sr__title + .sr__finding + .sr__finding + .sr__finding { animation-delay: 3.8s; }
+  .sr--animated .sr__versus b { transform-origin: left; animation: hp-grow 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 2.9s both; }
+  .sr--animated .sr__dots-row i { animation: hp-pop 0.3s ease-out both; }
+  .sr--animated .sr__dots-row:nth-of-type(2) i:nth-child(1) { animation-delay: 3.5s; }
+  .sr--animated .sr__dots-row:nth-of-type(2) i:nth-child(2) { animation-delay: 3.56s; }
+  .sr--animated .sr__dots-row:nth-of-type(2) i:nth-child(3) { animation-delay: 3.62s; }
+  .sr--animated .sr__dots-row:nth-of-type(2) i:nth-child(4) { animation-delay: 3.68s; }
+  .sr--animated .sr__dots-row:nth-of-type(2) i:nth-child(5) { animation-delay: 3.74s; }
+  .sr--animated .sr__dots-row:nth-of-type(4) i:nth-child(1) { animation-delay: 3.8s; }
+  .sr--animated .sr__dots-row:nth-of-type(4) i:nth-child(2) { animation-delay: 3.88s; }
+  .sr--animated .sr__dots-row:nth-of-type(4) i:nth-child(3) { animation-delay: 3.96s; }
+  .sr--animated .sr__dots-row:nth-of-type(4) i:nth-child(4) { animation-delay: 4.04s; }
+  .sr--animated .sr__dots-row:nth-of-type(4) i:nth-child(5) { animation-delay: 4.12s; }
+  .sr--animated .sr__meter b { transform-origin: left; animation: hp-grow 1s cubic-bezier(0.2, 0.7, 0.2, 1) 4.1s both; }
+  .sr--animated .sr__mark { animation: hp-in 0.4s ease-out 4.6s both; }
+  .sr--animated .sr__tag { display: inline-block; animation: hp-pop 0.35s cubic-bezier(0.3, 1.4, 0.5, 1) 5s both; }
+
+  /* ---------- AI colleague: the four steps light up in turn, on a loop ---------- */
+  @keyframes hp-step {
+    0%, 28%, 100% { background: var(--color-white); border-color: var(--color-charcoal); color: var(--color-charcoal); transform: none; }
+    6%, 22% { background: var(--color-teal); border-color: var(--color-teal); color: var(--color-white); transform: scale(1.12); }
+  }
+  @keyframes hp-step-name { 0%, 28%, 100% { color: var(--color-charcoal); } 6%, 22% { color: var(--color-teal); } }
+  @keyframes hp-link { 0%, 14%, 100% { background: var(--color-stone-500); } 18%, 30% { background: var(--color-teal); } }
+  .hp-flow li::before { animation: hp-step 8s ease-in-out infinite; }
+  .hp-flow li strong { animation: hp-step-name 8s ease-in-out infinite; }
+  .hp-flow li::after { animation: hp-link 8s ease-in-out infinite; }
+  .hp-flow li:nth-child(2)::before, .hp-flow li:nth-child(2) strong, .hp-flow li:nth-child(2)::after { animation-delay: 2s; }
+  .hp-flow li:nth-child(3)::before, .hp-flow li:nth-child(3) strong, .hp-flow li:nth-child(3)::after { animation-delay: 4s; }
+  .hp-flow li:nth-child(4)::before, .hp-flow li:nth-child(4) strong, .hp-flow li:nth-child(4)::after { animation-delay: 6s; }
+  /* "Uw akkoord" stays teal between its turns: the client's decision is the point of the diagram */
+  .hp-flow li.is-you::before, .hp-flow li.is-you strong { animation-name: none; }
+
+  @supports (animation-timeline: view()) {
+    /* ---------- Problems: each illustration plays as it scrolls into view ---------- */
+    .hp-problems .hp-fig li, .hp-problems .hp-fig__divider, .hp-problems .hp-fig__big,
+    .hp-problems .hp-fig__finding, .hp-problems .hp-fig__buyers {
+      animation: hp-in linear both; animation-timeline: view(); animation-range: entry 40% cover 35%;
+    }
+    .hp-problems .hp-fig li:nth-child(2) { animation-range: entry 55% cover 38%; }
+    .hp-problems .hp-fig li:nth-child(3) { animation-range: entry 70% cover 41%; }
+    /* 1: your business drops below the fold of page 1 */
+    .hp-problems .hp-fig__row.is-loss { animation: hp-drop linear both; animation-timeline: view(); animation-range: cover 30% cover 45%; }
+    /* 2: the few buyers among all visitors */
+    .hp-problems .hp-fig__bar span { transform-origin: left; animation: hp-grow linear both; animation-timeline: view(); animation-range: cover 30% cover 48%; }
+    /* 3: manual tasks are struck through, then AI drafts and you check */
+    .hp-problems li:nth-child(3) .hp-fig li { position: relative; }
+    .hp-problems li:nth-child(3) .hp-fig li::after {
+      content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1.5px; background: var(--color-stone-500); transform-origin: left;
+      animation: hp-grow linear both; animation-timeline: view(); animation-range: cover 34% cover 46%;
+    }
+    .hp-problems .hp-fig__row.is-gain { animation: hp-in linear both; animation-timeline: view(); animation-range: cover 44% cover 52%; }
+
+    /* ---------- Custom work: the four steps fill in, left to right ---------- */
+    .hp-steps li { position: relative; border-top-color: var(--color-stone-200); }
+    .hp-steps li::before {
+      content: ""; position: absolute; left: 0; right: 0; top: -2px; height: 2px; background: var(--color-charcoal); transform-origin: left;
+      animation: hp-grow linear both; animation-timeline: view(); animation-range: entry 60% cover 30%;
+    }
+    .hp-steps li:nth-child(2)::before { animation-range: entry 80% cover 34%; }
+    .hp-steps li:nth-child(3)::before { animation-range: entry 100% cover 38%; }
+    .hp-steps li:nth-child(4)::before { animation-range: cover 22% cover 42%; }
+
+    /* ---------- Results: the numbers rise in ---------- */
+    .hp-stats__value { animation: hp-in linear both; animation-timeline: view(); animation-range: entry 20% cover 30%; }
+  }
+}

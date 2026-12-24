@@ -19,7 +19,7 @@ import "./home.css";
  *   3 What we do      big statement + three columns
  *   4 AI colleague    two columns: jobs + points + process diagram; then the mid-page call
  *   4b Custom work    two-column examples, four steps, its own call band (#maatwerk)
- *   5 Results         the one dark band, large numbers; client stories below
+ *   5 Results         the one dark band: large numbers, sectors and the client stories
  *   6 Working         timeline + price
  *   7 FAQ + final call
  */
@@ -314,21 +314,23 @@ export async function Results({ locale }: { locale: string }) {
             <span className="sr-only">{t("sectorsLabel")}: </span>
             {sectors.join(" · ")}
           </p>
+
+          {/* The client stories sit inside the band: numbers and the work behind them read as one block. */}
+          <div className="hp-stories">
+            <h3 className="sr-only">{t("storiesTitle")}</h3>
+            <div className="hp-cols">
+              {data.cards.map((c) => (
+                <article key={c.title}>
+                  <p className="hp-stories__sector">{c.sector}</p>
+                  <h4>{c.title}</h4>
+                  <p className="hp-text">{c.text}</p>
+                  <p className="hp-tags">{c.did.join(" · ")}</p>
+                </article>
+              ))}
+            </div>
+            <p className="hp-note">{t("note")}</p>
+          </div>
         </div>
-      </div>
-      <div className="ab-wrap hp-stories">
-        <h3 className="sr-only">{t("storiesTitle")}</h3>
-        <div className="hp-cols">
-          {data.cards.map((c) => (
-            <article key={c.title}>
-              <p className="hp-stories__sector">{c.sector}</p>
-              <h4>{c.title}</h4>
-              <p className="hp-text">{c.text}</p>
-              <p className="hp-tags">{c.did.join(" · ")}</p>
-            </article>
-          ))}
-        </div>
-        <p className="hp-note">{t("note")}</p>
       </div>
     </section>
   );
