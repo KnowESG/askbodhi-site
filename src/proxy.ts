@@ -4,7 +4,8 @@ import { NextRequest, NextResponse } from "next/server";
 
 const intlMiddleware = createMiddleware(routing);
 
-export function middleware(request: NextRequest) {
+/** Language redirects. Next.js 16 calls this file proxy.ts (it was middleware.ts). */
+export function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname;
 
   // If the pathname already has a locale prefix, use next-intl middleware as-is

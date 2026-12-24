@@ -494,7 +494,8 @@
     "title": "Deze pagina bestaat niet",
     "text": "Misschien is het adres veranderd of zit er een tikfout in. Vanaf de homepage vindt u alles terug.",
     "home": "Naar de homepage",
-    "scan": "Doe de gratis scan"
+    "scan": "Doe de gratis scan",
+    "metaTitle": "Pagina niet gevonden"
   },
   "reportOneScreen": {
     "aria": "Voorbeeld van een scanrapport",

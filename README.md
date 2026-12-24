@@ -28,7 +28,7 @@ Website of AskBodhi, an SEO and GEO growth partner for Dutch SMEs. Dutch is the 
 | `/og-nl.png`, `/og-en.png` | Share images, rendered at build time (`src/lib/og.tsx`) |
 | `/robots.txt`, `/sitemap.xml`, `/llms.txt` | Crawlers, including AI crawlers |
 
-`/` and any path without a language are redirected by `src/middleware.ts` (Dutch for visitors from NL and BE, English for everyone else).
+`/` and any path without a language are redirected by `src/proxy.ts` (Dutch for visitors from NL and BE, English for everyone else).
 
 ## Settings (Vercel environment variables)
 

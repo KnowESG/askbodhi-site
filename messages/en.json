@@ -494,7 +494,8 @@
     "title": "This page doesn't exist",
     "text": "The address may have changed or contain a typo. You can find everything from the homepage.",
     "home": "To the homepage",
-    "scan": "Take the free scan"
+    "scan": "Take the free scan",
+    "metaTitle": "Page not found"
   },
   "reportOneScreen": {
     "aria": "Example of a scan report",

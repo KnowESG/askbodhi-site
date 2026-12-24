@@ -33,7 +33,7 @@ How the site is put together and the rules for changing it. The step-by-step rel
 messages/nl.json, en.json      All copy, per page and section
 src/app/[locale]/              Pages: homepage, assessment (scan), contact, legal pages
 src/app/api/                   scan (measurements), assessment and contact (lead delivery)
-src/middleware.ts              Language redirects
+src/proxy.ts                   Language redirects (Next.js 16 name for middleware)
 src/components/home/           HomeSections.tsx (all homepage sections), Clients.tsx
 src/components/CallLink.tsx    "Book a call": calendar if configured, else the contact form
 src/components/WhatsAppLink.tsx  WhatsApp button, hidden until a number is configured

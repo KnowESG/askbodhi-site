@@ -7,6 +7,8 @@ export default function NotFound() {
   const t = useTranslations("notFound");
   return (
     <>
+      {/* React 19 moves this into <head>: a translated browser-tab title for unknown addresses. */}
+      <title>{`${t("metaTitle")} | AskBodhi`}</title>
       <Header />
       <main id="main" className="flex-1">
         <div className="ab-wrap ab-404">

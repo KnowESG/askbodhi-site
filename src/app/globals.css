@@ -107,9 +107,10 @@ html {
   background-color: var(--color-teal-deep);
 }
 
-/* Visible keyboard focus everywhere */
+/* Visible keyboard focus everywhere: dark teal for at least 3:1 contrast on the light background
+   (the bright teal was about 2.5:1); bright teal on the dark results band. */
 :where(a, button, summary, input, textarea, select):focus-visible {
-  outline: 2px solid var(--color-teal-bright);
+  outline: 2px solid var(--color-teal);
   outline-offset: 3px;
   border-radius: 6px;
 }
@@ -117,3 +118,5 @@ html {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.hp-dark :where(a, button, summary):focus-visible { outline-color: var(--color-teal-bright); }

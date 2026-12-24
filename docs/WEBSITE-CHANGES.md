@@ -147,7 +147,7 @@ Check Vercel → project → **Settings → Domains**: `askbodhi.ai` must show *
 | Structured data (JSON-LD) | `src/components/JsonLd.tsx` — no Person, founder or employee schema, ever |
 | Sitemap / robots / llms.txt | `src/app/sitemap.ts`, `src/app/robots.ts`, `public/llms.txt` |
 | OG images | `src/app/og-nl.png/route.tsx`, `src/app/og-en.png/route.tsx`, `src/lib/og.tsx` |
-| Locale routing and geo-redirect | `src/i18n/routing.ts`, `middleware.ts` |
+| Locale routing and geo-redirect | `src/i18n/routing.ts`, `src/proxy.ts` |
 | Security and noindex headers | `next.config.ts` |
 | Brand tokens (Luminous Clarity) | `src/app/globals.css` |
 
