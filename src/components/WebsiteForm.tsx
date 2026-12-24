@@ -1,5 +1,4 @@
 import { useTranslations } from "next-intl";
-import CallLink from "./CallLink";
 
 /** Plain GET form: opens the scan with the website already filled in, also without JavaScript. */
 export default function WebsiteForm({ locale }: { locale: string }) {
@@ -15,7 +14,6 @@ export default function WebsiteForm({ locale }: { locale: string }) {
         <button type="submit" className="ab-btn ab-btn--primary">{t("submit")}</button>
       </div>
       <p id="hero-site-hint" className="ab-site__hint">{t("hint")}</p>
-      <CallLink place="hero" className="ab-site__call">{t("call")}</CallLink>
     </form>
   );
 }

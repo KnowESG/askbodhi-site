@@ -487,7 +487,8 @@
     "placeholder": "yourcompany.com",
     "submit": "Scan my website",
     "hint": "Free. In about a minute you see where buyers miss you.",
-    "call": "Or book a 30-minute call"
+    "call": "Or book a 30-minute call",
+    "submitFor": "Scan {domain}"
   },
   "notFound": {
     "title": "This page doesn't exist",
@@ -517,7 +518,8 @@
     "mobile": {
       "title": "Mobile website",
       "text": "Your homepage loads in 4.8 seconds. Under 2.5 is good."
-    }
+    },
+    "locked": "See this for your own website"
   },
   "oneScan": {
     "form": {

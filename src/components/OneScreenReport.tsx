@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import { useLocale, useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import LogoMark from "./LogoMark";
 import { MonoNumbers } from "./MonoNumbers";
 import "./scan-report.css";
@@ -16,7 +17,8 @@ const METER_MAX = 6;
 
 /**
  * Example result of the free scan, styled as a printed report page: evidence per topic, no score.
- * On the homepage it "runs" once: the address types in, a progress line runs, then each finding
+ * Only the Google finding is fully readable; AI answers and mobile are blurred behind a link to the scan
+ * (the curiosity gap is what gets a visitor to type their site). On the homepage it "runs" once: the address types in, a progress line runs, then each finding
  * appears with its bars, dots and meter (CSS only, see home.css → "Hero report animation").
  * All words stay in the HTML; the visuals are decoration (aria-hidden). Reduced motion shows the end state.
  */
@@ -32,7 +34,7 @@ export default function OneScreenReport() {
         <LogoMark size={28} />
         <div>
           <p className="sr__doc">{t("for")}</p>
-          <p className="sr__domain"><span>{t("domain")}</span></p>
+          <p className="sr__domain"><span id="hero-report-domain">{t("domain")}</span></p>
           <p className="sr__meta">{t("date")}</p>
         </div>
         <span className="sr__example">{t("example")}</span>
@@ -57,7 +59,9 @@ export default function OneScreenReport() {
         </div>
       </div>
 
-      <div className="sr__finding">
+      {/* The rest of the report is a teaser: visible enough to want it, blurred until you scan your own site. */}
+      <div className="sr__locked">
+      <div className="sr__finding" aria-hidden="true">
         <p className="sr__topic">{t("ai.title")}</p>
         <p><MonoNumbers text={t("ai.text")} /></p>
         <div className="sr__dots" aria-hidden="true">
@@ -76,7 +80,7 @@ export default function OneScreenReport() {
         </div>
       </div>
 
-      <div className="sr__finding">
+      <div className="sr__finding" aria-hidden="true">
         <p className="sr__topic">{t("mobile.title")}</p>
         <p><MonoNumbers text={t("mobile.text")} /></p>
         <div className="sr__meter" aria-hidden="true">
@@ -85,6 +89,10 @@ export default function OneScreenReport() {
             <span className="sr__mark" style={{ left: pct(GOOD_SECONDS, METER_MAX) }}>{seconds(GOOD_SECONDS)}</span>
           </i>
         </div>
+      </div>
+      <Link href="/assessment" className="sr__unlock">
+        {t("locked")} <span aria-hidden="true">→</span>
+      </Link>
       </div>
     </section>
   );

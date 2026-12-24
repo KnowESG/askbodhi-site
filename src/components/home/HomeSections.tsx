@@ -4,6 +4,7 @@ import CallLink from "@/components/CallLink";
 import { MonoNumbers } from "@/components/MonoNumbers";
 import OneScreenReport from "@/components/OneScreenReport";
 import WebsiteForm from "@/components/WebsiteForm";
+import HeroDomainSync from "@/components/HeroDomainSync";
 import WhatsAppLink from "@/components/WhatsAppLink";
 import { WHATSAPP_NUMBER } from "@/lib/contact";
 import { CLIENTS } from "@/content/clients";
@@ -35,6 +36,7 @@ const Arrow = () => (
 export async function Hero({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.hero" });
   const trust = t.raw("trust") as string[];
+  const scanForm = await getTranslations({ locale, namespace: "scanForm" });
   return (
     <section className="ab-hero" aria-labelledby="hero-title">
       <div className="ab-wrap ab-hero__inner">
@@ -42,11 +44,14 @@ export async function Hero({ locale }: { locale: string }) {
           <h1 id="hero-title">{t("title")}</h1>
           <p className="ab-hero__sub">{t("sub")}</p>
           <WebsiteForm locale={locale} />
+          {/* Directly under the scan: why it's safe to start. The call is the quiet alternative, last. */}
           <ul className="ab-trust">
             {trust.map((x) => (
               <li key={x}>{x}</li>
             ))}
           </ul>
+          <CallLink place="hero" className="ab-site__call">{scanForm("call")}</CallLink>
+          <HeroDomainSync />
         </div>
         <div className="ab-hero__report">
           <OneScreenReport />
