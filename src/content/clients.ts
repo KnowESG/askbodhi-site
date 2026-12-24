@@ -20,19 +20,19 @@ export const CLIENTS: Record<"nl" | "en", { cards: ClientCard[] }> = {
       {
         sector: "Uitgeverij- en drukkerijgroep",
         title: "Posities fors omhoog, daarna de klikken terugvinden",
-        text: "De posities in Google verbeterden flink, maar AI-overzichten beantwoorden steeds meer zoekvragen zelf. We brachten de leadmeting op orde en bouwen de site opnieuw.",
+        text: "De posities in Google verbeterden flink, maar Google AI Overviews beantwoorden steeds meer zoekvragen zelf. We brachten de leadmeting op orde en bouwen nu de website opnieuw.",
         did: ["SEO", "Leadmeting op maat", "Herbouw"],
       },
       {
         sector: "Financieel adviseur · 't Gooi",
-        title: "Een nieuwe website in drie maanden, van hen",
+        title: "Een nieuwe website in drie maanden, en die is van hen",
         text: "Gebouwd om gevonden te worden in Google en in AI-antwoorden, met lokale pagina's. Een adviseur keurt elke adviespagina goed voordat die online gaat.",
         did: ["Website", "Goedkeuring in het systeem", "Eigendom"],
       },
       {
         sector: "EximPe · internationale betalingen",
         title: "Van blogverkeer naar tools die kopers gebruiken",
-        text: "We bouwden de site om van blogartikelen naar handelstools en betaalpagina's. Na nieuwe titels en beschrijvingen werd er ongeveer twee keer zo vaak doorgeklikt.",
+        text: "We bouwden de site om van blogartikelen naar tools voor internationale handel en betaalpagina's. Na nieuwe titels en beschrijvingen werd er ongeveer twee keer zo vaak doorgeklikt.",
         did: ["SEO", "Contentstructuur", "Conversie"],
       },
     ],
@@ -42,7 +42,7 @@ export const CLIENTS: Record<"nl" | "en", { cards: ClientCard[] }> = {
       {
         sector: "Publishing and print group",
         title: "Rankings up sharply, then finding the clicks again",
-        text: "Google rankings improved a lot, but AI overviews now answer more and more searches themselves. We fixed the lead tracking and are rebuilding the site.",
+        text: "Google rankings improved a lot, but Google AI Overviews now answer more and more searches themselves. We fixed the lead tracking and are now rebuilding the website.",
         did: ["SEO", "Custom lead tracking", "Rebuild"],
       },
       {

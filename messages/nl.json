@@ -52,7 +52,7 @@
       "title": "Drie plekken waar bedrijven klanten en tijd verliezen",
       "one": {
         "title": "Kopers vinden eerst uw concurrent",
-        "text": "In Google en in ChatGPT. Dus betaalt u voor advertenties, en stopt het budget, dan stopt de vraag.",
+        "text": "In Google en in ChatGPT. Daarom betaalt u voor advertenties. Stopt het budget, dan stoppen ook de aanvragen.",
         "query": "uw klant zoekt",
         "rivals": [
           [
@@ -75,7 +75,7 @@
       },
       "two": {
         "title": "Bezoekers die niet kopen",
-        "text": "Het dashboard groeit, de omzet niet. Meer verkeer helpt pas als de juiste mensen komen.",
+        "text": "De bezoekersaantallen stijgen, de omzet niet. Meer bezoekers helpen pas als het de juiste mensen zijn.",
         "figure": "van ~700 bezoekers",
         "finding": "had geen koopintentie",
         "buyers": "25 wel",
@@ -83,7 +83,7 @@
       },
       "three": {
         "title": "Uren aan handwerk",
-        "text": "Gegevens overtypen, dezelfde mail opnieuw, rapporten vanaf nul. AI kan het voorbereiden, u controleert.",
+        "text": "Gegevens overtypen, steeds dezelfde mail beantwoorden, elk rapport vanaf nul maken. AI kan dat voorbereiden, u controleert.",
         "tasks": [
           [
             "Klantgegevens overtypen",
@@ -114,7 +114,7 @@
           "parts": [
             {
               "name": "SEO",
-              "text": "Uw website zo inrichten dat Google u hoger toont."
+              "text": "Zoekmachineoptimalisatie: uw website zo inrichten dat Google u hoger toont."
             },
             {
               "name": "GEO",
@@ -136,7 +136,7 @@
         },
         {
           "title": "Uw eigen AI-collega",
-          "text": "Een AI-agent op uw eigen gegevens. Niets gaat live zonder uw akkoord.",
+          "text": "Een AI-agent die werkt met uw eigen gegevens. Niets gaat live zonder uw akkoord.",
           "parts": [
             {
               "name": "Geen aanvraag meer kwijt",
@@ -170,7 +170,7 @@
             },
             {
               "name": "Systemen aan elkaar koppelen",
-              "text": "Geen gegevens meer overtypen."
+              "text": "U voert gegevens nog maar één keer in."
             },
             {
               "name": "Goedkeuringsstappen in uw website",
@@ -190,7 +190,7 @@
     },
     "engine": {
       "title": "Uw eigen AI-collega, gebouwd op uw gegevens",
-      "lead": "Getraind op hoe uw bedrijf communiceert, met de Bodhi Engine van AskBodhi. U houdt de regie.",
+      "lead": "Gebouwd met de Bodhi Engine van AskBodhi en getraind op hoe uw bedrijf communiceert. U houdt de regie.",
       "diagramLabel": "Zo werkt het",
       "steps": [
         {
@@ -220,16 +220,16 @@
           "text": "Na de bouw is het van u. Stopt u, dan houdt u een basisversie die u zelf beheert."
         }
       ],
-      "price": "€1.950 per maand voor draaien, onderhoud en verbetering. Geen licentie. Excl. btw.",
+      "price": "€1.950 per maand voor beheer, onderhoud en verbeteringen, zonder licentiekosten. Excl. btw.",
       "compare": "Dat is minder dan wat een online marketeer in loondienst kost.",
       "jobsLabel": "Wat uw AI-collega doet",
       "jobs": [
         {
           "title": "Geen aanvraag meer kwijt",
-          "text": "Controleert elke dag of elke aanvraag via uw website echt is aangekomen. Zo niet, dan hoort u het dezelfde dag."
+          "text": "Controleert dagelijks of elke aanvraag via uw website echt is aangekomen. Zo niet, dan hoort u het dezelfde dag."
         },
         {
-          "title": "Vraag het uw eigen cijfers",
+          "title": "Antwoord uit uw eigen cijfers",
           "text": "Stel een vraag in gewone taal, zoals 'hoeveel aanvragen kwamen er via Google?'. U krijgt antwoord uit uw eigen gegevens, met de bron erbij."
         },
         {
@@ -295,14 +295,14 @@
         {
           "when": "Vanaf maand 7",
           "title": "Doorbouwen",
-          "text": "Uw AI-collega neemt herhaalwerk over, daarna pakken we uw processen aan."
+          "text": "Uw AI-collega neemt terugkerend werk over. Daarna verbeteren we uw processen."
         }
       ],
       "priceA": "Maand 1 t/m 6: vanaf €2.450 per maand.",
       "priceB": "Vanaf maand 7: €1.950 per maand.",
       "priceNote": "Looptijd negen maanden, opzegmoment in maand drie, geen stilzwijgende verlenging. Bedragen excl. btw.",
       "fit": "We werken met een handvol Nederlandse mkb-bedrijven tegelijk, vaak zonder eigen marketing- of IT-afdeling. Past het niet, dan zeggen we dat in het eerste gesprek.",
-      "intro": "Zo verloopt een groeitraject. Een AI-collega of maatwerk kan ook los, vanaf de eerste maand.",
+      "intro": "Zo verloopt een groeitraject. Een AI-collega of maatwerk kunt u ook los afnemen, vanaf de eerste maand.",
       "priceC": "Maatwerk: vaste prijs na een gesprek."
     },
     "faq": {
@@ -311,11 +311,11 @@
       "items": [
         {
           "q": "Wat doet AskBodhi precies?",
-          "a": "We helpen mkb-bedrijven groeien met SEO en GEO, een eigen AI-collega, en maatwerk zoals koppelingen en tools. SEO en GEO maken u vindbaar in Google en in AI-assistenten. Meestal beginnen we bij vindbaarheid, maar u kunt ook direct met een AI-collega of maatwerk starten."
+          "a": "We helpen mkb-bedrijven groeien met SEO en GEO, een eigen AI-collega en maatwerk zoals koppelingen en tools. SEO en GEO maken u vindbaar in Google en in AI-assistenten. Meestal beginnen we bij vindbaarheid, maar u kunt ook direct met een AI-collega of maatwerk starten."
         },
         {
           "q": "Wat is GEO?",
-          "a": "GEO staat voor Generative Engine Optimization. Het zorgt dat ChatGPT, Perplexity en Google AI Overviews uw bedrijf noemen als iemand om advies vraagt. Steeds meer kopers beginnen hun zoektocht daar."
+          "a": "GEO staat voor Generative Engine Optimization. Het zorgt ervoor dat ChatGPT, Perplexity en Google AI Overviews uw bedrijf noemen als iemand om advies vraagt. Steeds meer kopers beginnen hun zoektocht daar."
         },
         {
           "q": "Wat is een AI-collega?",
@@ -344,7 +344,7 @@
       ]
     },
     "cta": {
-      "title": "Zie waar kopers u missen.",
+      "title": "Bekijk waar kopers u missen.",
       "text": "Vul uw website in. In ongeveer een minuut ziet u waar u klanten verliest, met bewijs. Gratis.",
       "primary": "Doe de gratis scan",
       "call": "Plan een gesprek van 30 min",
@@ -360,7 +360,7 @@
       "examples": [
         {
           "title": "Goedkeuring voor elke adviespagina",
-          "text": "Bij een financieel adviseur keurt een adviseur elke pagina goed voordat die online gaat. De stap zit in het systeem, niet in iemands geheugen.",
+          "text": "Bij een financieel adviesbureau keurt een adviseur elke adviespagina goed voordat die online gaat. Die stap zit in het systeem, niet in iemands geheugen.",
           "example": false
         },
         {
@@ -387,11 +387,11 @@
         },
         {
           "name": "Voorstel",
-          "text": "Wat we bouwen, wat het oplevert, een vaste prijs."
+          "text": "Wat we bouwen, wat het oplevert en een vaste prijs."
         },
         {
           "name": "Bouwen",
-          "text": "In korte stappen, u ziet tussentijds wat er staat."
+          "text": "In korte stappen. U ziet tussentijds wat er klaar is."
         },
         {
           "name": "Van u",
@@ -555,7 +555,7 @@
       "headingLeaks": "Hier missen kopers u",
       "headingNone": "We vonden geen grote problemen",
       "headingWaiting": "We meten uw website",
-      "waiting": "Dit duurt meestal ongeveer een minuut. Deze pagina werkt zichzelf bij.",
+      "waiting": "Dit duurt ongeveer een minuut. Deze pagina werkt zichzelf bij.",
       "private": "Alleen wie deze link heeft, kan dit resultaat openen. U kunt de link gerust bewaren.",
       "leaksHeading": "De grootste problemen",
       "first": "Pak dit eerst aan",
@@ -567,7 +567,7 @@
         "aiCompetitor": "{competitor} wordt wel genoemd.",
         "google": "U staat met {top3} zoekwoorden in de top 3 van Google.",
         "googleCompetitor": "{competitor} staat er met {competitorTop3}.",
-        "speed": "Uw homepage laadt op mobiel in {seconds} seconden. Onder 2,5 is goed; daarboven haken bezoekers af."
+        "speed": "Uw homepage laadt op mobiel in {seconds} seconden. Onder 2,5 seconden is goed. Daarboven haken meer bezoekers af."
       },
       "google": {
         "title": "Google",

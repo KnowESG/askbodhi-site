@@ -33,7 +33,7 @@
     "cta": "Take the free scan",
     "call": "Book a call",
     "menu": "Open or close menu",
-    "home": "AskBodhi.ai, to the homepage",
+    "home": "AskBodhi.ai, go to the homepage",
     "languageLabel": "Language",
     "custom": "Custom work"
   },
@@ -44,7 +44,7 @@
       "trust": [
         "Based in Hilversum",
         "A handful of clients at a time",
-        "Cancel in month three"
+        "Option to cancel in month three"
       ]
     },
     "problems": {
@@ -75,7 +75,7 @@
       },
       "two": {
         "title": "Visitors who don't buy",
-        "text": "The dashboard grows, revenue doesn't. More traffic only helps when the right people come.",
+        "text": "Visitor numbers go up, revenue doesn't. More visitors only help if they are the right people.",
         "figure": "of ~700 visitors",
         "finding": "had no intent to buy",
         "buyers": "25 did",
@@ -83,7 +83,7 @@
       },
       "three": {
         "title": "Hours of manual work",
-        "text": "Retyping data, the same email again, reports from scratch. AI can prepare it, you check it.",
+        "text": "Retyping data, answering the same email again, building every report from scratch. AI can prepare the work, and you check it.",
         "tasks": [
           [
             "Retyping customer details",
@@ -110,11 +110,11 @@
       "cols": [
         {
           "title": "Get found in Google and AI",
-          "text": "You show up for the questions buyers search with, in Google, ChatGPT, Perplexity and Google AI Overviews.",
+          "text": "You appear for the questions buyers search for, in Google, ChatGPT, Perplexity and Google AI Overviews.",
           "parts": [
             {
               "name": "SEO",
-              "text": "Setting up your website so Google ranks you higher."
+              "text": "Search engine optimisation: setting up your website so Google ranks you higher."
             },
             {
               "name": "GEO",
@@ -130,13 +130,13 @@
             }
           ],
           "link": {
-            "label": "More about findability",
+            "label": "More about getting found",
             "href": "/assessment"
           }
         },
         {
           "title": "Your own AI colleague",
-          "text": "An AI agent on your own data. Nothing goes live without your approval.",
+          "text": "An AI agent that works with your own data. Nothing goes live without your approval.",
           "parts": [
             {
               "name": "No enquiry lost",
@@ -170,14 +170,14 @@
             },
             {
               "name": "Connecting systems",
-              "text": "No more retyping data."
+              "text": "You enter data only once."
             },
             {
-              "name": "Approval steps in your website",
+              "name": "Approval steps on your website",
               "text": "Nothing goes online without sign-off."
             },
             {
-              "name": "A tool of your own for your problem",
+              "name": "A tool built for your problem",
               "text": "Fixed price, and yours once paid."
             }
           ],
@@ -190,7 +190,7 @@
     },
     "engine": {
       "title": "Your own AI colleague, built on your data",
-      "lead": "Trained on how your business communicates, using the Bodhi Engine by AskBodhi. You stay in charge.",
+      "lead": "Built with AskBodhi's Bodhi Engine and trained on how your business communicates. You stay in charge.",
       "diagramLabel": "How it works",
       "steps": [
         {
@@ -220,8 +220,8 @@
           "text": "After the build it's yours. If you stop, you keep a basic version you manage yourself."
         }
       ],
-      "price": "€1,950 a month for running, maintenance and improvements. No licence. Excl. VAT.",
-      "compare": "That is less than an online marketer on your payroll costs.",
+      "price": "€1,950 a month for running, maintenance and improvements, with no licence fee. Excl. VAT.",
+      "compare": "That is less than the cost of employing an online marketer.",
       "jobsLabel": "What your AI colleague does",
       "jobs": [
         {
@@ -229,16 +229,16 @@
           "text": "Checks every day that each enquiry through your website really arrived. If not, you hear the same day."
         },
         {
-          "title": "Ask your own numbers",
-          "text": "Ask a question in plain language, such as 'how many enquiries came via Google?'. You get an answer from your own data, with the source."
+          "title": "Answers from your own numbers",
+          "text": "Ask a question in plain language, such as 'how many enquiries came in through Google?'. You get an answer from your own data, with the source."
         },
         {
           "title": "Changes in plain language",
-          "text": "You say what should change on your website. Your AI colleague prepares it, you look at the preview and approve."
+          "text": "You say what should change on your website. Your AI colleague prepares it, and you check the preview and approve it."
         },
         {
           "title": "Competitors in view",
-          "text": "Sees what competitors change and which searches they rank above you for."
+          "text": "Shows what competitors change and the searches where they rank above you."
         },
         {
           "title": "Staying found",
@@ -284,18 +284,18 @@
         },
         {
           "when": "Months 2–6",
-          "title": "Restore findability",
+          "title": "Restore your visibility",
           "text": "We tackle the biggest problems first and show you every month what changed."
         },
         {
           "when": "Month 3",
           "title": "Review",
-          "text": "We discuss the results, and you can cancel in writing as of the end of month four."
+          "text": "We discuss the results. You can then cancel in writing, effective at the end of month four."
         },
         {
           "when": "From month 7",
           "title": "Keep building",
-          "text": "Your AI colleague takes over repeat work, then we improve your processes."
+          "text": "Your AI colleague takes over repetitive work. Then we improve your processes."
         }
       ],
       "priceA": "Months 1–6: from €2,450 a month.",
@@ -311,7 +311,7 @@
       "items": [
         {
           "q": "What exactly does AskBodhi do?",
-          "a": "We help SMEs grow with SEO and GEO, an AI colleague and custom work such as integrations. SEO and GEO make you findable in Google and in AI assistants. We usually start with findability, but you can also start straight away with an AI colleague or custom work."
+          "a": "We help SMEs grow with SEO and GEO, an AI colleague and custom work such as tools. SEO and GEO make you findable in Google and in AI assistants. We usually start with getting you found, but you can also start with an AI colleague or custom work."
         },
         {
           "q": "What is GEO?",
@@ -339,7 +339,7 @@
         },
         {
           "q": "When will we see results?",
-          "a": "For findability, we usually see the first measurable movement in month two. In month one we agree what we measure. In month three we review together whether it works."
+          "a": "For search visibility, we usually see the first measurable movement in month two. In month one we agree what we measure. In month three we review together whether it is working."
         }
       ]
     },
@@ -360,7 +360,7 @@
       "examples": [
         {
           "title": "Sign-off for every advice page",
-          "text": "At a financial adviser, an adviser approves every page before it goes online. The step lives in the system, not in someone's memory.",
+          "text": "At a financial advice firm, an adviser approves every advice page before it goes online. That step is built into the system, not left to someone's memory.",
           "example": false
         },
         {
@@ -387,11 +387,11 @@
         },
         {
           "name": "Proposal",
-          "text": "What we build, what it delivers, a fixed price."
+          "text": "What we build, what it delivers and a fixed price."
         },
         {
           "name": "Build",
-          "text": "In short steps; you see the progress along the way."
+          "text": "In short steps. You see the progress along the way."
         },
         {
           "name": "Yours",
@@ -401,7 +401,7 @@
       "ctaTitle": "Tell us what you want to build",
       "call": "Book a call",
       "whatsapp": "WhatsApp us",
-      "whatsappMessage": "Hello AskBodhi, I'd like to have something built for our business."
+      "whatsappMessage": "Hi AskBodhi, I'd like to have something built for our business."
     }
   },
   "footer": {
@@ -464,9 +464,9 @@
     "bookButton": "Pick a time in the calendar",
     "whatsapp": "WhatsApp us",
     "whatsappMessage": "Hi AskBodhi, I'd like to book a call.",
-    "formIntro": "Or send us a message. We reply with a proposed time.",
+    "formIntro": "Or send us a message. We'll reply with a suggested time.",
     "successTitle": "Thank you.",
-    "successMessage": "We've received your message and will propose a time.",
+    "successMessage": "We've received your message and will suggest a time.",
     "form": {
       "nameLabel": "Your name",
       "namePlaceholder": "Your name",
@@ -479,9 +479,9 @@
       "submitButton": "Send",
       "submittingButton": "Sending…",
       "disclaimer": "We only use your details to reply to your message. See our <link>privacy statement</link>.",
-      "error": "Sending didn't work. Please try again or email info@askbodhi.ai."
+      "error": "Your message couldn't be sent. Please try again or email info@askbodhi.ai."
     },
-    "formIntroOnly": "Send us a message. We reply with a proposed time."
+    "formIntroOnly": "Send us a message. We'll reply with a suggested time."
   },
   "scanForm": {
     "label": "Start with the free scan: do buyers find you in Google and ChatGPT?",
@@ -493,7 +493,7 @@
   "notFound": {
     "title": "This page doesn't exist",
     "text": "The address may have changed or contain a typo. You can find everything from the homepage.",
-    "home": "To the homepage",
+    "home": "Go to the homepage",
     "scan": "Take the free scan",
     "metaTitle": "Page not found"
   },
@@ -555,19 +555,19 @@
       "headingLeaks": "This is where buyers miss you",
       "headingNone": "We found no big problems",
       "headingWaiting": "We're measuring your website",
-      "waiting": "This usually takes about a minute. This page updates by itself.",
+      "waiting": "This takes about a minute. This page updates by itself.",
       "private": "Only people with this link can open this result. Feel free to keep the link.",
       "leaksHeading": "The biggest problems",
       "first": "Tackle this first",
       "notMeasured": "not measured",
-      "notMeasuredText": "This measurement didn't work. That says nothing about your website; we'll look at it ourselves in the call.",
+      "notMeasuredText": "This measurement failed. That says nothing about your website; we'll look at it ourselves on the call.",
       "measuring": "measuring…",
       "leak": {
         "ai": "AI assistants name you in {mentioned} of the {asked} questions buyers ask.",
         "aiCompetitor": "{competitor} does get named.",
         "google": "You rank in the top 3 of Google for {top3} keywords.",
         "googleCompetitor": "{competitor} does for {competitorTop3}.",
-        "speed": "Your homepage takes {seconds} seconds to load on mobile. Under 2.5 is good; above that, visitors drop off."
+        "speed": "Your homepage takes {seconds} seconds to load on mobile. Under 2.5 seconds is good. Above that, more visitors drop off."
       },
       "google": {
         "title": "Google",
@@ -608,10 +608,10 @@
           "ai": "Getting found in AI",
           "time": "Saving time with AI"
         },
-        "thanks": "Thank you. We'll bring this into the call."
+        "thanks": "Thank you. We'll take this into account on the call."
       },
       "headingNothing": "We couldn't measure your website right now",
-      "nothingText": "We'll look at it ourselves in the call and tell you what we see."
+      "nothingText": "We'll look at it ourselves on the call and tell you what we see."
     },
     "nav": {
       "home": "AskBodhi.ai, go to the homepage",
