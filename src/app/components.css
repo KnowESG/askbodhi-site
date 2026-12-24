@@ -252,3 +252,11 @@
 .ab-logo { min-height: 44px; }
 .ab-lang a { position: relative; }
 .ab-lang a::after { content: ""; position: absolute; inset: -10px -2px; }
+
+/* Header: a soft shadow appears once the page scrolls (scroll-linked, no JavaScript) */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    @keyframes ab-header-lift { to { box-shadow: 0 6px 18px -14px rgba(28, 25, 23, 0.45); } }
+    .ab-header { animation: ab-header-lift linear both; animation-timeline: scroll(root); animation-range: 0 120px; }
+  }
+}

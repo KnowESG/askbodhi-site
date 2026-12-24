@@ -62,7 +62,7 @@ export default function ScanReportView({ initial }: { initial: PublicScan }) {
         : t("headingNothing");
 
   const status = (part: Part<unknown>) =>
-    part.status === "pending" ? <span className="osr__pill">{t("measuring")}</span>
+    part.status === "pending" ? <span className="osr__pill is-pending">{t("measuring")}</span>
     : part.status === "failed" ? <span className="osr__pill">{t("notMeasured")}</span>
     : null;
 
