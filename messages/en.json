@@ -281,24 +281,68 @@
     },
     "custom": {
       "title": "Need something else? We build it.",
-      "lead": "Fixed price up front. Once paid, it's yours.",
+      "lead": "Software built around how your business works. Fixed price up front. Once paid, it's yours.",
+      "kindsLabel": "What we often build",
+      "kinds": [
+        {
+          "title": "Integrations",
+          "text": "Your systems talk to each other. No more retyping data."
+        },
+        {
+          "title": "Reports",
+          "text": "The weekly report builds itself, from your own numbers."
+        },
+        {
+          "title": "Enquiry and quote tools",
+          "text": "Customers ask. You get everything complete."
+        },
+        {
+          "title": "AI on your documents",
+          "text": "Answers from your own manuals, files and emails."
+        }
+      ],
+      "casesLabel": "What we have built",
+      "caseKeys": {
+        "problem": "The problem",
+        "built": "What we built",
+        "now": "Now"
+      },
       "examples": [
         {
           "title": "Approval built in",
-          "text": "An adviser approves every advice page before it's published."
+          "who": "Financial adviser",
+          "problem": "Advice pages must meet strict rules.",
+          "built": "An approval step. An adviser approves every advice page before it's published.",
+          "now": "New pages go live, always checked."
         },
         {
           "title": "Only real enquiries count",
-          "text": "Lead tracking fixed for a publishing group."
+          "who": "Publishing and printing group",
+          "problem": "Nobody knew which enquiries were real.",
+          "built": "Lead tracking that counts only real enquiries.",
+          "now": "They see which channels bring real customers."
         }
       ],
-      "stepsLabel": "Steps",
+      "stepsLabel": "How it goes",
       "steps": [
-        "Conversation",
-        "Proposal",
-        "Build",
-        "Yours"
+        {
+          "title": "Conversation",
+          "text": "You tell us what should work better. We ask questions."
+        },
+        {
+          "title": "Proposal",
+          "text": "What we build, the fixed price and the planning."
+        },
+        {
+          "title": "Build",
+          "text": "You see progress along the way and test with us."
+        },
+        {
+          "title": "Yours",
+          "text": "The code and your data are yours."
+        }
       ],
+      "ctaText": "Tell us what should work better. After one call you know if it's possible.",
       "call": "Book a call",
       "whatsapp": "WhatsApp us",
       "whatsappMessage": "Hi AskBodhi, I'd like to have something built for our business."

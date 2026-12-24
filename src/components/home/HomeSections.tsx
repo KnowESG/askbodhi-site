@@ -243,34 +243,63 @@ export async function MidCta({ locale }: { locale: string }) {
 
 /* ---------------- Custom work (anchor #maatwerk) ---------------- */
 
-type CustomExample = { title: string; text: string };
+type CustomKind = { title: string; text: string };
+type CustomCase = { title: string; who: string; problem: string; built: string; now: string };
+type CustomStep = { title: string; text: string };
 
 export async function Custom({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.custom" });
-  const examples = t.raw("examples") as CustomExample[];
-  const steps = t.raw("steps") as string[];
+  const kinds = t.raw("kinds") as CustomKind[];
+  const cases = t.raw("examples") as CustomCase[];
+  const steps = t.raw("steps") as CustomStep[];
+  const keys = ["problem", "built", "now"] as const;
   return (
     <section id="maatwerk" className="hp-section hp-custom" aria-labelledby="custom-title">
       <div className="ab-wrap">
         <h2 id="custom-title" className="hp-h2">{t("title")}</h2>
         <p className="hp-lead">{t("lead")}</p>
 
-        <ul className="hp-examples">
-          {examples.map((e) => (
-            <li key={e.title}>
-              <h3>{e.title}</h3>
-              <p className="hp-text">{e.text}</p>
+        <h3 className="hp-custom__label">{t("kindsLabel")}</h3>
+        <ul className="hp-kinds">
+          {kinds.map((k) => (
+            <li key={k.title}>
+              <h4>{k.title}</h4>
+              <p>{k.text}</p>
             </li>
           ))}
         </ul>
 
-        <ol className="hp-chain" aria-label={t("stepsLabel")}>
-          {steps.map((name) => (
-            <li key={name}>{name}</li>
+        <h3 className="hp-custom__label">{t("casesLabel")}</h3>
+        <ul className="hp-cases">
+          {cases.map((c) => (
+            <li key={c.title}>
+              <p className="hp-cases__who">{c.who}</p>
+              <h4>{c.title}</h4>
+              <dl>
+                {keys.map((k) => (
+                  <div key={k} className={`hp-cases__${k}`}>
+                    <dt>{t(`caseKeys.${k}`)}</dt>
+                    <dd>{c[k]}</dd>
+                  </div>
+                ))}
+              </dl>
+            </li>
+          ))}
+        </ul>
+
+        <h3 className="hp-custom__label">{t("stepsLabel")}</h3>
+        <ol className="hp-build">
+          {steps.map((st, i) => (
+            <li key={st.title}>
+              <span className="hp-build__num" aria-hidden="true">{i + 1}</span>
+              <h4>{st.title}</h4>
+              <p>{st.text}</p>
+            </li>
           ))}
         </ol>
 
         <div className="hp-custom__cta">
+          <p>{t("ctaText")}</p>
           <div className="hp-final__btns">
             <CallLink place="custom" className="ab-btn ab-btn--primary">
               {t("call")}

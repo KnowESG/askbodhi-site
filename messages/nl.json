@@ -281,24 +281,68 @@
     },
     "custom": {
       "title": "Iets anders nodig? Wij bouwen het.",
-      "lead": "Vaste prijs vooraf. Na betaling is het van u.",
+      "lead": "Software op maat van hoe uw bedrijf werkt. Vaste prijs vooraf. Na betaling is het van u.",
+      "kindsLabel": "Wat we vaak bouwen",
+      "kinds": [
+        {
+          "title": "Koppelingen",
+          "text": "Uw systemen praten met elkaar. Geen gegevens meer overtypen."
+        },
+        {
+          "title": "Rapportages",
+          "text": "Het weekrapport maakt zichzelf, uit uw eigen cijfers."
+        },
+        {
+          "title": "Aanvraag- en offertetools",
+          "text": "Klanten vragen aan. U krijgt alles compleet binnen."
+        },
+        {
+          "title": "AI op uw documenten",
+          "text": "Antwoord uit uw eigen handleidingen, dossiers en mails."
+        }
+      ],
+      "casesLabel": "Wat we al bouwden",
+      "caseKeys": {
+        "problem": "Het probleem",
+        "built": "Wat we bouwden",
+        "now": "Nu"
+      },
       "examples": [
         {
           "title": "Goedkeuring ingebouwd",
-          "text": "Een adviseur keurt elke adviespagina goed voor publicatie."
+          "who": "Financieel adviseur",
+          "problem": "Adviespagina's moeten aan strenge regels voldoen.",
+          "built": "Een goedkeuringsstap. Een adviseur keurt elke adviespagina goed voor publicatie.",
+          "now": "Nieuwe pagina's gaan live, altijd gecontroleerd."
         },
         {
           "title": "Alleen echte aanvragen tellen",
-          "text": "Leadmeting op orde bij een uitgeversgroep."
+          "who": "Uitgeverij- en drukkerijgroep",
+          "problem": "Niemand wist welke aanvragen echt waren.",
+          "built": "Leadmeting die alleen echte aanvragen telt.",
+          "now": "Ze zien welke kanalen echte klanten opleveren."
         }
       ],
-      "stepsLabel": "Stappen",
+      "stepsLabel": "Zo gaat het",
       "steps": [
-        "Gesprek",
-        "Voorstel",
-        "Bouwen",
-        "Van u"
+        {
+          "title": "Gesprek",
+          "text": "U vertelt wat er beter moet. Wij stellen vragen."
+        },
+        {
+          "title": "Voorstel",
+          "text": "Wat we bouwen, de vaste prijs en de planning."
+        },
+        {
+          "title": "Bouwen",
+          "text": "U ziet tussendoor wat er staat en test mee."
+        },
+        {
+          "title": "Van u",
+          "text": "De code en uw gegevens zijn van u."
+        }
       ],
+      "ctaText": "Vertel wat er beter moet. In één gesprek weet u of het kan.",
       "call": "Plan een gesprek",
       "whatsapp": "WhatsApp ons",
       "whatsappMessage": "Hallo AskBodhi, ik wil graag iets laten bouwen voor ons bedrijf."
