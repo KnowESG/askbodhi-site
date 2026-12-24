@@ -494,7 +494,8 @@
       "errors": {
         "rate_limited": "U heeft vandaag al een paar scans gedaan. Probeer het morgen opnieuw of mail naar info@askbodhi.ai.",
         "generic": "Dat lukte niet. Probeer het opnieuw of mail naar info@askbodhi.ai."
-      }
+      },
+      "productVague": "Wees iets specifieker, bijvoorbeeld \"ESG-rapportagesoftware\" of \"zonnepanelen\"."
     },
     "report": {
       "metaTitle": "Uw scanresultaat",
@@ -505,7 +506,7 @@
       "private": "Alleen wie deze link heeft, kan dit resultaat zien.",
       "first": "Pak dit eerst aan",
       "notMeasured": "niet gemeten",
-      "notMeasuredText": "Deze meting lukte niet; we bekijken dit in het gesprek.",
+      "notMeasuredText": "Niet gemeten in deze scan. We bekijken dit in het gesprek.",
       "measuring": "wordt gemeten…",
       "leak": {
         "ai": "AI noemt u bij {mentioned} van {asked} koopvragen.",

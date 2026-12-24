@@ -1,4 +1,5 @@
 import { isGeneric, rootDomain, sameSite } from "./generic-sites";
+import { isVagueProduct } from "./product";
 import { askSonar } from "./perplexity";
 import type { AiData, AiQuestion, Profile } from "./types";
 
@@ -25,9 +26,13 @@ const QUESTIONS: Record<string, string[]> = {
 };
 
 export function buyerQuestions(profile: Profile, locale: string): string[] {
-  const region = profile.region || (locale === "nl" ? "Nederland" : "the Netherlands");
+  const region = (profile.region || (locale === "nl" ? "Nederland" : "the Netherlands")).trim();
+  // "in Global" reads wrong: a worldwide business gets "worldwide" instead of "in <region>".
+  const where = /^(global|globally|worldwide|international|internationaal|wereldwijd)$/i.test(region)
+    ? (locale === "nl" ? "wereldwijd" : "worldwide")
+    : `in ${region}`;
   return (QUESTIONS[locale] ?? QUESTIONS.nl).map((q) =>
-    q.replace("{product}", profile.product.trim()).replace("{region}", region.trim())
+    q.replace("{product}", profile.product.trim()).replace("in {region}", where)
   );
 }
 
@@ -68,8 +73,15 @@ async function ask(question: string, profile: Profile, domain: string, locale: s
 }
 
 export async function measureAi(profile: Profile, domain: string, locale: string): Promise<AiData | null> {
-  if (!process.env.PERPLEXITY_API_KEY || !profile.product.trim()) return null;
-  const results = await Promise.all(buyerQuestions(profile, locale).map((q) => ask(q, profile, domain, locale)));
+  if (!process.env.PERPLEXITY_API_KEY || isVagueProduct(profile.product)) return null;
+  // One retry per question: a single timeout should not cost the visitor two of five answers.
+  const results = await Promise.all(
+    buyerQuestions(profile, locale).map(async (q, i) => {
+      // Spread the five questions out a little, so they don't arrive as one burst.
+      await new Promise((r) => setTimeout(r, i * 400));
+      return (await ask(q, profile, domain, locale)) ?? ask(q, profile, domain, locale);
+    })
+  );
   const questions = results.filter((r): r is AiQuestion => r !== null);
   // Fewer than three answers is too little to say anything about.
   if (questions.length < 3) return null;

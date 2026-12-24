@@ -494,7 +494,8 @@
       "errors": {
         "rate_limited": "You've already run a few scans today. Please try again tomorrow or email info@askbodhi.ai.",
         "generic": "That didn't work. Please try again or email info@askbodhi.ai."
-      }
+      },
+      "productVague": "Please be a bit more specific, for example \"ESG reporting software\" or \"solar panels\"."
     },
     "report": {
       "metaTitle": "Your scan result",
@@ -505,7 +506,7 @@
       "private": "Only people with this link can see this result.",
       "first": "Tackle this first",
       "notMeasured": "not measured",
-      "notMeasuredText": "This measurement failed; we'll look at it on the call.",
+      "notMeasuredText": "Not measured in this scan. We'll look at it on the call.",
       "measuring": "measuring…",
       "leak": {
         "ai": "AI names you in {mentioned} of {asked} buyer questions.",

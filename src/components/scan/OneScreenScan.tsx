@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { isVagueProduct } from "@/lib/scan/product";
 import { useLocale, useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
 import LogoMark from "@/components/LogoMark";
@@ -119,7 +120,9 @@ export default function OneScreenScan({ initialWebsite = "" }: { initialWebsite?
   };
 
   // Email and company name are required before the result is shown; product drives the AI questions.
-  const ready = siteOk && isEmailAddress(email) && profile.company.trim().length > 1 && profile.product.trim().length > 1 && !sending;
+  // A vague product ("service") makes the AI questions meaningless, so ask for something more specific.
+  const productVague = profile.product.trim().length > 0 && isVagueProduct(profile.product);
+  const ready = siteOk && isEmailAddress(email) && profile.company.trim().length > 1 && profile.product.trim().length > 1 && !productVague && !sending;
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -212,9 +215,12 @@ export default function OneScreenScan({ initialWebsite = "" }: { initialWebsite?
                 </div>
                 <div>
                   <label className="as-label" htmlFor="os-product">{t("product")}</label>
-                  <input id="os-product" className="as-input" value={profile.product} aria-describedby="os-product-hint"
+                  <input id="os-product" className="as-input" value={profile.product}
+                    aria-describedby={productVague ? "os-product-error" : "os-product-hint"} aria-invalid={productVague || undefined}
                     onChange={(e) => setField("product", e.target.value)} />
-                  <p id="os-product-hint" className="os__hint">{t("productHint")}</p>
+                  {productVague
+                    ? <p id="os-product-error" className="os__error">{t("productVague")}</p>
+                    : <p id="os-product-hint" className="os__hint">{t("productHint")}</p>}
                 </div>
               </>
             )}

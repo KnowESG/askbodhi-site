@@ -39,19 +39,31 @@ function heuristic(html: string, domain: string, locale: string): Profile {
   return { company, product, region: guessRegion(domain, locale) };
 }
 
+/** Bot-protection pages (Cloudflare and similar) say nothing about the company. */
+function isChallenge(html: string): boolean {
+  const title = tagText(html, "title").toLowerCase();
+  return (
+    /just a moment|attention required|checking your browser|access denied|please wait|ddos protection/.test(title) ||
+    /challenge-platform|cf-browser-verification|cf_chl_/i.test(html)
+  );
+}
+
 export async function detectProfile(url: string, domain: string, locale: string): Promise<Profile> {
   const page = await fetchSite(url);
-  const html = page?.html ?? "";
+  const raw = page?.html ?? "";
+  const html = raw && !isChallenge(raw) ? raw : "";
   const fallback = heuristic(html, domain, locale);
-  if (!html) return fallback;
 
   const language = locale === "nl" ? "Dutch" : "English";
-  const snippet = [
-    `Domain: ${domain}`,
-    `Title: ${tagText(html, "title")}`,
-    `Description: ${meta(html, "description") || meta(html, "og:description")}`,
-    `Heading: ${tagText(html, "h1")}`,
-  ].join("\n").slice(0, 1500);
+  // When the homepage can't be read (blocked or down), the AI looks the company up by its domain instead.
+  const snippet = html
+    ? [
+        `Domain: ${domain}`,
+        `Title: ${tagText(html, "title")}`,
+        `Description: ${meta(html, "description") || meta(html, "og:description")}`,
+        `Heading: ${tagText(html, "h1")}`,
+      ].join("\n").slice(0, 1500)
+    : `Domain: ${domain}\n(The homepage could not be read. Look the company up on the web by this domain.)`;
 
   const answer = await askSonar(
     "You extract facts about a company from its homepage. Reply with JSON only, no other text.",
