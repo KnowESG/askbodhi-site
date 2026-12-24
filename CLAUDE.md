@@ -8,7 +8,7 @@ Rules for any AI session working on this repo. The full process is in [docs/WEBS
 2. **Run `npm run verify` before every push** and report the result. It type-checks, checks that `messages/nl.json` and `messages/en.json` have identical keys, and runs the production build. If it fails, fix it before pushing.
 3. **Every commit must build on its own.** No "part 3 of 6" commits that depend on files not yet committed. Run `git status` before committing and confirm every new file is staged.
 4. **Use a real clone and `git push`.** Do not use GitHub MCP `push_files` / `create_or_update_file` for code changes: it truncates files over ~8KB, can't delete files, and can't push `package-lock.json`. If you can't push, hand over the branch or a patch and say so.
-5. **This repo is public.** No personal names of the people behind AskBodhi, no Person/founder/employee schema, no uncleared client names, no pricing, no secrets — in code, comments, docs, commit messages or PR text.
+5. **This repo is public.** No personal names of the people behind AskBodhi, no Person/founder/employee schema, no uncleared client names, no pricing other than the published prices in `messages/*.json` that the owner approved, no secrets — in code, comments, docs, commit messages or PR text.
 
 ## Working conventions
 
