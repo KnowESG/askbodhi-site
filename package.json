@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "check:messages": "node scripts/check-messages.mjs",
-    "verify": "tsc --noEmit && node scripts/check-messages.mjs && next build"
+    "verify": "tsc --noEmit && node scripts/check-messages.mjs && node scripts/check-contrast.mjs && next build"
   },
   "dependencies": {
     "@vercel/analytics": "^1.6.1",

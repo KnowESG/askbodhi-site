@@ -20,6 +20,16 @@ How the site is put together and the rules for changing it. The step-by-step rel
 
 **Design:** lines and space instead of boxes, one dark band (results), labels at most three per page, monospace only for numbers, no people, screenshots, logos or case pages.
 
+**Colour (tokens in `src/app/globals.css`, nothing else):**
+- Proportions: about 70% stone/white, 20% charcoal and stone text, 8% teal, 2% ember.
+- Teal = action and good outcomes (buttons, links, results, approval, "after"). Ember = problems only (`--color-ember` for marks, `--color-ember-text` for words). Never teal on a problem, never ember on a good outcome, never ember on a button.
+- Buttons: primary teal with white text; secondary white with a charcoal border and charcoal text.
+- Every story ends in teal: the problem may be ember, the next step and its button are teal.
+- One dark section: the results band in `--color-teal-dark`, white figures, `--color-teal-line` secondary text, dividers white at 18%.
+- Pale teal fills at most one full-width section per page (now none), plus small highlights.
+- Teal-bright is decoration only; stone-500 is the lightest text (13px minimum). No purple, indigo, violet, red, gradients, glows or dark mode.
+- Hex values only in `globals.css`, `LogoMark.tsx`, the generated images and `themeColor`. `npm run verify` runs `scripts/check-contrast.mjs`.
+
 ## Rules (the repo is public)
 
 - No personal names of the people behind AskBodhi, and no Person, founder or employee schema.
