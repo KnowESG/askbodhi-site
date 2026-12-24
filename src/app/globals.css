@@ -4,51 +4,61 @@
    AskBodhi — Luminous Clarity Design System
    ============================================ */
 
+/*
+ * The only colours on the site. Roles (see CONTRIBUTING.md → Colour):
+ *   stone/white ~70% · charcoal/stone text ~20% · teal ~8% (action, good outcomes) · ember ~2% (problems only)
+ * Teal-bright is decoration only, never text. Ember #EA580C is never text; problem text uses ember-text.
+ * Keep :root and @theme inline in sync. scripts/check-contrast.mjs reads these values.
+ */
 :root {
-  /* Brand Colors */
-  --color-teal: #0F766E;
-  --color-teal-bright: #14B8A6;
-  --color-teal-pale: #F0FDFA;
-  --color-ember: #EA580C;
-  --color-ember-soft: #FFF7ED;
-
   /* Neutrals */
   --color-bg: #FAFAF9;
   --color-white: #FFFFFF;
   --color-stone-100: #F5F5F4;
   --color-stone-200: #E7E5E4;
-  --color-stone-400: #A8A29E;
   --color-stone-500: #78716C;
   --color-stone-600: #57534E;
   --color-stone-700: #44403C;
   --color-charcoal: #1C1917;
+
+  /* Teal: action and good outcomes */
+  --color-teal: #0F766E;
   --color-teal-deep: #115E59;
+  --color-teal-dark: #134E4A;
+  --color-teal-bright: #14B8A6;
+  --color-teal-pale: #F0FDFA;
   --color-teal-line: #CCFBF1;
+
+  /* Ember: problems and attention only */
+  --color-ember: #EA580C;
   --color-ember-text: #C2410C;
+  --color-ember-soft: #FFF7ED;
 
   /* Typography */
   --font-display: var(--font-lora), 'Lora', Georgia, serif;
   --font-body: var(--font-instrument-sans), 'Instrument Sans', Inter, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), 'Geist Mono', ui-monospace, monospace;
-
-  /* Spacing */
-  --spacing-page: 96px;
-  --spacing-page-mobile: 24px;
-
-  /* Radii */
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
-  --radius-full: 9999px;
 }
 
 @theme inline {
   --color-background: var(--color-bg);
   --color-foreground: var(--color-charcoal);
+  --color-bg: #FAFAF9;
+  --color-white: #FFFFFF;
+  --color-stone-100: #F5F5F4;
+  --color-stone-200: #E7E5E4;
+  --color-stone-500: #78716C;
+  --color-stone-600: #57534E;
+  --color-stone-700: #44403C;
+  --color-charcoal: #1C1917;
   --color-teal: #0F766E;
+  --color-teal-deep: #115E59;
+  --color-teal-dark: #134E4A;
   --color-teal-bright: #14B8A6;
   --color-teal-pale: #F0FDFA;
+  --color-teal-line: #CCFBF1;
   --color-ember: #EA580C;
+  --color-ember-text: #C2410C;
   --color-ember-soft: #FFF7ED;
   --font-sans: var(--font-body);
   --font-mono: var(--font-geist-mono), 'Geist Mono', ui-monospace, monospace;
@@ -71,11 +81,6 @@ h1, h2, h3, h4 {
   line-height: 1.2;
 }
 
-/* Utility: monospace for data */
-.font-data {
-  font-family: var(--font-mono);
-}
-
 /* Smooth scrolling */
 html {
   scroll-behavior: smooth;
@@ -87,31 +92,11 @@ html {
   color: var(--color-teal);
 }
 
-/* ===== Header Navigation ===== */
-.nav-link {
-  font-family: var(--font-body);
-  color: var(--color-stone-600);
-}
-
-.nav-link:hover {
-  color: var(--color-teal);
-}
-
-.nav-cta {
-  font-family: var(--font-body);
-  background-color: var(--color-teal);
-  color: #fff;
-}
-
-.nav-cta:hover {
-  background-color: var(--color-teal-deep);
-}
-
-/* Visible keyboard focus everywhere: dark teal for at least 3:1 contrast on the light background
-   (the bright teal was about 2.5:1); bright teal on the dark results band. */
-:where(a, button, summary, input, textarea, select):focus-visible {
+/* Visible keyboard focus on every interactive element: 2px teal, 2px offset (5.2:1 on the page);
+   white on the dark results band. */
+:where(a, button, summary, input, textarea, select, [tabindex]):focus-visible {
   outline: 2px solid var(--color-teal);
-  outline-offset: 3px;
+  outline-offset: 2px;
   border-radius: 6px;
 }
 
@@ -119,4 +104,4 @@ html {
   html { scroll-behavior: auto; }
 }
 
-.hp-dark :where(a, button, summary):focus-visible { outline-color: var(--color-teal-bright); }
+.hp-dark :where(a, button, summary):focus-visible { outline-color: var(--color-white); }

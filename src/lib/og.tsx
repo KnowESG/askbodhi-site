@@ -82,7 +82,7 @@ export async function ogImage(copy: {
         >
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: 20, color: "#57534E" }}>
             <span>{`${report.for} ${report.domain}`}</span>
-            <span style={{ fontSize: 18, border: "1px solid #A8A29E", borderRadius: 999, padding: "2px 12px" }}>{report.example}</span>
+            <span style={{ fontSize: 18, border: "1px solid #78716C", borderRadius: 999, padding: "2px 12px" }}>{report.example}</span>
           </div>
           <div style={{ display: "flex", marginTop: 14, fontFamily: "Lora", fontSize: 35 }}>{report.heading}</div>
           {/* Evidence per topic, like the real report: no scores. */}

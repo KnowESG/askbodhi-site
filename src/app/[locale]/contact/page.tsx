@@ -156,7 +156,7 @@ export default function ContactPage() {
 
               <button type="submit" disabled={submitting}
                 className="w-full sm:w-auto px-10 py-3.5 rounded-lg text-base font-semibold transition-colors cursor-pointer"
-                style={{ backgroundColor: submitting ? "var(--color-stone-400)" : "var(--color-teal)", color: "#fff", fontFamily: "var(--font-body)", border: "none" }}>
+                style={{ backgroundColor: submitting ? "var(--color-stone-500)" : "var(--color-teal)", color: "var(--color-white)", fontFamily: "var(--font-body)", border: "none" }}>
                 {submitting ? t("contact.form.submittingButton") : t("contact.form.submitButton")}
               </button>
 
