@@ -38,25 +38,30 @@ export default function ScanReportView({ initial }: { initial: PublicScan }) {
   const sec = (n: number) => new Intl.NumberFormat(locale === "nl" ? "nl-NL" : "en-GB", { maximumFractionDigits: 1 }).format(n);
   const leaks = findLeaks(scan);
 
+  // One line per problem.
   const leakText = (l: Leak) => {
     if (l.topic === "ai") {
-      return [t("leak.ai", { mentioned: l.mentioned, asked: l.asked }), l.competitor ? t("leak.aiCompetitor", { competitor: l.competitor }) : ""].join(" ");
+      return l.competitor
+        ? t("leak.aiCompetitor", { mentioned: l.mentioned, asked: l.asked, competitor: l.competitor })
+        : t("leak.ai", { mentioned: l.mentioned, asked: l.asked });
     }
     if (l.topic === "google") {
-      return [
-        t("leak.google", { top3: num(l.top3) }),
-        l.competitor && l.competitorTop3 !== null ? t("leak.googleCompetitor", { competitor: l.competitor, competitorTop3: num(l.competitorTop3) }) : "",
-      ].join(" ");
+      return l.competitor && l.competitorTop3 !== null
+        ? t("leak.googleCompetitor", { top3: num(l.top3), competitor: l.competitor, competitorTop3: num(l.competitorTop3) })
+        : t("leak.google", { top3: num(l.top3) });
     }
     return t("leak.speed", { seconds: sec(l.seconds) });
   };
+  // The title is the main finding.
+  const headline = (l: Leak) =>
+    l.topic === "ai" ? t(l.mentioned === 0 ? "headline.ai" : "headline.aiFew") : t(`headline.${l.topic}`);
 
   // "No leaks" may only be said about what was actually measured.
   const measuredSomething = [scan.google, scan.ai, scan.speed].some((p) => p.status === "ok");
   const heading = !scan.done
     ? t("headingWaiting")
     : leaks.length
-      ? t("headingLeaks")
+      ? headline(leaks[0])
       : measuredSomething
         ? t("headingNone")
         : t("headingNothing");
@@ -85,14 +90,11 @@ export default function ScanReportView({ initial }: { initial: PublicScan }) {
           <p className="osr__note" aria-live="polite">{!scan.done ? t("waiting") : measuredSomething ? t("private") : t("nothingText")}</p>
 
           {leaks.length > 0 && (
-            <section aria-labelledby="leaks-h">
-              <h2 id="leaks-h" className="sr-only">{t("leaksHeading")}</h2>
+            <section aria-labelledby="leaks-h" className="osr__first">
+              <h2 id="leaks-h">{t("first")}</h2>
               <ol className="osr__leaks">
-                {leaks.map((l, i) => (
-                  <li key={l.topic}>
-                    {i === 0 && <><span className="sr__tag">{t("first")}</span><br /></>}
-                    {leakText(l)}
-                  </li>
+                {leaks.map((l) => (
+                  <li key={l.topic}>{leakText(l)}</li>
                 ))}
               </ol>
             </section>
@@ -103,11 +105,7 @@ export default function ScanReportView({ initial }: { initial: PublicScan }) {
               <h2 id="t-google">{t("google.title")} {status(scan.google)}</h2>
               {scan.google.status === "ok" && (
                 <>
-                  <dl className="osr__stats">
-                    <div><dt>{t("google.top3")}</dt><dd>{num(scan.google.data.top3)}</dd></div>
-                    <div><dt>{t("google.keywords")}</dt><dd>{num(scan.google.data.keywords)}</dd></div>
-                    <div><dt>{t("google.traffic")}</dt><dd>{num(scan.google.data.traffic)}</dd></div>
-                  </dl>
+                  <p>{t("google.summary", { top3: num(scan.google.data.top3), keywords: num(scan.google.data.keywords) })}</p>
                   {scan.google.data.competitor && (
                     <div className="sr__versus" aria-hidden="true">
                       <span>{t("google.you")}</span>
@@ -129,7 +127,6 @@ export default function ScanReportView({ initial }: { initial: PublicScan }) {
               {scan.ai.status === "ok" && (
                 <>
                   <p>{t("ai.summary", { mentioned: scan.ai.data.mentionedCount, asked: scan.ai.data.questions.length })}</p>
-                  <p>{t("ai.intro")}</p>
                   <ul className="osr__qs">
                     {scan.ai.data.questions.map((q) => (
                       <li key={q.question}>
@@ -151,7 +148,7 @@ export default function ScanReportView({ initial }: { initial: PublicScan }) {
               <h2 id="t-speed">{t("speed.title")} {status(scan.speed)}</h2>
               {scan.speed.status === "ok" && (
                 <>
-                  <p>{t("speed.text", { seconds: sec(Math.round(scan.speed.data.lcpMs / 100) / 10) })} {t("speed.good")}</p>
+                  <p>{t("speed.text", { seconds: sec(Math.round(scan.speed.data.lcpMs / 100) / 10) })}</p>
                   <p className="osr__source">{t("speed.source")}</p>
                 </>
               )}

@@ -3,12 +3,11 @@
 > More customers and less manual work, with AI built for your business. AskBodhi (askbodhi.ai) helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT, Perplexity and Google AI Overviews (SEO and GEO); an AI colleague of their own; and custom work: AI tools and integrations for their processes. A trade name of 64 B.V. in Hilversum, the Netherlands.
 
 Key facts:
-- Market: small and mid-sized companies in the Netherlands, often without their own marketing or IT team. Website in Dutch and English.
-- Entry points: most clients start with findability (SEO and GEO), but an AI colleague or custom work can also start on its own, from month one.
-- The AI colleague (technology: the Bodhi Engine) checks every day that website enquiries arrive, answers questions about the client's own numbers with the source, prepares website changes for approval, keeps competitors in view, and measures every week whether Google and ChatGPT name the client. Nothing goes live without the client's approval.
-- Custom work: tools and integrations for a specific problem, for example approval steps in a website or lead tracking. Fixed price after a conversation.
-- Growth partnership terms: from approx. €2,450 a month excl. VAT in months 1–6, then €1,950 a month; nine-month term with an option to cancel in month three, no automatic renewal.
-- The client owns what is built for them once paid for. AskBodhi sells no software licences.
+- Three offers: getting found in Google and AI (SEO and GEO), an AI colleague of your own, and custom work (tools and integrations). Clients can start with any of the three.
+- AI colleague (technology: the Bodhi Engine): no enquiry lost (checked daily), answers from your own numbers with the source, website changes in plain words with a preview to approve, competitors in view, and a weekly check whether Google and ChatGPT name you. Nothing goes live without approval.
+- Custom work: a fixed price up front; the client owns it once paid. Examples: an approval step built into an adviser's website, lead tracking fixed for a publishing group.
+- Prices (excl. VAT): growth partnership months 1–6 from €2,450 a month, then €1,950 a month; nine months, cancel in month three, no automatic renewal. Custom work: fixed price.
+- Market: Dutch SMEs, often without their own marketing or IT team. Based in Hilversum. Website in Dutch and English.
 - Not offered: ad management, standalone audits, social media, logo design, one-off articles.
 
 ## Pages

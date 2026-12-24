@@ -6,7 +6,7 @@ export function GET() {
   return ogImage({
     a: "More customers and\nless manual work,",
     b: "with AI built for\nyour business.",
-    sub: "Free scan: do buyers find you in Google and ChatGPT?",
+    sub: "Do buyers find you? Take the free scan.",
     report: {
       for: "Scan report for", domain: "yourcompany.com", example: "Example",
       heading: "Where buyers miss you", biggest: "Tackle this first",

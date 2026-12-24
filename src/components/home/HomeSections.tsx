@@ -17,12 +17,14 @@ import "./home.css";
  *
  *   1 Hero            text + report sheet
  *   2 Problems        three columns divided by lines, one restrained illustration each
- *   3 What we do      big statement + three columns
- *   4 AI colleague    two columns: jobs + points + process diagram; then the mid-page call
- *   4b Custom work    two-column examples, four steps, its own call band (#maatwerk)
- *   5 Results         the one dark band: large numbers, sectors and the client stories
- *   6 Working         timeline + price
+ *   3 What we do      three short cards that point to the sections below
+ *   4 AI colleague    five jobs + approval diagram; then the mid-page call
+ *   4b Custom work    two real examples, four steps, a call (#maatwerk)
+ *   5 Results         the one dark band: two figures and three one-line stories
+ *   6 Working         timeline + the only price on the page (besides the FAQ answer)
  *   7 FAQ + final call
+ *
+ * Copy rule: say each thing once. Heading = message; at most one short sentence under it.
  */
 
 const Arrow = () => (
@@ -74,7 +76,6 @@ export async function Problems({ locale }: { locale: string }) {
   return (
     <section id="problems" className="hp-section hp-problems" aria-labelledby="problems-title">
       <div className="ab-wrap">
-        <p className="ab-eyebrow">{t("eyebrow")}</p>
         <h2 id="problems-title" className="hp-h2">{t("title")}</h2>
 
         <ol className="hp-cols hp-problems__list">
@@ -82,7 +83,7 @@ export async function Problems({ locale }: { locale: string }) {
             <span className="hp-num" aria-hidden="true">1</span>
             <h3>{t("one.title")}</h3>
             <p className="hp-text">{t("one.text")}</p>
-            <figure className="hp-fig" aria-label={t("one.note")}>
+            <figure className="hp-fig">
               <p className="hp-fig__query">{t("one.query")}</p>
               <ul>
                 {rivals.map(([name, place]) => (
@@ -91,7 +92,6 @@ export async function Problems({ locale }: { locale: string }) {
               </ul>
               <p className="hp-fig__divider">{t("one.divider")}</p>
               <p className="hp-fig__row is-loss">{t("one.you")} <span><MonoNumbers text={t("one.youPlace")} /></span></p>
-              <figcaption>{t("one.note")}</figcaption>
             </figure>
           </li>
 
@@ -120,7 +120,6 @@ export async function Problems({ locale }: { locale: string }) {
               </ul>
               <p className="hp-fig__divider">{t("three.divider")}</p>
               <p className="hp-fig__row is-gain">{t("three.ai")} <span>{t("three.aiYou")}</span></p>
-              <figcaption>{t("three.note")}</figcaption>
             </figure>
           </li>
         </ol>
@@ -131,7 +130,7 @@ export async function Problems({ locale }: { locale: string }) {
 
 /* ---------------- 3 What we do ---------------- */
 
-type ServiceCol = { title: string; text: string; parts: Array<{ name: string; text: string }>; link: { label: string; href: string } };
+type ServiceCol = { title: string; text: string; link: { label: string; href: string } };
 
 export async function Services({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.services" });
@@ -139,21 +138,12 @@ export async function Services({ locale }: { locale: string }) {
   return (
     <section id="services" className="hp-section hp-services" aria-labelledby="services-title">
       <div className="ab-wrap">
-        <h2 id="services-title" className="hp-h2 hp-h2--small">{t("title")}</h2>
-        <p className="hp-statement">{t("statement")}</p>
-        <div className="hp-cols">
+        <h2 id="services-title" className="hp-h2">{t("title")}</h2>
+        <div className="hp-cols hp-services__cols">
           {cols.map((c) => (
             <div key={c.title}>
               <h3>{c.title}</h3>
               <p className="hp-text">{c.text}</p>
-              <dl className="hp-parts">
-                {c.parts.map((p) => (
-                  <div key={p.name}>
-                    <dt>{p.name}</dt>
-                    <dd>{p.text}</dd>
-                  </div>
-                ))}
-              </dl>
               <Link href={c.link.href} className="hp-more">
                 {c.link.label} <span aria-hidden="true">→</span>
               </Link>
@@ -170,15 +160,13 @@ export async function Services({ locale }: { locale: string }) {
 export async function Engine({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.engine" });
   const jobs = t.raw("jobs") as Array<{ title: string; text: string }>;
-  const points = t.raw("points") as Array<{ title: string; text: string }>;
-  const steps = t.raw("steps") as Array<{ name: string; text: string }>;
+  const steps = t.raw("steps") as string[];
   return (
     <section id="engine" className="hp-section hp-engine" aria-labelledby="engine-title">
       <div className="ab-wrap hp-engine__grid">
         <div>
           <h2 id="engine-title" className="hp-h2">{t("title")}</h2>
           <p className="hp-lead">{t("lead")}</p>
-          <h3 className="hp-sub">{t("jobsLabel")}</h3>
           <dl className="hp-points hp-points--jobs">
             {jobs.map((j) => (
               <div key={j.title}>
@@ -187,27 +175,15 @@ export async function Engine({ locale }: { locale: string }) {
               </div>
             ))}
           </dl>
-          <dl className="hp-points">
-            {points.map((p) => (
-              <div key={p.title}>
-                <dt>{p.title}</dt>
-                <dd>{p.text}</dd>
-              </div>
-            ))}
-          </dl>
-          <p className="hp-price">
-            <MonoNumbers text={t("price")} />
-          </p>
         </div>
 
         {/* A process diagram, not a screenshot: what happens, and where the client decides. */}
         <figure className="hp-flow" aria-labelledby="flow-label">
-          <figcaption id="flow-label">{t("diagramLabel")}</figcaption>
+          <figcaption id="flow-label" className="sr-only">{t("diagramLabel")}</figcaption>
           <ol>
-            {steps.map((s, i) => (
-              <li key={s.name} className={i === 2 ? "is-you" : undefined}>
-                <strong>{s.name}</strong>
-                <span>{s.text}</span>
+            {steps.map((name, i) => (
+              <li key={name} className={i === 2 ? "is-you" : undefined}>
+                <strong>{name}</strong>
               </li>
             ))}
           </ol>
@@ -239,12 +215,12 @@ export async function MidCta({ locale }: { locale: string }) {
 
 /* ---------------- Custom work (anchor #maatwerk) ---------------- */
 
-type CustomExample = { title: string; text: string; example: boolean };
+type CustomExample = { title: string; text: string };
 
 export async function Custom({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.custom" });
   const examples = t.raw("examples") as CustomExample[];
-  const steps = t.raw("steps") as Array<{ name: string; text: string }>;
+  const steps = t.raw("steps") as string[];
   return (
     <section id="maatwerk" className="hp-section hp-custom" aria-labelledby="custom-title">
       <div className="ab-wrap">
@@ -254,28 +230,19 @@ export async function Custom({ locale }: { locale: string }) {
         <ul className="hp-examples">
           {examples.map((e) => (
             <li key={e.title}>
-              <h3>
-                {e.title}
-                {e.example && <span className="hp-example-tag">{t("exampleLabel")}</span>}
-              </h3>
+              <h3>{e.title}</h3>
               <p className="hp-text">{e.text}</p>
             </li>
           ))}
         </ul>
 
-        <h3 className="hp-sub">{t("stepsLabel")}</h3>
-        <ol className="hp-steps">
-          {steps.map((s, i) => (
-            <li key={s.name}>
-              <span className="hp-num" aria-hidden="true">{i + 1}</span>
-              <strong>{s.name}</strong>
-              <span>{s.text}</span>
-            </li>
+        <ol className="hp-chain" aria-label={t("stepsLabel")}>
+          {steps.map((name) => (
+            <li key={name}>{name}</li>
           ))}
         </ol>
 
         <div className="hp-custom__cta">
-          <p>{t("ctaTitle")}</p>
           <div className="hp-final__btns">
             <CallLink place="custom" className="ab-btn ab-btn--primary">
               {t("call")}
@@ -295,8 +262,7 @@ export async function Custom({ locale }: { locale: string }) {
 
 export async function Results({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.results" });
-  const stats = t.raw("stats") as Array<{ value: string; label: string; who: string }>;
-  const sectors = t.raw("sectors") as string[];
+  const stats = t.raw("stats") as Array<{ value: string; label: string }>;
   const data = CLIENTS[locale === "en" ? "en" : "nl"];
   return (
     <section id="results" aria-labelledby="results-title">
@@ -310,15 +276,10 @@ export async function Results({ locale }: { locale: string }) {
                 <dd>
                   <span className="hp-stats__value">{s.value}</span>
                   <span className="hp-stats__label">{s.label}</span>
-                  <span className="hp-stats__who">{s.who}</span>
                 </dd>
               </div>
             ))}
           </dl>
-          <p className="hp-sectors">
-            <span className="sr-only">{t("sectorsLabel")}: </span>
-            {sectors.join(" · ")}
-          </p>
 
           {/* The client stories sit inside the band: numbers and the work behind them read as one block. */}
           <div className="hp-stories">
@@ -326,7 +287,6 @@ export async function Results({ locale }: { locale: string }) {
             <div className="hp-cols">
               {data.cards.map((c) => (
                 <article key={c.title}>
-                  <p className="hp-stories__sector">{c.sector}</p>
                   <h4>{c.title}</h4>
                   <p className="hp-text">{c.text}</p>
                   <p className="hp-tags">{c.did.join(" · ")}</p>
@@ -361,15 +321,8 @@ export async function Working({ locale }: { locale: string }) {
           ))}
         </ol>
         <div className="hp-terms">
-          <p className="hp-terms__price">
-            <MonoNumbers text={t("priceA")} />
-            <br />
-            <MonoNumbers text={t("priceB")} />
-            <br />
-            {t("priceC")}
-          </p>
-          <p className="hp-text">{t("priceNote")}</p>
-          <p className="hp-text">{t("fit")}</p>
+          <p className="hp-terms__price"><MonoNumbers text={t("price")} /></p>
+          <p className="hp-terms__note">{t("priceNote")}</p>
         </div>
       </div>
     </section>
@@ -385,7 +338,6 @@ export async function Faq({ locale }: { locale: string }) {
     <section id="faq" className="hp-section hp-faq" aria-labelledby="faq-title">
       <div className="ab-wrap hp-faq__grid">
         <div>
-          <p className="ab-eyebrow">{t("eyebrow")}</p>
           <h2 id="faq-title" className="hp-h2">{t("title")}</h2>
         </div>
         <div>

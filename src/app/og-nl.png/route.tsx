@@ -6,7 +6,7 @@ export function GET() {
   return ogImage({
     a: "Meer klanten en\nminder handwerk,",
     b: "met AI die voor uw\nbedrijf is gebouwd.",
-    sub: "Gratis scan: vinden kopers u in Google en ChatGPT?",
+    sub: "Vinden kopers u? Doe de gratis scan.",
     report: {
       for: "Scanrapport voor", domain: "uwbedrijf.nl", example: "Voorbeeld",
       heading: "Hier missen kopers u", biggest: "Pak dit eerst aan",

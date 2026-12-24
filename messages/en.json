@@ -2,27 +2,27 @@
   "meta": {
     "home": {
       "title": "SEO, GEO and custom AI for SMEs | AskBodhi",
-      "description": "Getting found in Google and ChatGPT, an AI colleague of your own and custom work for your processes. For SMEs. Take the free scan."
+      "description": "SEO, GEO and custom AI for SMEs: get found in Google and ChatGPT, your own AI colleague and custom work. Take the free scan."
     },
     "contact": {
       "title": "Book a 30-minute call",
-      "description": "Pick a time or send a message. In 30 minutes we look at what to tackle first. If it's not a fit, we say so."
+      "description": "30-minute call: together we look at what to tackle first. Pick a time or send a message."
     },
     "assessment": {
       "title": "Free scan: where do buyers miss you?",
-      "description": "See how you're found in Google and in AI answers, and how fast your site is on mobile. Free, in about a minute."
+      "description": "Free scan: see in about a minute how you're found in Google and AI answers, and how fast your site is on mobile."
     },
     "privacy": {
       "title": "Privacy statement",
-      "description": "How AskBodhi (64 B.V.) processes personal data you share through this website. Which data, why, for how long and what your rights are."
+      "description": "Privacy: how AskBodhi (64 B.V.) processes personal data you share through this website, why, for how long and your rights."
     },
     "terms": {
       "title": "Terms and conditions",
-      "description": "Engagements with AskBodhi (64 B.V.) are governed by our general terms and conditions, version 1.2. How that works and how to request them."
+      "description": "Terms and conditions of AskBodhi (64 B.V.), version 1.2: how they apply and how to request them."
     },
     "colofon": {
       "title": "Company details",
-      "description": "Company details of AskBodhi.ai, a trade name of 64 B.V. in Hilversum: address, Chamber of Commerce number, VAT number and contact."
+      "description": "Company details: AskBodhi.ai, a trade name of 64 B.V. in Hilversum. Address, Chamber of Commerce, VAT and contact."
     }
   },
   "nav": {
@@ -40,7 +40,7 @@
   "home": {
     "hero": {
       "title": "More customers and less manual work, with AI built for your business.",
-      "sub": "We move your business forward. Buyers find you in Google and ChatGPT, an AI colleague takes over work, and we build what you're missing. What we build is yours.",
+      "sub": "Buyers find you in Google and ChatGPT. An AI colleague takes over work. What we build is yours.",
       "trust": [
         "Based in Hilversum",
         "A handful of clients at a time",
@@ -48,11 +48,10 @@
       ]
     },
     "problems": {
-      "eyebrow": "Sound familiar?",
-      "title": "Three places where businesses lose customers and time",
+      "title": "Where businesses lose customers and time",
       "one": {
         "title": "Buyers find your competitor first",
-        "text": "In Google and in ChatGPT. So you pay for ads, and when the budget stops, so do the enquiries.",
+        "text": "In Google and ChatGPT. So you pay for ads.",
         "query": "your customer searches",
         "rivals": [
           [
@@ -70,12 +69,11 @@
         ],
         "divider": "end of page 1",
         "you": "Your business",
-        "youPlace": "page 2",
-        "note": "Illustration"
+        "youPlace": "page 2"
       },
       "two": {
         "title": "Visitors who don't buy",
-        "text": "Visitor numbers go up, revenue doesn't. More visitors only help if they are the right people.",
+        "text": "More visitors only help if they're the right ones.",
         "figure": "of ~700 visitors",
         "finding": "had no intent to buy",
         "buyers": "25 did",
@@ -83,7 +81,7 @@
       },
       "three": {
         "title": "Hours of manual work",
-        "text": "Retyping data, answering the same email again, building every report from scratch. AI can prepare the work, and you check it.",
+        "text": "Retyping, the same emails, reports from scratch.",
         "tasks": [
           [
             "Retyping customer details",
@@ -100,35 +98,15 @@
         ],
         "divider": "another way",
         "ai": "AI drafts the first version",
-        "aiYou": "you check",
-        "note": "Examples"
+        "aiYou": "you check"
       }
     },
     "services": {
-      "title": "What we do for you",
-      "statement": "Getting found is usually the first step. If you need something else, we start there.",
+      "title": "Three ways we help",
       "cols": [
         {
           "title": "Get found in Google and AI",
-          "text": "You appear for the questions buyers search for, in Google, ChatGPT, Perplexity and Google AI Overviews.",
-          "parts": [
-            {
-              "name": "SEO",
-              "text": "Search engine optimisation: setting up your website so Google ranks you higher."
-            },
-            {
-              "name": "GEO",
-              "text": "Generative Engine Optimization: making sure AI assistants name you when buyers ask for advice."
-            },
-            {
-              "name": "Conversion",
-              "text": "Pages that help visitors choose."
-            },
-            {
-              "name": "Advice on ads",
-              "text": "Only pay where it pays for itself."
-            }
-          ],
+          "text": "You show up where buyers search, including ChatGPT.",
           "link": {
             "label": "More about getting found",
             "href": "/assessment"
@@ -136,51 +114,15 @@
         },
         {
           "title": "Your own AI colleague",
-          "text": "An AI agent that works with your own data. Nothing goes live without your approval.",
-          "parts": [
-            {
-              "name": "No enquiry lost",
-              "text": "Checked every day."
-            },
-            {
-              "name": "Your numbers in plain language",
-              "text": "Ask a question, get an answer with its source."
-            },
-            {
-              "name": "Changes without a web developer",
-              "text": "You say what should change and approve it."
-            },
-            {
-              "name": "Competitors in view",
-              "text": "What they change and where they rank above you."
-            }
-          ],
+          "text": "Takes over repeat work. Nothing goes live without your approval.",
           "link": {
             "label": "More about the AI colleague",
             "href": "/#engine"
           }
         },
         {
-          "title": "Custom work for your business",
-          "text": "AI and integrations, built for how your business works.",
-          "parts": [
-            {
-              "name": "Preparing quotes and customer questions",
-              "text": "AI drafts the first version, you check it."
-            },
-            {
-              "name": "Connecting systems",
-              "text": "You enter data only once."
-            },
-            {
-              "name": "Approval steps on your website",
-              "text": "Nothing goes online without sign-off."
-            },
-            {
-              "name": "A tool built for your problem",
-              "text": "Fixed price, and yours once paid."
-            }
-          ],
+          "title": "Custom work",
+          "text": "Tools and integrations for how your business works.",
           "link": {
             "label": "More about custom work",
             "href": "/#maatwerk"
@@ -189,59 +131,35 @@
       ]
     },
     "engine": {
-      "title": "Your own AI colleague, built on your data",
-      "lead": "Built with AskBodhi's Bodhi Engine and trained on how your business communicates. You stay in charge.",
-      "diagramLabel": "How it works",
+      "title": "Your AI colleague, built on your data",
+      "lead": "You decide what it does. Nothing goes live without your approval.",
+      "diagramLabel": "From your data to live",
       "steps": [
-        {
-          "name": "Your data",
-          "text": "Website, Google figures and your own texts"
-        },
-        {
-          "name": "Draft",
-          "text": "Your AI colleague writes a proposal"
-        },
-        {
-          "name": "Your approval",
-          "text": "You approve or edit"
-        },
-        {
-          "name": "Live",
-          "text": "Only then does it go online"
-        }
+        "Your data",
+        "Draft",
+        "Your approval",
+        "Live"
       ],
-      "points": [
-        {
-          "title": "You decide",
-          "text": "You set the tasks. Nothing goes live without your approval."
-        },
-        {
-          "title": "Yours",
-          "text": "After the build it's yours. If you stop, you keep a basic version you manage yourself."
-        }
-      ],
-      "price": "€1,950 a month for running, maintenance and improvements, with no licence fee. Excl. VAT.",
-      "jobsLabel": "What your AI colleague does",
       "jobs": [
         {
-          "title": "No enquiry lost",
-          "text": "Checks every day that each enquiry through your website really arrived. If not, you hear the same day."
+          "title": "No lead lost",
+          "text": "Checked daily. If one is missing, you hear it."
         },
         {
-          "title": "Answers from your own numbers",
-          "text": "Ask a question in plain language, such as 'how many enquiries came in through Google?'. You get an answer from your own data, with the source."
+          "title": "Answers from your numbers",
+          "text": "Ask in plain words, with the source."
         },
         {
-          "title": "Changes in plain language",
-          "text": "You say what should change on your website. Your AI colleague prepares it, and you check the preview and approve it."
+          "title": "Changes without a web developer",
+          "text": "You say it, approve the preview."
         },
         {
           "title": "Competitors in view",
-          "text": "Shows what competitors change and the searches where they rank above you."
+          "text": "What they change and where they win."
         },
         {
-          "title": "Staying found",
-          "text": "Writes drafts for your pages and measures every week whether Google and ChatGPT name you, or your competitor."
+          "title": "Stay found",
+          "text": "Every week: do Google and ChatGPT name you?"
         }
       ]
     },
@@ -255,96 +173,80 @@
       "stats": [
         {
           "value": "2×+",
-          "label": "better average Google position, year on year",
-          "who": "Publishing and print group"
+          "label": "better Google position, year on year"
         },
         {
           "value": "~2×",
-          "label": "click-through rate within one month",
-          "who": "EximPe, international payments"
+          "label": "click-through rate in one month"
         }
       ],
-      "sectors": [
-        "Publishing",
-        "Financial advice",
-        "International payments"
-      ],
-      "sectorsLabel": "Sectors",
       "storiesTitle": "What we did",
-      "note": "Clients are named only with their consent. Figures rounded, from Google Search Console, 2026."
+      "note": "Figures rounded, Google Search Console, 2026. Names only with consent."
     },
     "working": {
       "title": "How we work together",
+      "intro": "You can also start with an AI colleague or custom work.",
       "steps": [
         {
           "when": "Month 1",
           "title": "Diagnosis",
-          "text": "We map where your money and time go, and what they bring in."
+          "text": "Where do your money and time go?"
         },
         {
           "when": "Months 2–6",
-          "title": "Restore your visibility",
-          "text": "We tackle the biggest problems first and show you every month what changed."
+          "title": "Restore visibility",
+          "text": "Biggest problems first, an update every month."
         },
         {
           "when": "Month 3",
           "title": "Review",
-          "text": "We discuss the results. You can then cancel in writing, effective at the end of month four."
+          "text": "Does it work? If not, you stop."
         },
         {
           "when": "From month 7",
           "title": "Keep building",
-          "text": "Your AI colleague takes over repetitive work. Then we improve your processes."
+          "text": "Your AI colleague takes over work."
         }
       ],
-      "priceA": "Months 1–6: from €2,450 a month.",
-      "priceB": "From month 7: €1,950 a month.",
-      "priceNote": "Nine-month term, option to cancel in month three, no automatic renewal. Amounts excl. VAT.",
-      "fit": "We work with a handful of Dutch SMEs at a time, often without their own marketing or IT team. If it's not a fit, we say so on the first call.",
-      "intro": "This is how a growth partnership runs. An AI colleague or custom work can also start on its own, from month one.",
-      "priceC": "Custom work: fixed price after a conversation."
+      "price": "Months 1–6 from €2,450, then €1,950 a month. Custom work: fixed price. Excl. VAT.",
+      "priceNote": "Nine months, cancel in month three, no automatic renewal."
     },
     "faq": {
-      "eyebrow": "Questions",
       "title": "Frequently asked questions",
       "items": [
         {
-          "q": "What exactly does AskBodhi do?",
-          "a": "We help SMEs grow with SEO and GEO, an AI colleague and custom work such as tools. SEO and GEO make you findable in Google and in AI assistants. We usually start with getting you found, but you can also start with an AI colleague or custom work."
+          "q": "What does AskBodhi do?",
+          "a": "We make SMEs findable in Google and AI, and build AI colleagues and custom work. You can start with any of the three."
         },
         {
           "q": "What is GEO?",
-          "a": "GEO stands for Generative Engine Optimization. It makes sure ChatGPT, Perplexity and Google AI Overviews name your business when someone asks for advice."
+          "a": "Generative Engine Optimization: making sure ChatGPT, Perplexity and Google AI Overviews name you when someone asks for advice."
         },
         {
           "q": "What is an AI colleague?",
-          "a": "An AI agent we build and train on your business. It checks your enquiries, answers questions about your numbers, prepares changes and keeps competitors in view. Nothing goes live without your approval."
+          "a": "An AI agent we build on your data. It checks enquiries, answers questions about your numbers and prepares changes. You approve everything."
         },
         {
-          "q": "Can you build something without an SEO project?",
-          "a": "Yes. Tell us on a call what you want to solve. You get a proposal with a fixed price, and it's yours once paid."
+          "q": "Is this an SEO agency?",
+          "a": "We do SEO and GEO. The difference: we also build your AI colleague and custom work. We don't manage ads."
         },
         {
-          "q": "Isn't this just an SEO agency?",
-          "a": "We do SEO and GEO, but we don't manage ads. The difference is what we build alongside it: your own AI colleague and custom work for your processes."
-        },
-        {
-          "q": "What does it cost?",
-          "a": "A growth partnership costs from €2,450 a month in months 1 to 6. After that, your AI colleague costs €1,950 a month. Custom work gets a fixed price after a conversation, and all amounts are excl. VAT."
-        },
-        {
-          "q": "Who owns it, and am I locked in?",
-          "a": "What we build for you becomes your property once it has been paid for. Our general method and technology remain ours. A growth partnership runs nine months, with an option to cancel in month three and no automatic renewal."
+          "q": "Who owns it?",
+          "a": "What we build is yours once paid. Our method and technology stay ours."
         },
         {
           "q": "When will we see results?",
-          "a": "In our experience, the first measurable movement in search visibility usually comes in month two. In month one we agree what we measure. In month three we review together whether it is working."
+          "a": "For visibility, usually the first movement in month two. In month three we decide together whether it works."
+        },
+        {
+          "q": "What does it cost?",
+          "a": "A growth partnership costs from €2,450 a month, from month seven €1,950. Custom work gets a fixed price. Excl. VAT."
         }
       ]
     },
     "cta": {
       "title": "See where buyers miss you.",
-      "text": "Enter your website. In about a minute you see where you're losing customers, with evidence. Free.",
+      "text": "Free, in about a minute.",
       "primary": "Take the free scan",
       "call": "Book a 30-minute call",
       "callShort": "Call",
@@ -354,50 +256,24 @@
     },
     "custom": {
       "title": "Need something else? We build it.",
-      "lead": "Every business works differently. So we build tools and integrations for the problem you have now. What we build is yours.",
-      "exampleLabel": "Example",
+      "lead": "Fixed price up front. Once paid, it's yours.",
       "examples": [
         {
-          "title": "Sign-off for every advice page",
-          "text": "At a financial advice firm, an adviser approves every advice page before it goes online. That step is built into the system, not left to someone's memory.",
-          "example": false
+          "title": "Approval built in",
+          "text": "An adviser approves every advice page before it's published."
         },
         {
           "title": "Only real enquiries count",
-          "text": "At a publishing group we fixed lead tracking, so only real enquiries are counted.",
-          "example": false
-        },
-        {
-          "title": "Quotes and customer questions prepared",
-          "text": "AI drafts the first version from your own data. Your team checks and sends it.",
-          "example": true
-        },
-        {
-          "title": "Systems that talk to each other",
-          "text": "No more retyping data between your website, mailbox and admin.",
-          "example": true
+          "text": "Lead tracking fixed for a publishing group."
         }
       ],
-      "stepsLabel": "How it works",
+      "stepsLabel": "Steps",
       "steps": [
-        {
-          "name": "Conversation",
-          "text": "You tell us what needs to improve."
-        },
-        {
-          "name": "Proposal",
-          "text": "What we build, what it delivers and a fixed price."
-        },
-        {
-          "name": "Build",
-          "text": "In short steps. You see the progress along the way."
-        },
-        {
-          "name": "Yours",
-          "text": "After payment it's yours."
-        }
+        "Conversation",
+        "Proposal",
+        "Build",
+        "Yours"
       ],
-      "ctaTitle": "Tell us what you want to build",
       "call": "Book a call",
       "whatsapp": "WhatsApp us",
       "whatsappMessage": "Hi AskBodhi, I'd like to have something built for our business."
@@ -459,11 +335,11 @@
   "contact": {
     "label": "Call",
     "title": "Book a 30-minute call",
-    "description": "Together we look at where your business loses customers, money or time, and what to tackle first. If it's not a fit, we say so.",
+    "description": "In 30 minutes we look together at what to tackle first.",
     "bookButton": "Pick a time in the calendar",
     "whatsapp": "WhatsApp us",
     "whatsappMessage": "Hi AskBodhi, I'd like to book a call.",
-    "formIntro": "Or send us a message. We'll reply with a suggested time.",
+    "formIntro": "Or send us a message.",
     "successTitle": "Thank you.",
     "successMessage": "We've received your message and will suggest a time.",
     "form": {
@@ -480,14 +356,14 @@
       "disclaimer": "We only use your details to reply to your message. See our <link>privacy statement</link>.",
       "error": "Your message couldn't be sent. Please try again or email info@askbodhi.ai."
     },
-    "formIntroOnly": "Send us a message. We'll reply with a suggested time."
+    "formIntroOnly": "Send us a message."
   },
   "scanForm": {
-    "label": "Start with the free scan: do buyers find you in Google and ChatGPT?",
+    "label": "Do buyers find you? Take the free scan.",
     "placeholder": "yourcompany.com",
     "submit": "Scan my website",
-    "hint": "Free. In about a minute you see where buyers miss you.",
-    "call": "Or book a 30-minute call",
+    "hint": "Free · about 1 minute",
+    "call": "Or book a call",
     "submitFor": "Scan {domain}"
   },
   "notFound": {
@@ -524,20 +400,20 @@
   "oneScan": {
     "form": {
       "heading": "Where are buyers missing your business?",
-      "lead": "We measure how you're found in Google and in AI answers, and how fast your website is on mobile. Free, in about a minute.",
+      "lead": "We measure Google, AI answers and your speed on mobile.",
       "points": [
-        "Free, ready in about a minute",
+        "Free, in about a minute",
         "Evidence per topic",
-        "A call afterwards, only if you want one"
+        "A call afterwards, only if wanted"
       ],
       "website": "Your website",
       "websitePlaceholder": "yourcompany.com",
       "websiteError": "Enter a valid web address, for example yourcompany.com.",
       "reading": "Reading your website…",
-      "check": "This is what we found on your website. Is it right? Feel free to change it.",
+      "check": "Taken from your website. Feel free to edit.",
       "company": "Company name",
       "product": "What you sell",
-      "productHint": "The way a buyer searches for it, for example \"solar panels\" or \"accounting software\".",
+      "productHint": "How a buyer searches, for example \"solar panels\".",
       "region": "Where you look for customers",
       "regionPlaceholder": "the Netherlands",
       "email": "Your email address",
@@ -553,35 +429,30 @@
     "report": {
       "metaTitle": "Your scan result",
       "for": "Scan of",
-      "headingLeaks": "This is where buyers miss you",
       "headingNone": "We found no big problems",
       "headingWaiting": "We're measuring your website",
-      "waiting": "This takes about a minute. This page updates by itself.",
-      "private": "Only people with this link can open this result. Feel free to keep the link.",
-      "leaksHeading": "The biggest problems",
+      "waiting": "This takes about a minute; this page updates by itself.",
+      "private": "Only people with this link can see this result.",
       "first": "Tackle this first",
       "notMeasured": "not measured",
-      "notMeasuredText": "This measurement failed. That says nothing about your website; we'll look at it ourselves on the call.",
+      "notMeasuredText": "This measurement failed; we'll look at it on the call.",
       "measuring": "measuring…",
       "leak": {
-        "ai": "AI assistants name you in {mentioned} of the {asked} questions buyers ask.",
-        "aiCompetitor": "{competitor} does get named.",
-        "google": "You rank in the top 3 of Google for {top3} keywords.",
-        "googleCompetitor": "{competitor} does for {competitorTop3}.",
-        "speed": "Your homepage takes {seconds} seconds to load on mobile. Under 2.5 seconds is good. Above that, more visitors drop off."
+        "ai": "AI names you in {mentioned} of {asked} buyer questions.",
+        "aiCompetitor": "AI names you in {mentioned} of {asked} buyer questions, but names {competitor}.",
+        "google": "You have {top3} keywords in Google's top 3.",
+        "googleCompetitor": "Google top 3: you {top3} keywords, {competitor} {competitorTop3}.",
+        "speed": "Your homepage loads in {seconds} s; under 2.5 s is good."
       },
       "google": {
         "title": "Google",
-        "top3": "Keywords in the top 3",
-        "keywords": "Keywords in the top 100",
-        "traffic": "Visits from Google per month (estimate)",
+        "summary": "You're in the top 3 for {top3} keywords and the top 100 for {keywords}.",
         "you": "You",
         "source": "Source: Ahrefs, Google in {country}."
       },
       "ai": {
         "title": "AI answers",
-        "summary": "AI names you in {mentioned} of the {asked} questions.",
-        "intro": "We asked these questions, without your company name:",
+        "summary": "AI names you in {mentioned} of {asked} buyer questions, asked without your company name.",
         "yes": "Names you",
         "no": "Doesn't name you",
         "instead": "Names: {list}",
@@ -589,13 +460,12 @@
       },
       "speed": {
         "title": "Mobile website",
-        "text": "Your homepage takes {seconds} seconds to load on mobile.",
-        "good": "Under 2.5 seconds is good.",
+        "text": "Your homepage takes {seconds} seconds to load on mobile; under 2.5 is good.",
         "source": "Source: Google PageSpeed Insights."
       },
       "next": {
         "heading": "Next step: a 30-minute call",
-        "text": "We go through the outcome together and tell you what to tackle first. If working together isn't a fit, we say so.",
+        "text": "We go through the outcome together and say what to tackle first.",
         "call": "Book a 30-minute call",
         "whatsapp": "Ask a question on WhatsApp",
         "whatsappMessage": "Hi AskBodhi, I just ran the scan for {domain} and have a question."
@@ -612,7 +482,13 @@
         "thanks": "Thank you. We'll take this into account on the call."
       },
       "headingNothing": "We couldn't measure your website right now",
-      "nothingText": "We'll look at it ourselves on the call and tell you what we see."
+      "nothingText": "We'll look at your website ourselves on the call.",
+      "headline": {
+        "ai": "AI assistants don't name you",
+        "aiFew": "AI assistants rarely name you",
+        "google": "You're rarely in Google's top 3",
+        "speed": "Your website is slow on mobile"
+      }
     },
     "nav": {
       "home": "AskBodhi.ai, go to the homepage",

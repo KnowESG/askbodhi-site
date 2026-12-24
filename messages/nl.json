@@ -2,27 +2,27 @@
   "meta": {
     "home": {
       "title": "SEO, GEO en AI op maat voor het mkb | AskBodhi",
-      "description": "Gevonden worden in Google en ChatGPT, een eigen AI-collega en maatwerk voor uw processen. Voor het mkb. Doe de gratis scan."
+      "description": "SEO, GEO en AI op maat voor het mkb: gevonden worden in Google en ChatGPT, een eigen AI-collega en maatwerk. Doe de gratis scan."
     },
     "contact": {
       "title": "Plan een gesprek van 30 minuten",
-      "description": "Kies een moment of stuur een bericht. In 30 minuten kijken we wat u als eerste kunt aanpakken. Past het niet, dan zeggen we dat."
+      "description": "Gesprek van 30 minuten: we kijken samen wat u eerst aanpakt. Kies een moment of stuur een bericht."
     },
     "assessment": {
       "title": "Gratis scan: waar missen kopers u?",
-      "description": "Zie hoe u gevonden wordt in Google en in AI-antwoorden, en hoe snel uw site op mobiel is. Gratis, in ongeveer een minuut."
+      "description": "Gratis scan: zie in ongeveer een minuut hoe u gevonden wordt in Google en AI-antwoorden, en hoe snel uw site op mobiel is."
     },
     "privacy": {
       "title": "Privacyverklaring",
-      "description": "Hoe AskBodhi (64 B.V.) persoonsgegevens verwerkt die u via deze website deelt. Welke gegevens, waarom, hoe lang en welke rechten u heeft."
+      "description": "Privacy: hoe AskBodhi (64 B.V.) persoonsgegevens verwerkt die u via deze website deelt, waarom, hoe lang en welke rechten u heeft."
     },
     "terms": {
       "title": "Algemene voorwaarden",
-      "description": "Op opdrachten van AskBodhi (64 B.V.) zijn onze algemene voorwaarden versie 1.2 van toepassing. Hier leest u hoe dat werkt en hoe u ze opvraagt."
+      "description": "Algemene voorwaarden van AskBodhi (64 B.V.), versie 1.2: hoe ze van toepassing zijn en hoe u ze opvraagt."
     },
     "colofon": {
       "title": "Colofon",
-      "description": "Bedrijfsgegevens van AskBodhi.ai, een handelsnaam van 64 B.V. in Hilversum: adres, KvK-nummer, btw-nummer en contact."
+      "description": "Colofon: bedrijfsgegevens van AskBodhi.ai, een handelsnaam van 64 B.V. in Hilversum. Adres, KvK, btw en contact."
     }
   },
   "nav": {
@@ -40,7 +40,7 @@
   "home": {
     "hero": {
       "title": "Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd.",
-      "sub": "Wij brengen uw bedrijf verder. Kopers vinden u in Google en ChatGPT, een AI-collega neemt werk over, en wij bouwen wat u mist. Wat we bouwen, is van u.",
+      "sub": "Kopers vinden u in Google en ChatGPT. Een AI-collega neemt werk over. Wat we bouwen, is van u.",
       "trust": [
         "Gevestigd in Hilversum",
         "Een handvol klanten tegelijk",
@@ -48,11 +48,10 @@
       ]
     },
     "problems": {
-      "eyebrow": "Herkent u dit?",
-      "title": "Drie plekken waar bedrijven klanten en tijd verliezen",
+      "title": "Hier verliezen bedrijven klanten en tijd",
       "one": {
         "title": "Kopers vinden eerst uw concurrent",
-        "text": "In Google en in ChatGPT. Daarom betaalt u voor advertenties. Stopt het budget, dan stoppen ook de aanvragen.",
+        "text": "In Google en ChatGPT. Dus betaalt u voor advertenties.",
         "query": "uw klant zoekt",
         "rivals": [
           [
@@ -70,12 +69,11 @@
         ],
         "divider": "einde pagina 1",
         "you": "Uw bedrijf",
-        "youPlace": "pagina 2",
-        "note": "Illustratie"
+        "youPlace": "pagina 2"
       },
       "two": {
         "title": "Bezoekers die niet kopen",
-        "text": "De bezoekersaantallen stijgen, de omzet niet. Meer bezoekers helpen pas als het de juiste mensen zijn.",
+        "text": "Meer bezoekers helpt alleen als het de juiste zijn.",
         "figure": "van ~700 bezoekers",
         "finding": "had geen koopintentie",
         "buyers": "25 wel",
@@ -83,7 +81,7 @@
       },
       "three": {
         "title": "Uren aan handwerk",
-        "text": "Gegevens overtypen, steeds dezelfde mail beantwoorden, elk rapport vanaf nul maken. AI kan dat voorbereiden, u controleert.",
+        "text": "Overtypen, dezelfde mails, rapporten vanaf nul.",
         "tasks": [
           [
             "Klantgegevens overtypen",
@@ -100,35 +98,15 @@
         ],
         "divider": "zo kan het ook",
         "ai": "AI maakt de eerste versie",
-        "aiYou": "u controleert",
-        "note": "Voorbeelden"
+        "aiYou": "u controleert"
       }
     },
     "services": {
-      "title": "Wat we voor u doen",
-      "statement": "Gevonden worden is meestal de eerste stap. Heeft u iets anders nodig, dan beginnen we daar.",
+      "title": "Drie manieren waarop we helpen",
       "cols": [
         {
           "title": "Gevonden worden in Google en AI",
-          "text": "U verschijnt bij de vragen waarmee kopers zoeken, in Google, ChatGPT, Perplexity en Google AI Overviews.",
-          "parts": [
-            {
-              "name": "SEO",
-              "text": "Zoekmachineoptimalisatie: uw website zo inrichten dat Google u hoger toont."
-            },
-            {
-              "name": "GEO",
-              "text": "Generative Engine Optimization: zorgen dat AI-assistenten u noemen als kopers om advies vragen."
-            },
-            {
-              "name": "Conversie",
-              "text": "Pagina's die bezoekers helpen kiezen."
-            },
-            {
-              "name": "Advies over advertenties",
-              "text": "Alleen betalen waar het zich terugverdient."
-            }
-          ],
+          "text": "U verschijnt waar kopers zoeken, ook in ChatGPT.",
           "link": {
             "label": "Meer over vindbaarheid",
             "href": "/assessment"
@@ -136,51 +114,15 @@
         },
         {
           "title": "Uw eigen AI-collega",
-          "text": "Een AI-agent die werkt met uw eigen gegevens. Niets gaat live zonder uw akkoord.",
-          "parts": [
-            {
-              "name": "Geen aanvraag meer kwijt",
-              "text": "Elke dag gecontroleerd."
-            },
-            {
-              "name": "Uw cijfers in gewone taal",
-              "text": "Stel een vraag, krijg antwoord met de bron erbij."
-            },
-            {
-              "name": "Wijzigingen zonder webbouwer",
-              "text": "U zegt wat er moet veranderen en keurt goed."
-            },
-            {
-              "name": "Concurrenten in beeld",
-              "text": "Wat zij veranderen en waar zij boven u staan."
-            }
-          ],
+          "text": "Neemt terugkerend werk over. Niets live zonder uw akkoord.",
           "link": {
             "label": "Meer over de AI-collega",
             "href": "/#engine"
           }
         },
         {
-          "title": "Maatwerk voor uw bedrijf",
-          "text": "AI en koppelingen, gebouwd voor hoe uw bedrijf werkt.",
-          "parts": [
-            {
-              "name": "Offertes en klantvragen voorbereiden",
-              "text": "AI maakt de eerste versie, u controleert."
-            },
-            {
-              "name": "Systemen aan elkaar koppelen",
-              "text": "U voert gegevens nog maar één keer in."
-            },
-            {
-              "name": "Goedkeuringsstappen in uw website",
-              "text": "Niets online zonder akkoord."
-            },
-            {
-              "name": "Een eigen tool voor uw probleem",
-              "text": "Vaste prijs, en na betaling van u."
-            }
-          ],
+          "title": "Maatwerk",
+          "text": "Tools en koppelingen voor hoe uw bedrijf werkt.",
           "link": {
             "label": "Meer over maatwerk",
             "href": "/#maatwerk"
@@ -189,59 +131,35 @@
       ]
     },
     "engine": {
-      "title": "Uw eigen AI-collega, gebouwd op uw gegevens",
-      "lead": "Gebouwd met de Bodhi Engine van AskBodhi en getraind op hoe uw bedrijf communiceert. U houdt de regie.",
-      "diagramLabel": "Zo werkt het",
+      "title": "Uw AI-collega, gebouwd op uw gegevens",
+      "lead": "U beslist wat het doet. Niets gaat live zonder uw akkoord.",
+      "diagramLabel": "Van uw gegevens tot live",
       "steps": [
-        {
-          "name": "Uw gegevens",
-          "text": "Website, Google-cijfers en uw eigen teksten"
-        },
-        {
-          "name": "Concept",
-          "text": "Uw AI-collega schrijft een voorstel"
-        },
-        {
-          "name": "Uw akkoord",
-          "text": "U keurt goed of past aan"
-        },
-        {
-          "name": "Live",
-          "text": "Pas dan staat het online"
-        }
+        "Uw gegevens",
+        "Concept",
+        "Uw akkoord",
+        "Live"
       ],
-      "points": [
-        {
-          "title": "U beslist",
-          "text": "U bepaalt de taken. Niets gaat live zonder uw akkoord."
-        },
-        {
-          "title": "Van u",
-          "text": "Na de bouw is het van u. Stopt u, dan houdt u een basisversie die u zelf beheert."
-        }
-      ],
-      "price": "€1.950 per maand voor beheer, onderhoud en verbeteringen, zonder licentiekosten. Excl. btw.",
-      "jobsLabel": "Wat uw AI-collega doet",
       "jobs": [
         {
-          "title": "Geen aanvraag meer kwijt",
-          "text": "Controleert dagelijks of elke aanvraag via uw website echt is aangekomen. Zo niet, dan hoort u het dezelfde dag."
+          "title": "Geen aanvraag kwijt",
+          "text": "Dagelijks gecontroleerd. Mist er één, dan hoort u het."
         },
         {
-          "title": "Antwoord uit uw eigen cijfers",
-          "text": "Stel een vraag in gewone taal, zoals 'hoeveel aanvragen kwamen er via Google?'. U krijgt antwoord uit uw eigen gegevens, met de bron erbij."
+          "title": "Antwoord uit uw cijfers",
+          "text": "Vraag het in gewone taal, met bron."
         },
         {
-          "title": "Wijzigingen in gewone taal",
-          "text": "U zegt wat er op uw website moet veranderen. Uw AI-collega maakt het klaar, u bekijkt het voorbeeld en keurt goed."
+          "title": "Wijzigingen zonder webbouwer",
+          "text": "U zegt het, keurt het voorbeeld goed."
         },
         {
           "title": "Concurrenten in beeld",
-          "text": "Ziet wat concurrenten veranderen en bij welke zoekvragen zij boven u staan."
+          "text": "Wat zij veranderen en waar zij winnen."
         },
         {
           "title": "Gevonden blijven",
-          "text": "Schrijft concepten voor uw pagina's en meet elke week of Google en ChatGPT u noemen, of uw concurrent."
+          "text": "Elke week: noemen Google en ChatGPT u?"
         }
       ]
     },
@@ -255,96 +173,80 @@
       "stats": [
         {
           "value": "2×+",
-          "label": "betere gemiddelde positie in Google, jaar op jaar",
-          "who": "Uitgeverij- en drukkerijgroep"
+          "label": "betere positie in Google, jaar op jaar"
         },
         {
           "value": "~2×",
-          "label": "klikratio binnen één maand",
-          "who": "EximPe, internationale betalingen"
+          "label": "klikratio in één maand"
         }
       ],
-      "sectors": [
-        "Uitgeverij",
-        "Financieel advies",
-        "Internationale betalingen"
-      ],
-      "sectorsLabel": "Sectoren",
       "storiesTitle": "Wat we deden",
-      "note": "Klanten worden alleen bij naam genoemd met hun toestemming. Cijfers afgerond, uit Google Search Console, 2026."
+      "note": "Cijfers afgerond, Google Search Console, 2026. Namen alleen met toestemming."
     },
     "working": {
       "title": "Zo werken we samen",
+      "intro": "U kunt ook met een AI-collega of maatwerk beginnen.",
       "steps": [
         {
           "when": "Maand 1",
           "title": "Diagnose",
-          "text": "We brengen in kaart waar uw geld en tijd heen gaan, en wat het oplevert."
+          "text": "Waar gaan uw geld en tijd heen?"
         },
         {
           "when": "Maand 2–6",
           "title": "Vindbaarheid herstellen",
-          "text": "We pakken de grootste problemen eerst aan en laten elke maand zien wat er veranderde."
+          "text": "Grootste problemen eerst, elke maand een update."
         },
         {
           "when": "Maand 3",
           "title": "Evaluatie",
-          "text": "We bespreken de resultaten, en u kunt schriftelijk opzeggen per eind maand vier."
+          "text": "Werkt het? Zo niet, dan stopt u."
         },
         {
           "when": "Vanaf maand 7",
           "title": "Doorbouwen",
-          "text": "Uw AI-collega neemt terugkerend werk over. Daarna verbeteren we uw processen."
+          "text": "Uw AI-collega neemt werk over."
         }
       ],
-      "priceA": "Maand 1 t/m 6: vanaf €2.450 per maand.",
-      "priceB": "Vanaf maand 7: €1.950 per maand.",
-      "priceNote": "Looptijd negen maanden, opzegmoment in maand drie, geen stilzwijgende verlenging. Bedragen excl. btw.",
-      "fit": "We werken met een handvol Nederlandse mkb-bedrijven tegelijk, vaak zonder eigen marketing- of IT-afdeling. Past het niet, dan zeggen we dat in het eerste gesprek.",
-      "intro": "Zo verloopt een groeitraject. Een AI-collega of maatwerk kunt u ook los afnemen, vanaf de eerste maand.",
-      "priceC": "Maatwerk: vaste prijs na een gesprek."
+      "price": "Maand 1–6 vanaf €2.450, daarna €1.950 per maand. Maatwerk: vaste prijs. Excl. btw.",
+      "priceNote": "Negen maanden, opzegbaar in maand drie, geen stilzwijgende verlenging."
     },
     "faq": {
-      "eyebrow": "Vragen",
       "title": "Veelgestelde vragen",
       "items": [
         {
-          "q": "Wat doet AskBodhi precies?",
-          "a": "We helpen mkb-bedrijven groeien met SEO en GEO, een eigen AI-collega en maatwerk zoals koppelingen en tools. SEO en GEO maken u vindbaar in Google en in AI-assistenten. Meestal beginnen we bij vindbaarheid, maar u kunt ook direct met een AI-collega of maatwerk starten."
+          "q": "Wat doet AskBodhi?",
+          "a": "We maken mkb-bedrijven vindbaar in Google en AI, bouwen een eigen AI-collega en maken maatwerk. U kunt met elk van de drie beginnen."
         },
         {
           "q": "Wat is GEO?",
-          "a": "GEO staat voor Generative Engine Optimization. Het zorgt ervoor dat ChatGPT, Perplexity en Google AI Overviews uw bedrijf noemen als iemand om advies vraagt."
+          "a": "Generative Engine Optimization: zorgen dat ChatGPT, Perplexity en Google AI Overviews u noemen als iemand om advies vraagt."
         },
         {
           "q": "Wat is een AI-collega?",
-          "a": "Een AI-agent die wij bouwen en trainen op uw bedrijf. Die controleert uw aanvragen, beantwoordt vragen over uw cijfers, maakt wijzigingen klaar en houdt concurrenten in beeld. Niets gaat live zonder uw akkoord."
+          "a": "Een AI-agent die we bouwen op uw gegevens. Die controleert aanvragen, beantwoordt vragen over uw cijfers en maakt wijzigingen klaar. U keurt alles goed."
         },
         {
-          "q": "Kunnen jullie iets bouwen zonder SEO-traject?",
-          "a": "Ja. Vertel in een gesprek wat u wilt oplossen. U krijgt een voorstel met een vaste prijs, en na betaling is het van u."
+          "q": "Is dit een SEO-bureau?",
+          "a": "We doen SEO en GEO. Het verschil: we bouwen ook uw AI-collega en maatwerk. Advertenties beheren we niet."
         },
         {
-          "q": "Is dit niet gewoon een SEO-bureau?",
-          "a": "We doen SEO en GEO, maar advertenties beheren we niet. Het verschil zit in wat we daarnaast bouwen: uw eigen AI-collega en maatwerk voor uw processen."
-        },
-        {
-          "q": "Wat kost het?",
-          "a": "Een groeitraject kost vanaf €2.450 per maand in maand 1 t/m 6, daarna €1.950 per maand voor uw AI-collega. Maatwerk krijgt een vaste prijs na een gesprek. Alle bedragen zijn excl. btw."
-        },
-        {
-          "q": "Van wie is het, en zit ik eraan vast?",
-          "a": "Wat we voor u bouwen, wordt uw eigendom zodra het is betaald. Onze algemene methode en techniek blijven van ons. Een groeitraject duurt negen maanden, met een opzegmoment in maand drie en zonder stilzwijgende verlenging."
+          "q": "Van wie is het?",
+          "a": "Wat we bouwen, is van u zodra het betaald is. Onze methode en techniek blijven van ons."
         },
         {
           "q": "Wanneer zien we resultaat?",
-          "a": "In onze ervaring zien we bij vindbaarheid de eerste meetbare beweging meestal in maand twee. In maand één spreken we af wat we meten. In maand drie bespreken we samen of het werkt."
+          "a": "Bij vindbaarheid meestal de eerste beweging in maand twee. In maand drie beslissen we samen of het werkt."
+        },
+        {
+          "q": "Wat kost het?",
+          "a": "Een groeitraject kost vanaf €2.450 per maand, vanaf maand zeven €1.950. Maatwerk krijgt een vaste prijs. Excl. btw."
         }
       ]
     },
     "cta": {
-      "title": "Bekijk waar kopers u missen.",
-      "text": "Vul uw website in. In ongeveer een minuut ziet u waar u klanten verliest, met bewijs. Gratis.",
+      "title": "Zie waar kopers u missen.",
+      "text": "Gratis, in ongeveer een minuut.",
       "primary": "Doe de gratis scan",
       "call": "Plan een gesprek van 30 min",
       "callShort": "Gesprek",
@@ -354,50 +256,24 @@
     },
     "custom": {
       "title": "Iets anders nodig? Wij bouwen het.",
-      "lead": "Elk bedrijf werkt anders. Daarom bouwen we tools en koppelingen op maat, voor het probleem dat u nu heeft. Wat we bouwen, is van u.",
-      "exampleLabel": "Voorbeeld",
+      "lead": "Vaste prijs vooraf. Na betaling is het van u.",
       "examples": [
         {
-          "title": "Goedkeuring voor elke adviespagina",
-          "text": "Bij een financieel adviesbureau keurt een adviseur elke adviespagina goed voordat die online gaat. Die stap zit in het systeem, niet in iemands geheugen.",
-          "example": false
+          "title": "Goedkeuring ingebouwd",
+          "text": "Een adviseur keurt elke adviespagina goed voor publicatie."
         },
         {
           "title": "Alleen echte aanvragen tellen",
-          "text": "Bij een uitgeversgroep brachten we de leadmeting op orde, zodat alleen echte aanvragen meetellen.",
-          "example": false
-        },
-        {
-          "title": "Offertes en klantvragen voorbereid",
-          "text": "AI maakt de eerste versie op basis van uw eigen gegevens. Uw team controleert en verstuurt.",
-          "example": true
-        },
-        {
-          "title": "Systemen die met elkaar praten",
-          "text": "Geen gegevens meer overtypen tussen uw website, mailbox en administratie.",
-          "example": true
+          "text": "Leadmeting op orde bij een uitgeversgroep."
         }
       ],
-      "stepsLabel": "Zo werkt het",
+      "stepsLabel": "Stappen",
       "steps": [
-        {
-          "name": "Gesprek",
-          "text": "U vertelt wat er beter moet."
-        },
-        {
-          "name": "Voorstel",
-          "text": "Wat we bouwen, wat het oplevert en een vaste prijs."
-        },
-        {
-          "name": "Bouwen",
-          "text": "In korte stappen. U ziet tussentijds wat er klaar is."
-        },
-        {
-          "name": "Van u",
-          "text": "Na betaling is het uw eigendom."
-        }
+        "Gesprek",
+        "Voorstel",
+        "Bouwen",
+        "Van u"
       ],
-      "ctaTitle": "Vertel ons wat u wilt bouwen",
       "call": "Plan een gesprek",
       "whatsapp": "WhatsApp ons",
       "whatsappMessage": "Hallo AskBodhi, ik wil graag iets laten bouwen voor ons bedrijf."
@@ -459,11 +335,11 @@
   "contact": {
     "label": "Gesprek",
     "title": "Plan een gesprek van 30 minuten",
-    "description": "We kijken samen waar uw bedrijf klanten, geld of tijd verliest, en wat u als eerste aanpakt. Past het niet, dan zeggen we dat.",
+    "description": "In 30 minuten kijken we samen wat u eerst aanpakt.",
     "bookButton": "Kies een moment in de agenda",
     "whatsapp": "WhatsApp ons",
     "whatsappMessage": "Hallo AskBodhi, ik wil graag een gesprek plannen.",
-    "formIntro": "Of stuur ons een bericht. We reageren met een voorstel voor een moment.",
+    "formIntro": "Of stuur ons een bericht.",
     "successTitle": "Dank u.",
     "successMessage": "We hebben uw bericht ontvangen en stellen een moment voor.",
     "form": {
@@ -480,14 +356,14 @@
       "disclaimer": "We gebruiken uw gegevens alleen om op uw bericht te reageren. Zie onze <link>privacyverklaring</link>.",
       "error": "Het versturen is niet gelukt. Probeer het opnieuw of mail naar info@askbodhi.ai."
     },
-    "formIntroOnly": "Stuur ons een bericht. We reageren met een voorstel voor een moment."
+    "formIntroOnly": "Stuur ons een bericht."
   },
   "scanForm": {
-    "label": "Begin met de gratis scan: vinden kopers u in Google en ChatGPT?",
+    "label": "Vinden kopers u? Doe de gratis scan.",
     "placeholder": "uwbedrijf.nl",
     "submit": "Scan mijn website",
-    "hint": "Gratis. In ongeveer een minuut ziet u waar kopers u missen.",
-    "call": "Of plan een gesprek van 30 minuten",
+    "hint": "Gratis · ongeveer 1 minuut",
+    "call": "Of plan een gesprek",
     "submitFor": "Scan {domain}"
   },
   "notFound": {
@@ -524,20 +400,20 @@
   "oneScan": {
     "form": {
       "heading": "Waar missen kopers uw bedrijf?",
-      "lead": "We meten hoe u gevonden wordt in Google en in AI-antwoorden, en hoe snel uw website is op mobiel. Gratis, in ongeveer een minuut.",
+      "lead": "We meten Google, AI-antwoorden en uw snelheid op mobiel.",
       "points": [
-        "Gratis, klaar in ongeveer een minuut",
+        "Gratis, in ongeveer een minuut",
         "Bewijs per onderwerp",
-        "Daarna een gesprek, alleen als u dat wilt"
+        "Gesprek daarna alleen als u wilt"
       ],
       "website": "Uw website",
       "websitePlaceholder": "uwbedrijf.nl",
       "websiteError": "Vul een geldig webadres in, bijvoorbeeld uwbedrijf.nl.",
       "reading": "We lezen uw website…",
-      "check": "Dit haalden we van uw website. Klopt het? Pas het gerust aan.",
+      "check": "Van uw website gehaald. Pas gerust aan.",
       "company": "Bedrijfsnaam",
       "product": "Wat u verkoopt",
-      "productHint": "Zoals een koper ernaar zoekt, bijvoorbeeld \"zonnepanelen\" of \"boekhoudsoftware\".",
+      "productHint": "Zoals een koper zoekt, bijvoorbeeld \"zonnepanelen\".",
       "region": "Waar u klanten zoekt",
       "regionPlaceholder": "Nederland",
       "email": "Uw e-mailadres",
@@ -553,35 +429,30 @@
     "report": {
       "metaTitle": "Uw scanresultaat",
       "for": "Scan van",
-      "headingLeaks": "Hier missen kopers u",
       "headingNone": "We vonden geen grote problemen",
       "headingWaiting": "We meten uw website",
-      "waiting": "Dit duurt ongeveer een minuut. Deze pagina werkt zichzelf bij.",
-      "private": "Alleen wie deze link heeft, kan dit resultaat openen. U kunt de link gerust bewaren.",
-      "leaksHeading": "De grootste problemen",
+      "waiting": "Dit duurt ongeveer een minuut; deze pagina werkt zichzelf bij.",
+      "private": "Alleen wie deze link heeft, kan dit resultaat zien.",
       "first": "Pak dit eerst aan",
       "notMeasured": "niet gemeten",
-      "notMeasuredText": "Deze meting is niet gelukt. Dat zegt niets over uw website; we kijken er in het gesprek zelf naar.",
+      "notMeasuredText": "Deze meting lukte niet; we bekijken dit in het gesprek.",
       "measuring": "wordt gemeten…",
       "leak": {
-        "ai": "AI-assistenten noemen u bij {mentioned} van de {asked} vragen die kopers stellen.",
-        "aiCompetitor": "{competitor} wordt wel genoemd.",
-        "google": "U staat met {top3} zoekwoorden in de top 3 van Google.",
-        "googleCompetitor": "{competitor} staat er met {competitorTop3}.",
-        "speed": "Uw homepage laadt op mobiel in {seconds} seconden. Onder 2,5 seconden is goed. Daarboven haken meer bezoekers af."
+        "ai": "AI noemt u bij {mentioned} van {asked} koopvragen.",
+        "aiCompetitor": "AI noemt u bij {mentioned} van {asked} koopvragen, {competitor} wel.",
+        "google": "U heeft {top3} zoekwoorden in de top 3 van Google.",
+        "googleCompetitor": "Top 3 in Google: u {top3} zoekwoorden, {competitor} {competitorTop3}.",
+        "speed": "Uw homepage laadt in {seconds} s; onder 2,5 s is goed."
       },
       "google": {
         "title": "Google",
-        "top3": "Zoekwoorden in de top 3",
-        "keywords": "Zoekwoorden in de top 100",
-        "traffic": "Bezoekers uit Google per maand (schatting)",
+        "summary": "U staat met {top3} zoekwoorden in de top 3 en {keywords} in de top 100.",
         "you": "U",
         "source": "Bron: Ahrefs, Google in {country}."
       },
       "ai": {
         "title": "AI-antwoorden",
-        "summary": "AI noemt u bij {mentioned} van de {asked} vragen.",
-        "intro": "Deze vragen stelden we, zonder uw bedrijfsnaam:",
+        "summary": "AI noemt u bij {mentioned} van {asked} koopvragen, gesteld zonder uw bedrijfsnaam.",
         "yes": "Noemt u",
         "no": "Noemt u niet",
         "instead": "Noemt wel: {list}",
@@ -589,13 +460,12 @@
       },
       "speed": {
         "title": "Mobiele website",
-        "text": "Uw homepage laadt op mobiel in {seconds} seconden.",
-        "good": "Onder 2,5 seconden is goed.",
+        "text": "Uw homepage laadt op mobiel in {seconds} seconden; onder 2,5 is goed.",
         "source": "Bron: Google PageSpeed Insights."
       },
       "next": {
         "heading": "De volgende stap: een gesprek van 30 minuten",
-        "text": "We lopen de uitkomst samen door en vertellen wat u als eerste kunt aanpakken. Past een samenwerking niet, dan zeggen we dat.",
+        "text": "We lopen de uitkomst samen door en zeggen wat u eerst aanpakt.",
         "call": "Plan een gesprek van 30 min",
         "whatsapp": "Stel een vraag via WhatsApp",
         "whatsappMessage": "Hallo AskBodhi, ik heb net de scan gedaan voor {domain} en heb een vraag."
@@ -612,7 +482,13 @@
         "thanks": "Dank u. We nemen dit mee in het gesprek."
       },
       "headingNothing": "We konden uw website nu niet meten",
-      "nothingText": "In het gesprek kijken we er zelf naar, en vertellen we wat we zien."
+      "nothingText": "We bekijken uw website zelf in het gesprek.",
+      "headline": {
+        "ai": "AI-assistenten noemen u niet",
+        "aiFew": "AI-assistenten noemen u zelden",
+        "google": "U staat zelden in de top 3 van Google",
+        "speed": "Uw website is traag op mobiel"
+      }
     },
     "nav": {
       "home": "AskBodhi.ai, naar de homepage",
