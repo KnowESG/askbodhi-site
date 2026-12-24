@@ -22,7 +22,8 @@ export function absoluteUrl(locale: string, path = "") {
 }
 
 /**
- * Per-page metadata: self-referencing canonical, hreflang pair + x-default,
+ * Per-page metadata: self-referencing canonical, hreflang pair + x-default (English: what visitors
+ * outside the Netherlands and Belgium are sent to by src/proxy.ts),
  * localized Open Graph. Every route calls this so no page inherits another's canonical.
  */
 export function pageMetadata({
@@ -51,7 +52,7 @@ export function pageMetadata({
       languages: {
         nl: absoluteUrl("nl", path),
         en: absoluteUrl("en", path),
-        "x-default": absoluteUrl("nl", path),
+        "x-default": absoluteUrl("en", path),
       },
     },
     openGraph: {

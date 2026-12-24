@@ -99,7 +99,6 @@
 .hp-points dt { font-weight: 600; color: var(--color-charcoal); }
 .hp-points dd { margin: 0; font-size: 17px; color: var(--color-stone-700); }
 .hp-price { margin: 8px 0 0; padding-top: 18px; border-top: 2px solid var(--color-charcoal); font-size: 17px; font-weight: 600; color: var(--color-charcoal); max-width: 65ch; }
-.hp-price__compare { display: block; margin-top: 4px; font-weight: 400; color: var(--color-stone-600); }
 @media (max-width: 560px) { .hp-points > div { grid-template-columns: minmax(0, 1fr); } }
 
 /* Process diagram */

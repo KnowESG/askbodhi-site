@@ -221,7 +221,6 @@
         }
       ],
       "price": "€1,950 a month for running, maintenance and improvements, with no licence fee. Excl. VAT.",
-      "compare": "That is less than the cost of employing an online marketer.",
       "jobsLabel": "What your AI colleague does",
       "jobs": [
         {
@@ -315,7 +314,7 @@
         },
         {
           "q": "What is GEO?",
-          "a": "GEO stands for Generative Engine Optimization. It makes sure ChatGPT, Perplexity and Google AI Overviews name your business when someone asks for advice. More and more buyers start their search there."
+          "a": "GEO stands for Generative Engine Optimization. It makes sure ChatGPT, Perplexity and Google AI Overviews name your business when someone asks for advice."
         },
         {
           "q": "What is an AI colleague?",
@@ -339,7 +338,7 @@
         },
         {
           "q": "When will we see results?",
-          "a": "For search visibility, we usually see the first measurable movement in month two. In month one we agree what we measure. In month three we review together whether it is working."
+          "a": "In our experience, the first measurable movement in search visibility usually comes in month two. In month one we agree what we measure. In month three we review together whether it is working."
         }
       ]
     },

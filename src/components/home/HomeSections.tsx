@@ -192,7 +192,6 @@ export async function Engine({ locale }: { locale: string }) {
           </dl>
           <p className="hp-price">
             <MonoNumbers text={t("price")} />
-            <span className="hp-price__compare">{t("compare")}</span>
           </p>
         </div>
 

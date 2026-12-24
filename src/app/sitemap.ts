@@ -23,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         languages: {
           nl: `${SITE_URL}/nl${page.path}`,
           en: `${SITE_URL}/en${page.path}`,
-          "x-default": `${SITE_URL}/nl${page.path}`,
+          "x-default": `${SITE_URL}/en${page.path}`,
         },
       },
     }))
