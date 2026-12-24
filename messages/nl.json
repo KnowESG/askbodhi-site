@@ -132,36 +132,41 @@
     },
     "engine": {
       "title": "Uw AI-collega, gebouwd op uw gegevens",
-      "lead": "U beslist wat het doet. Niets gaat live zonder uw akkoord.",
-      "diagramLabel": "Van uw gegevens tot live",
-      "steps": [
-        "Uw gegevens",
-        "Concept",
-        "Uw akkoord",
-        "Live"
-      ],
-      "jobs": [
+      "lead": "Zo werkt het in uw bedrijf, van zoekvraag tot klant. Niets gaat live zonder uw akkoord.",
+      "diagramLabel": "Van zoekvraag tot klant: wat uw AI-collega doet en wat het u oplevert",
+      "colStage": "Moment",
+      "colDoes": "Wat uw AI-collega doet",
+      "colGain": "Wat het u oplevert",
+      "approval": "Uw akkoord",
+      "stages": [
         {
-          "title": "Geen aanvraag kwijt",
-          "text": "Dagelijks gecontroleerd. Mist er één, dan hoort u het."
+          "stage": "Een koper zoekt",
+          "does": "Controleert elke week of Google en ChatGPT u noemen.",
+          "gain": "Kopers vinden u, niet alleen uw concurrent."
         },
         {
-          "title": "Antwoord uit uw cijfers",
-          "text": "Vraag het in gewone taal, met bron."
+          "stage": "De aanvraag komt binnen",
+          "does": "Controleert dagelijks of elke aanvraag aankomt. Mist er één, dan hoort u het.",
+          "gain": "Geen aanvraag en geen omzet kwijt."
         },
         {
-          "title": "Wijzigingen zonder webbouwer",
-          "text": "U zegt het, keurt het voorbeeld goed."
+          "stage": "U geeft antwoord",
+          "does": "Zoekt het antwoord op in uw eigen cijfers, met bron.",
+          "gain": "Sneller een goed antwoord, zonder zoekwerk."
         },
         {
-          "title": "Concurrenten in beeld",
-          "text": "Wat zij veranderen en waar zij winnen."
+          "stage": "Uw website verandert mee",
+          "does": "Zet de wijziging klaar. U keurt het voorbeeld goed.",
+          "gain": "Geen wachten op een webbouwer."
         },
         {
-          "title": "Gevonden blijven",
-          "text": "Elke week: noemen Google en ChatGPT u?"
+          "stage": "Een concurrent beweegt",
+          "does": "Ziet wat concurrenten veranderen en waar zij winnen.",
+          "gain": "U stuurt bij voordat het klanten kost."
         }
-      ]
+      ],
+      "outcomeLabel": "Het resultaat",
+      "outcome": "Meer kopers vinden u. Geen enkele raakt onderweg kwijt."
     },
     "midCta": {
       "title": "Wat kan een AI-collega bij u overnemen?",

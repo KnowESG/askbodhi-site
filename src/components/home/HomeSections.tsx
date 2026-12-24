@@ -159,34 +159,46 @@ export async function Services({ locale }: { locale: string }) {
 
 export async function Engine({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.engine" });
-  const jobs = t.raw("jobs") as Array<{ title: string; text: string }>;
-  const steps = t.raw("steps") as string[];
+  const stages = t.raw("stages") as Array<{ stage: string; does: string; gain: string }>;
   return (
     <section id="engine" className="hp-section hp-engine" aria-labelledby="engine-title">
-      <div className="ab-wrap hp-engine__grid">
-        <div>
+      <div className="ab-wrap">
+        <div className="hp-engine__head">
           <h2 id="engine-title" className="hp-h2">{t("title")}</h2>
           <p className="hp-lead">{t("lead")}</p>
-          <dl className="hp-points hp-points--jobs">
-            {jobs.map((j) => (
-              <div key={j.title}>
-                <dt>{j.title}</dt>
-                <dd>{j.text}</dd>
-              </div>
-            ))}
-          </dl>
         </div>
 
-        {/* A process diagram, not a screenshot: what happens, and where the client decides. */}
-        <figure className="hp-flow" aria-labelledby="flow-label">
-          <figcaption id="flow-label" className="sr-only">{t("diagramLabel")}</figcaption>
+        {/* End to end: one buyer's path through the business, what the AI colleague does at each moment, and what that brings. */}
+        <figure className="hp-impact" aria-labelledby="impact-label">
+          <figcaption id="impact-label" className="sr-only">{t("diagramLabel")}</figcaption>
+          <div className="hp-impact__cols" aria-hidden="true">
+            <span>{t("colStage")}</span>
+            <span>{t("colDoes")}</span>
+            <span>{t("colGain")}</span>
+          </div>
           <ol>
-            {steps.map((name, i) => (
-              <li key={name} className={i === 2 ? "is-you" : undefined}>
-                <strong>{name}</strong>
+            {stages.map((s, i) => (
+              <li key={s.stage} className="hp-impact__row">
+                <p className="hp-impact__stage">
+                  <span className="hp-impact__num" aria-hidden="true">{i + 1}</span>
+                  {s.stage}
+                </p>
+                <p className="hp-impact__does">
+                  <span className="hp-impact__k">{t("colDoes")}: </span>
+                  {s.does}
+                  {i === 3 && <span className="hp-impact__chip">{t("approval")}</span>}
+                </p>
+                <p className="hp-impact__gain">
+                  <span className="hp-impact__k">{t("colGain")}: </span>
+                  {s.gain}
+                </p>
               </li>
             ))}
           </ol>
+          <p className="hp-impact__outcome">
+            <strong>{t("outcomeLabel")}</strong>
+            <span>{t("outcome")}</span>
+          </p>
         </figure>
       </div>
     </section>

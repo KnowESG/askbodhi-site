@@ -132,36 +132,41 @@
     },
     "engine": {
       "title": "Your AI colleague, built on your data",
-      "lead": "You decide what it does. Nothing goes live without your approval.",
-      "diagramLabel": "From your data to live",
-      "steps": [
-        "Your data",
-        "Draft",
-        "Your approval",
-        "Live"
-      ],
-      "jobs": [
+      "lead": "This is how it works in your business, from search to customer. Nothing goes live without your approval.",
+      "diagramLabel": "From search to customer: what your AI colleague does and what it brings you",
+      "colStage": "Moment",
+      "colDoes": "What your AI colleague does",
+      "colGain": "What it brings you",
+      "approval": "Your approval",
+      "stages": [
         {
-          "title": "No lead lost",
-          "text": "Checked daily. If one is missing, you hear it."
+          "stage": "A buyer searches",
+          "does": "Checks every week whether Google and ChatGPT name you.",
+          "gain": "Buyers find you, not just your competitor."
         },
         {
-          "title": "Answers from your numbers",
-          "text": "Ask in plain words, with the source."
+          "stage": "The enquiry arrives",
+          "does": "Checks daily that every enquiry arrives. If one is missing, you hear it.",
+          "gain": "No enquiry and no revenue lost."
         },
         {
-          "title": "Changes without a web developer",
-          "text": "You say it, approve the preview."
+          "stage": "You reply",
+          "does": "Looks up the answer in your own numbers, with the source.",
+          "gain": "A good answer faster, without searching."
         },
         {
-          "title": "Competitors in view",
-          "text": "What they change and where they win."
+          "stage": "Your website keeps up",
+          "does": "Prepares the change. You approve the preview.",
+          "gain": "No waiting for a web developer."
         },
         {
-          "title": "Stay found",
-          "text": "Every week: do Google and ChatGPT name you?"
+          "stage": "A competitor moves",
+          "does": "Sees what competitors change and where they win.",
+          "gain": "You adjust before it costs customers."
         }
-      ]
+      ],
+      "outcomeLabel": "The result",
+      "outcome": "More buyers find you. None get lost along the way."
     },
     "midCta": {
       "title": "What could an AI colleague take over for you?",

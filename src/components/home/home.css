@@ -84,31 +84,46 @@
 
 /* ---------- 4 AI colleague ---------- */
 .hp-engine { background: var(--color-white); }
-.hp-engine__grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 56px 80px; align-items: start; }
-.hp-points { margin: 32px 0 0; }
-.hp-points > div { padding: 16px 0; border-top: 1px solid var(--color-stone-200); display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 4px 20px; }
-.hp-points dt { font-weight: 600; color: var(--color-charcoal); }
-.hp-points dd { margin: 0; font-size: 17px; color: var(--color-stone-700); }
-@media (max-width: 560px) { .hp-points > div { grid-template-columns: minmax(0, 1fr); } }
+.hp-engine__head { max-width: 720px; }
 
-/* Process diagram */
-.hp-flow { margin: 0; padding-top: 8px; }
-.hp-flow figcaption { font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-stone-600); }
-.hp-flow ol { list-style: none; margin: 20px 0 0; padding: 0; counter-reset: step; }
-.hp-flow li { position: relative; padding: 0 0 34px 56px; counter-increment: step; }
-.hp-flow li::before {
-  content: counter(step); position: absolute; left: 0; top: 0; width: 36px; height: 36px; box-sizing: border-box;
-  border: 1.5px solid var(--color-charcoal); border-radius: 50%; display: flex; align-items: center; justify-content: center;
-  font-family: var(--font-mono); font-size: 15px; color: var(--color-charcoal); background: var(--color-white);
+/* End-to-end impact: one buyer's path, what the colleague does, what it brings */
+.hp-impact { margin: 48px 0 0; }
+.hp-impact__cols, .hp-impact__row { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr) minmax(0, 1fr); gap: 8px 40px; }
+.hp-impact__cols { padding-bottom: 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-stone-600); }
+.hp-impact__cols span:first-child { padding-left: 56px; }
+.hp-impact ol { list-style: none; margin: 0; padding: 0; position: relative; }
+/* The thread that ties the moments together, drawn behind the numbers */
+.hp-impact ol::before { content: ""; position: absolute; left: 17px; top: 28px; bottom: 28px; width: 1.5px; background: var(--color-teal); transform-origin: top; }
+.hp-impact__row { position: relative; padding: 22px 0; border-top: 1px solid var(--color-stone-200); align-items: start; }
+.hp-impact__row p { margin: 0; }
+.hp-impact__stage { display: flex; align-items: center; gap: 20px; font-family: var(--font-display); font-weight: 700; font-size: 20px; line-height: 1.3; color: var(--color-charcoal); }
+.hp-impact__num {
+  flex: none; width: 36px; height: 36px; box-sizing: border-box; border: 1.5px solid var(--color-teal); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; background: var(--color-white);
+  font-family: var(--font-mono); font-weight: 400; font-size: 15px; color: var(--color-teal); position: relative;
 }
-.hp-flow li::after { content: ""; position: absolute; left: 17px; top: 40px; bottom: 4px; width: 1.5px; background: var(--color-stone-500); }
-.hp-flow li:last-child { padding-bottom: 0; }
-.hp-flow li:last-child::after { display: none; }
-.hp-flow strong { display: block; font-family: var(--font-display); font-size: 21px; line-height: 36px; color: var(--color-charcoal); }
-.hp-flow span { display: block; font-size: 16px; color: var(--color-stone-600); }
-.hp-flow li.is-you::before { background: var(--color-teal); border-color: var(--color-teal); color: var(--color-white); }
-.hp-flow li.is-you strong { color: var(--color-teal); }
-@media (max-width: 900px) { .hp-engine__grid { grid-template-columns: minmax(0, 1fr); } }
+.hp-impact__does { font-size: 17px; color: var(--color-stone-700); padding-top: 6px; }
+.hp-impact__gain { font-size: 17px; font-weight: 600; color: var(--color-teal); padding-top: 6px; display: flex; gap: 10px; }
+.hp-impact__gain::before { content: "✓"; flex: none; font-weight: 700; }
+.hp-impact__k { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.hp-impact__chip { display: inline-block; margin-left: 8px; padding: 2px 10px; border-radius: 999px; background: var(--color-teal); color: var(--color-white); font-size: 13px; font-weight: 600; vertical-align: 2px; }
+.hp-impact__outcome {
+  margin: 0; padding: 24px 28px; border-radius: 12px; background: var(--color-teal-pale);
+  display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 2.2fr); gap: 8px 40px; align-items: baseline;
+}
+.hp-impact__outcome strong { font-family: var(--font-display); font-size: 22px; color: var(--color-charcoal); }
+.hp-impact__outcome span { font-family: var(--font-display); font-size: 22px; font-weight: 700; color: var(--color-teal); }
+@media (max-width: 900px) {
+  .hp-impact__cols { display: none; }
+  .hp-impact__row { grid-template-columns: minmax(0, 1fr); gap: 6px; padding-left: 56px; }
+  .hp-impact__row .hp-impact__stage { margin-left: -56px; }
+  .hp-impact__k { position: static; width: auto; height: auto; clip: auto; display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-stone-600); margin-bottom: 2px; }
+  .hp-impact__does, .hp-impact__gain { padding-top: 0; }
+  .hp-impact__gain { display: block; }
+  .hp-impact__gain::before { display: none; }
+  .hp-impact__outcome { grid-template-columns: minmax(0, 1fr); padding: 20px; }
+  .hp-impact__outcome strong, .hp-impact__outcome span { font-size: 20px; }
+}
 
 /* ---------- 5 Results: the one dark band (deep teal; white figures, teal-line secondary text) ---------- */
 .hp-dark { background: var(--color-teal-dark); color: var(--color-teal-line); padding-block: 96px; }
@@ -164,12 +179,9 @@
 }
 .sr p { text-wrap: pretty; }
 
-/* ---------- Round 2: links under columns, AI-colleague jobs, custom work ---------- */
+/* ---------- Round 2: links under columns, custom work ---------- */
 .hp-more { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 10px; font-weight: 600; color: var(--color-teal); text-underline-offset: 3px; }
 .hp-more:hover { color: var(--color-teal-deep); }
-.hp-points--jobs { margin-top: 12px; }
-.hp-points--jobs + .hp-points { margin-top: 0; }
-.hp-points--jobs + .hp-points > div:first-child { border-top: 2px solid var(--color-stone-200); }
 
 .hp-examples { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 56px; }
 .hp-examples li { padding: 22px 0; border-top: 1px solid var(--color-stone-200); }
@@ -201,6 +213,7 @@
 @keyframes hp-grow { from { transform: scaleX(0); } }
 @keyframes hp-in { from { opacity: 0; transform: translateY(10px); } }
 @keyframes hp-pop { from { opacity: 0; transform: scale(0.4); } }
+@keyframes hp-thread { from { transform: scaleY(0); } }
 @keyframes hp-drop { from { opacity: 0; transform: translateY(-28px); } }
 @keyframes hp-type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
 @keyframes hp-fade-out { to { opacity: 0; } }
@@ -234,21 +247,16 @@
   .sr--animated .sr__mark { animation: hp-in 0.4s ease-out 4.6s both; }
   .sr--animated .sr__tag { display: inline-block; animation: hp-pop 0.35s cubic-bezier(0.3, 1.4, 0.5, 1) 5s both; }
 
-  /* ---------- AI colleague: the four steps light up in turn, on a loop ---------- */
-  @keyframes hp-step {
-    0%, 28%, 100% { background: var(--color-white); border-color: var(--color-charcoal); color: var(--color-charcoal); transform: none; }
-    6%, 22% { background: var(--color-teal); border-color: var(--color-teal); color: var(--color-white); transform: scale(1.12); }
+  /* ---------- AI colleague: a pulse travels down the five moments, on a loop ---------- */
+  @keyframes hp-moment {
+    0%, 26%, 100% { background: var(--color-white); color: var(--color-teal); transform: none; }
+    5%, 18% { background: var(--color-teal); color: var(--color-white); transform: scale(1.12); }
   }
-  @keyframes hp-step-name { 0%, 28%, 100% { color: var(--color-charcoal); } 6%, 22% { color: var(--color-teal); } }
-  @keyframes hp-link { 0%, 14%, 100% { background: var(--color-stone-500); } 18%, 30% { background: var(--color-teal); } }
-  .hp-flow li::before { animation: hp-step 8s ease-in-out infinite; }
-  .hp-flow li strong { animation: hp-step-name 8s ease-in-out infinite; }
-  .hp-flow li::after { animation: hp-link 8s ease-in-out infinite; }
-  .hp-flow li:nth-child(2)::before, .hp-flow li:nth-child(2) strong, .hp-flow li:nth-child(2)::after { animation-delay: 2s; }
-  .hp-flow li:nth-child(3)::before, .hp-flow li:nth-child(3) strong, .hp-flow li:nth-child(3)::after { animation-delay: 4s; }
-  .hp-flow li:nth-child(4)::before, .hp-flow li:nth-child(4) strong, .hp-flow li:nth-child(4)::after { animation-delay: 6s; }
-  /* "Uw akkoord" stays teal between its turns: the client's decision is the point of the diagram */
-  .hp-flow li.is-you::before, .hp-flow li.is-you strong { animation-name: none; }
+  .hp-impact__num { animation: hp-moment 10s ease-in-out infinite; }
+  .hp-impact__row:nth-child(2) .hp-impact__num { animation-delay: 2s; }
+  .hp-impact__row:nth-child(3) .hp-impact__num { animation-delay: 4s; }
+  .hp-impact__row:nth-child(4) .hp-impact__num { animation-delay: 6s; }
+  .hp-impact__row:nth-child(5) .hp-impact__num { animation-delay: 8s; }
 
   @supports (animation-timeline: view()) {
     /* ---------- Problems: each illustration plays as it scrolls into view ---------- */
@@ -322,8 +330,9 @@
     /* What we do: the statement, then each column's items one by one */
     .hp-more { animation: hp-in linear both; animation-timeline: view(); animation-range: entry 50% cover 40%; }
 
-    /* AI colleague: the five jobs arrive one after another */
-    .hp-points > div { animation: hp-in linear both; animation-timeline: view(); animation-range: entry 15% cover 28%; }
+    /* AI colleague: the moments arrive one after another, the thread draws down with them */
+    .hp-impact__row, .hp-impact__outcome { animation: hp-in linear both; animation-timeline: view(); animation-range: entry 15% cover 28%; }
+    .hp-impact ol::before { animation: hp-thread linear both; animation-timeline: view(); animation-range: entry 20% cover 70%; }
 
     /* Problems: the step numbers pop as the columns come in */
     .hp-num { animation: hp-pop linear both; animation-timeline: view(); animation-range: entry 30% cover 25%; }
@@ -353,9 +362,6 @@
 /* ---------- Content pass: fewer words, tighter spacing ---------- */
 .hp-services__cols { margin-top: 40px; }
 .hp-services__cols .hp-more { margin-top: 6px; }
-.hp-points--jobs { margin-top: 28px; }
-.hp-flow li { padding-bottom: 28px; }
-.hp-flow strong { line-height: 36px; }
 /* Custom work: the four steps as one short chain */
 .hp-chain { list-style: none; padding: 0; margin: 36px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 .hp-chain li { font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--color-charcoal); display: inline-flex; align-items: center; gap: 12px; }
