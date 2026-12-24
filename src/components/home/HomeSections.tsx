@@ -159,13 +159,21 @@ export async function Services({ locale }: { locale: string }) {
 
 export async function Engine({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.engine" });
-  const stages = t.raw("stages") as Array<{ stage: string; does: string; gain: string }>;
+  const stages = t.raw("stages") as Array<{ stage: string; does: string; gain: string; example: string }>;
+  const sources = t.raw("sources") as string[];
+  const promises = t.raw("promises") as string[];
   return (
     <section id="engine" className="hp-section hp-engine" aria-labelledby="engine-title">
       <div className="ab-wrap">
         <div className="hp-engine__head">
           <h2 id="engine-title" className="hp-h2">{t("title")}</h2>
           <p className="hp-lead">{t("lead")}</p>
+          <div className="hp-impact__sources">
+            <span>{t("sourcesLabel")}</span>
+            <ul>
+              {sources.map((src) => <li key={src}>{src}</li>)}
+            </ul>
+          </div>
         </div>
 
         {/* End to end: one buyer's path through the business, what the AI colleague does at each moment, and what that brings. */}
@@ -187,6 +195,7 @@ export async function Engine({ locale }: { locale: string }) {
                   <span className="hp-impact__k">{t("colDoes")}: </span>
                   {s.does}
                   {i === 3 && <span className="hp-impact__chip">{t("approval")}</span>}
+                  <span className="hp-impact__eg"><b>{t("egLabel")}:</b> {s.example}</span>
                 </p>
                 <p className="hp-impact__gain">
                   <span className="hp-impact__k">{t("colGain")}: </span>
@@ -200,6 +209,13 @@ export async function Engine({ locale }: { locale: string }) {
             <span>{t("outcome")}</span>
           </p>
         </figure>
+
+        <div className="hp-impact__promises">
+          <h3>{t("promisesLabel")}</h3>
+          <ul>
+            {promises.map((p) => <li key={p}>{p}</li>)}
+          </ul>
+        </div>
       </div>
     </section>
   );

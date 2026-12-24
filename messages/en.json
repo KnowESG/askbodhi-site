@@ -132,7 +132,7 @@
     },
     "engine": {
       "title": "Your AI colleague, built on your data",
-      "lead": "This is how it works in your business, from search to customer. Nothing goes live without your approval.",
+      "lead": "This is how it works in your business, from search to customer.",
       "diagramLabel": "From search to customer: what your AI colleague does and what it brings you",
       "colStage": "Moment",
       "colDoes": "What your AI colleague does",
@@ -142,31 +142,51 @@
         {
           "stage": "A buyer searches",
           "does": "Checks every week whether Google and ChatGPT name you.",
-          "gain": "Buyers find you, not just your competitor."
+          "gain": "Buyers find you, not just your competitor.",
+          "example": "ChatGPT names three competitors, not you. You get a proposal to change that."
         },
         {
           "stage": "The enquiry arrives",
           "does": "Checks daily that every enquiry arrives. If one is missing, you hear it.",
-          "gain": "No enquiry and no revenue lost."
+          "gain": "No enquiry and no revenue lost.",
+          "example": "Your form fails overnight. You hear it the same morning."
         },
         {
           "stage": "You reply",
           "does": "Looks up the answer in your own numbers, with the source.",
-          "gain": "A good answer faster, without searching."
+          "gain": "A good answer faster, without searching.",
+          "example": "Which products sold best last quarter? You get the answer with the numbers."
         },
         {
           "stage": "Your website keeps up",
           "does": "Prepares the change. You approve the preview.",
-          "gain": "No waiting for a web developer."
+          "gain": "No waiting for a web developer.",
+          "example": "New opening hours on the site? You see the preview and approve."
         },
         {
           "stage": "A competitor moves",
           "does": "Sees what competitors change and where they win.",
-          "gain": "You adjust before it costs customers."
+          "gain": "You adjust before it costs customers.",
+          "example": "A competitor starts a new page on your keyword. You hear it that week."
         }
       ],
       "outcomeLabel": "The result",
-      "outcome": "More buyers find you. None get lost along the way."
+      "outcome": "More buyers find you. None get lost along the way.",
+      "sourcesLabel": "Reads from",
+      "sources": [
+        "Google Search Console",
+        "Google Ads (read only)",
+        "Ahrefs",
+        "Your website",
+        "Your enquiries"
+      ],
+      "egLabel": "For example",
+      "promisesLabel": "What you can count on",
+      "promises": [
+        "Every number points to your own source.",
+        "Nothing goes live without your approval.",
+        "You see what it did and why."
+      ]
     },
     "midCta": {
       "title": "What could an AI colleague take over for you?",

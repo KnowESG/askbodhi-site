@@ -113,7 +113,19 @@
 }
 .hp-impact__outcome strong { font-family: var(--font-display); font-size: 22px; color: var(--color-charcoal); }
 .hp-impact__outcome span { font-family: var(--font-display); font-size: 22px; font-weight: 700; color: var(--color-teal); }
+.hp-impact__eg { display: block; margin-top: 10px; padding-left: 12px; border-left: 2px solid var(--color-stone-200); font-size: 15px; line-height: 1.5; color: var(--color-stone-600); }
+.hp-impact__eg b { font-weight: 600; color: var(--color-stone-700); }
+.hp-impact__sources { margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.hp-impact__sources > span { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-stone-600); }
+.hp-impact__sources ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.hp-impact__sources li { padding: 4px 12px; border: 1px solid var(--color-stone-200); border-radius: 999px; font-size: 14px; color: var(--color-charcoal); background: var(--color-white); }
+.hp-impact__promises { margin-top: 40px; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 2.2fr); gap: 12px 40px; align-items: baseline; }
+.hp-impact__promises h3 { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--color-charcoal); }
+.hp-impact__promises ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 24px; }
+.hp-impact__promises li { display: flex; gap: 10px; font-size: 16px; font-weight: 600; color: var(--color-charcoal); }
+.hp-impact__promises li::before { content: "✓"; color: var(--color-teal); font-weight: 700; }
 @media (max-width: 900px) {
+  .hp-impact__promises, .hp-impact__promises ul { grid-template-columns: minmax(0, 1fr); }
   .hp-impact__cols { display: none; }
   .hp-impact__row { grid-template-columns: minmax(0, 1fr); gap: 6px; padding-left: 56px; }
   .hp-impact__row .hp-impact__stage { margin-left: -56px; }
@@ -331,7 +343,7 @@
     .hp-more { animation: hp-in linear both; animation-timeline: view(); animation-range: entry 50% cover 40%; }
 
     /* AI colleague: the moments arrive one after another, the thread draws down with them */
-    .hp-impact__row, .hp-impact__outcome { animation: hp-in linear both; animation-timeline: view(); animation-range: entry 15% cover 28%; }
+    .hp-impact__row, .hp-impact__outcome, .hp-impact__sources li, .hp-impact__promises li { animation: hp-in linear both; animation-timeline: view(); animation-range: entry 15% cover 28%; }
     .hp-impact ol::before { animation: hp-thread linear both; animation-timeline: view(); animation-range: entry 20% cover 70%; }
 
     /* Problems: the step numbers pop as the columns come in */

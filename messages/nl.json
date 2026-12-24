@@ -132,7 +132,7 @@
     },
     "engine": {
       "title": "Uw AI-collega, gebouwd op uw gegevens",
-      "lead": "Zo werkt het in uw bedrijf, van zoekvraag tot klant. Niets gaat live zonder uw akkoord.",
+      "lead": "Zo werkt het in uw bedrijf, van zoekvraag tot klant.",
       "diagramLabel": "Van zoekvraag tot klant: wat uw AI-collega doet en wat het u oplevert",
       "colStage": "Moment",
       "colDoes": "Wat uw AI-collega doet",
@@ -142,31 +142,51 @@
         {
           "stage": "Een koper zoekt",
           "does": "Controleert elke week of Google en ChatGPT u noemen.",
-          "gain": "Kopers vinden u, niet alleen uw concurrent."
+          "gain": "Kopers vinden u, niet alleen uw concurrent.",
+          "example": "ChatGPT noemt drie concurrenten, u niet. U krijgt een voorstel om dat te veranderen."
         },
         {
           "stage": "De aanvraag komt binnen",
           "does": "Controleert dagelijks of elke aanvraag aankomt. Mist er één, dan hoort u het.",
-          "gain": "Geen aanvraag en geen omzet kwijt."
+          "gain": "Geen aanvraag en geen omzet kwijt.",
+          "example": "Uw formulier valt een nacht uit. U hoort het dezelfde ochtend."
         },
         {
           "stage": "U geeft antwoord",
           "does": "Zoekt het antwoord op in uw eigen cijfers, met bron.",
-          "gain": "Sneller een goed antwoord, zonder zoekwerk."
+          "gain": "Sneller een goed antwoord, zonder zoekwerk.",
+          "example": "Welke producten liepen vorig kwartaal het best? U krijgt het antwoord met de cijfers erbij."
         },
         {
           "stage": "Uw website verandert mee",
           "does": "Zet de wijziging klaar. U keurt het voorbeeld goed.",
-          "gain": "Geen wachten op een webbouwer."
+          "gain": "Geen wachten op een webbouwer.",
+          "example": "Nieuwe openingstijden op de site? U ziet het voorbeeld en keurt goed."
         },
         {
           "stage": "Een concurrent beweegt",
           "does": "Ziet wat concurrenten veranderen en waar zij winnen.",
-          "gain": "U stuurt bij voordat het klanten kost."
+          "gain": "U stuurt bij voordat het klanten kost.",
+          "example": "Een concurrent start een nieuwe pagina op uw zoekwoord. U hoort het die week."
         }
       ],
       "outcomeLabel": "Het resultaat",
-      "outcome": "Meer kopers vinden u. Geen enkele raakt onderweg kwijt."
+      "outcome": "Meer kopers vinden u. Geen enkele raakt onderweg kwijt.",
+      "sourcesLabel": "Leest uit",
+      "sources": [
+        "Google Search Console",
+        "Google Ads (alleen lezen)",
+        "Ahrefs",
+        "Uw website",
+        "Uw aanvragen"
+      ],
+      "egLabel": "Bijvoorbeeld",
+      "promisesLabel": "Waar u op kunt rekenen",
+      "promises": [
+        "Elk getal wijst naar uw eigen bron.",
+        "Niets gaat live zonder uw akkoord.",
+        "U ziet wat het deed en waarom."
+      ]
     },
     "midCta": {
       "title": "Wat kan een AI-collega bij u overnemen?",
