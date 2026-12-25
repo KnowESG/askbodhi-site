@@ -1,9 +1,11 @@
 import { fetchSite } from "./fetch-site";
+import { askChatGpt } from "./openai";
 import { askSonar } from "./perplexity";
+import { isVagueProduct } from "./product";
 import type { Profile } from "./types";
 
 /*
- * Pre-fills company, product and region from the visitor's homepage. The visitor
+ * Pre-fills company, product and region from the visitor's homepage, with ChatGPT and Perplexity. The visitor
  * checks and edits them before the AI questions are asked, so a rough guess is fine.
  */
 function meta(html: string, name: string): string {
@@ -65,23 +67,34 @@ export async function detectProfile(url: string, domain: string, locale: string)
       ].join("\n").slice(0, 1500)
     : `Domain: ${domain}\n(The homepage could not be read. Look the company up on the web by this domain.)`;
 
-  const answer = await askSonar(
-    "You extract facts about a company from its homepage. Reply with JSON only, no other text.",
+  const system = "You extract facts about a company from its homepage. Reply with JSON only, no other text.";
+  const prompt =
     `From this homepage, return {"company": "...", "product": "...", "region": "..."} in ${language}.\n` +
-      `company: the company's name. product: what buyers would search for, 2 to 5 words, as a plural or ` +
-      `category noun that fits "the best providers of ___" (for example "zonnepanelen", "accounting software"). ` +
-      `region: the city, region or country it mainly serves.\n\n${snippet}`,
-    150
-  );
+    `company: the company's name. product: what buyers would search for, 2 to 5 words, as a plural or ` +
+    `category noun that fits "the best providers of ___" (for example "zonnepanelen", "accounting software"). ` +
+    `region: the city, region or country it mainly serves.\n\n${snippet}`;
+
+  // Both assistants at once; for each field the first usable answer wins (ChatGPT, then Perplexity, then the page itself).
+  // ChatGPT only searches the web when the homepage could not be read: otherwise the snippet is enough and it stays fast.
+  const answers = await Promise.all([
+    askChatGpt(system, prompt, html ? 300 : 1500, !html).then(parse),
+    askSonar(system, prompt, 150).then(parse),
+  ]);
+  const pick = (field: keyof Profile, ok: (v: string) => boolean = Boolean) =>
+    answers.map((a) => a?.[field] ?? "").find(ok) || fallback[field];
+  return {
+    company: pick("company"),
+    product: pick("product", (v) => Boolean(v) && !isVagueProduct(v)),
+    region: pick("region"),
+  };
+}
+
+function parse(answer: { text: string } | null): Partial<Profile> | null {
   try {
     const json = JSON.parse(answer?.text.match(/\{[\s\S]*\}/)?.[0] ?? "");
     const clean = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
-    return {
-      company: clean(json.company, 60) || fallback.company,
-      product: clean(json.product, 60) || fallback.product,
-      region: clean(json.region, 60) || fallback.region,
-    };
+    return { company: clean(json.company, 60), product: clean(json.product, 60), region: clean(json.region, 60) };
   } catch {
-    return fallback;
+    return null;
   }
 }

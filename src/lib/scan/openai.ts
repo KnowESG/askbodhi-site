@@ -1,11 +1,13 @@
 /**
  * One ChatGPT answer with web search (OpenAI Responses API), the way a buyer gets it in ChatGPT.
+ * Without web search it is a fast plain answer, for reading facts from text we already have.
  * Returns null when not configured or on any failure. The model can be changed with OPENAI_SCAN_MODEL.
  */
 export async function askChatGpt(
   system: string,
   question: string,
-  maxTokens = 1500
+  maxTokens = 1500,
+  webSearch = true
 ): Promise<{ text: string; citations: string[] } | null> {
   const apiKey = process.env.OPENAI_API_KEY;
   if (!apiKey) return null;
@@ -19,7 +21,7 @@ export async function askChatGpt(
         headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
         body: JSON.stringify({
           model: process.env.OPENAI_SCAN_MODEL || "gpt-5.4-mini",
-          tools: [{ type: "web_search" }],
+          tools: webSearch ? [{ type: "web_search" }] : [],
           instructions: system,
           input: question,
           reasoning: { effort: "low" },
