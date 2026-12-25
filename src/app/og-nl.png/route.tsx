@@ -4,9 +4,13 @@ export const dynamic = "force-static";
 
 export function GET() {
   return ogImage({
-    a: "Groeien zonder",
-    b: "verspilling.",
-    sub: "AI-first groeipartner voor het mkb: SEO, GEO en AI",
-    leaks: ["01 Zoekverkeer", "02 Conversie", "03 Bedrijfsvoering"],
+    a: "Meer klanten en\nminder handwerk,",
+    b: "met AI die voor uw\nbedrijf is gebouwd.",
+    sub: "Vinden kopers u? Doe de gratis scan.",
+    report: {
+      for: "Scanrapport voor", domain: "uwbedrijf.nl", example: "Voorbeeld",
+      heading: "Hier missen kopers u", biggest: "Pak dit eerst aan",
+      rows: [["Google", "Top 3: u 4 zoekwoorden, concurrent 31"], ["AI-antwoorden", "Genoemd bij 0 van 5 vragen"], ["Mobiele website", "Laadt in 4,8 seconden"]],
+    },
   });
 }

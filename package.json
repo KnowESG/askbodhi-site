@@ -6,9 +6,12 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check:messages": "node scripts/check-messages.mjs",
+    "verify": "tsc --noEmit && node scripts/check-messages.mjs && node scripts/check-contrast.mjs && next build"
   },
   "dependencies": {
+    "@vercel/analytics": "^1.6.1",
     "framer-motion": "^12.38.0",
     "next": "16.2.3",
     "next-intl": "^4.9.1",

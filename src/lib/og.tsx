@@ -31,10 +31,16 @@ export function Mark({ size }: { size: number }) {
   );
 }
 
-export async function ogImage(copy: { a: string; b: string; sub: string; leaks: string[] }) {
-  const display = `AskBodhi.ai${copy.a}${copy.b}`;
-  const body = `${copy.sub}`;
-  const mono = copy.leaks.join("");
+export async function ogImage(copy: {
+  a: string;
+  b: string;
+  sub: string;
+  report: { for: string; domain: string; example: string; heading: string; biggest: string; rows: Array<[topic: string, evidence: string]> };
+}) {
+  const { report } = copy;
+  const display = `AskBodhi.ai${copy.a}${copy.b}${report.heading}`;
+  const body = [copy.sub, report.for, " ", report.domain, report.example, report.biggest, ...report.rows.flat()].join("");
+  const mono = "0123456789/,.";
   const [lora, sans, geist] = await Promise.all([
     googleFont("Lora", 700, display),
     googleFont("Instrument Sans", 500, body),
@@ -50,33 +56,47 @@ export async function ogImage(copy: { a: string; b: string; sub: string; leaks: 
     (
       <div
         style={{
-          width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between",
-          background: "#FAFAF9", padding: "64px 72px", borderBottom: "10px solid #0F766E",
+          width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "space-between",
+          background: "#FAFAF9", padding: "0 64px", borderBottom: "10px solid #0F766E",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 14, fontFamily: "Lora", fontSize: 34, color: "#1C1917" }}>
-          <Mark size={56} />
-          <div style={{ display: "flex" }}>
-            AskBodhi<span style={{ color: "#0F766E" }}>.ai</span>
+        <div style={{ display: "flex", flexDirection: "column", width: 530 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 14, fontFamily: "Lora", fontSize: 38, color: "#1C1917" }}>
+            <Mark size={62} />
+            <div style={{ display: "flex" }}>
+              AskBodhi<span style={{ color: "#0F766E" }}>.ai</span>
+            </div>
           </div>
-        </div>
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ display: "flex", flexDirection: "column", fontFamily: "Lora", fontSize: 96, lineHeight: 1.02, letterSpacing: -2, color: "#1C1917" }}>
-            <span>{copy.a}</span>
-            <span style={{ color: "#0F766E" }}>{copy.b}</span>
+          <div style={{ display: "flex", flexDirection: "column", marginTop: 36, fontFamily: "Lora", fontSize: 54, lineHeight: 1.1, letterSpacing: -1.5, color: "#1C1917" }}>
+            {/* "\n" in a or b marks a fixed line break, so the headline never breaks mid-phrase */}
+            {copy.a.split("\n").map((line) => <span key={line}>{line}</span>)}
+            {copy.b && copy.b.split("\n").map((line) => <span key={line} style={{ color: "#0F766E" }}>{line}</span>)}
           </div>
-          <div style={{ marginTop: 18, fontFamily: "Instrument Sans", fontSize: 30, color: "#44403C" }}>{copy.sub}</div>
+          <div style={{ display: "flex", marginTop: 26, fontFamily: "Instrument Sans", fontSize: 28, lineHeight: 1.4, color: "#44403C" }}>{copy.sub}</div>
         </div>
-        <div style={{ display: "flex", gap: 14 }}>
-          {copy.leaks.map((l) => (
-            <div
-              key={l}
-              style={{
-                fontFamily: "Geist Mono", fontSize: 20, color: "#9A3412", background: "#FFF7ED",
-                border: "1px solid #FDBA74", borderRadius: 999, padding: "8px 18px",
-              }}
-            >
-              {l}
+        <div
+          style={{
+            display: "flex", flexDirection: "column", width: 500, background: "#FFFFFF", border: "1px solid #E7E5E4",
+            borderRadius: 20, padding: "30px 32px", fontFamily: "Instrument Sans", color: "#1C1917",
+          }}
+        >
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: 20, color: "#57534E" }}>
+            <span>{`${report.for} ${report.domain}`}</span>
+            <span style={{ fontSize: 18, border: "1px solid #78716C", borderRadius: 999, padding: "2px 12px" }}>{report.example}</span>
+          </div>
+          <div style={{ display: "flex", marginTop: 14, fontFamily: "Lora", fontSize: 35 }}>{report.heading}</div>
+          {/* Evidence per topic, like the real report: no scores. */}
+          {report.rows.map(([topic, evidence], i) => (
+            <div key={topic} style={{ display: "flex", flexDirection: "column", marginTop: 18, paddingTop: 16, borderTop: "1px solid #E7E5E4" }}>
+              <div style={{ display: "flex", alignItems: "center", fontSize: 22, fontWeight: 500 }}>
+                <span style={{ whiteSpace: "nowrap" }}>{topic}</span>
+                {i === 0 && (
+                  <span style={{ marginLeft: 10, fontSize: 16, whiteSpace: "nowrap", color: "#C2410C", background: "#FFF7ED", borderRadius: 6, padding: "2px 8px" }}>
+                    {report.biggest}
+                  </span>
+                )}
+              </div>
+              <div style={{ display: "flex", marginTop: 6, fontSize: 19, color: "#44403C" }}>{evidence}</div>
             </div>
           ))}
         </div>

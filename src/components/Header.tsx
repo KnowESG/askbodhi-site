@@ -5,12 +5,13 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import LanguageSwitcher from "./LanguageSwitcher";
 import LogoMark from "./LogoMark";
+import CallLink from "./CallLink";
 
 const ANCHORS = [
-  { href: "/#leaks", key: "leaks" },
-  { href: "/#approach", key: "approach" },
+  { href: "/#services", key: "services" },
   { href: "/#engine", key: "engine" },
-  { href: "/#clients", key: "clients" },
+  { href: "/#maatwerk", key: "custom" },
+  { href: "/#results", key: "results" },
   { href: "/#faq", key: "faq" },
 ] as const;
 
@@ -38,6 +39,9 @@ export default function Header() {
 
         <div className="ab-header__right">
           <LanguageSwitcher />
+          <CallLink place="header" className="ab-header__call">
+            {t("call")}
+          </CallLink>
           <Link href="/assessment" className="ab-header__cta">
             {t("cta")}
           </Link>
@@ -66,6 +70,9 @@ export default function Header() {
           <Link href="/assessment" className="ab-header__cta" onClick={() => setOpen(false)}>
             {t("cta")}
           </Link>
+          <CallLink place="menu" className="ab-mobile__contact" onClick={() => setOpen(false)}>
+            {t("call")}
+          </CallLink>
         </div>
       )}
     </header>

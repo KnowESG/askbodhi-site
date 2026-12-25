@@ -1,52 +1,37 @@
 import { NextResponse } from "next/server";
+import { cleanText, deliverLead, isEmail, sourceLine } from "@/lib/leads";
 
-/**
- * POST /api/contact
- * Receives contact form submissions (name, email, website, message).
- *
- * Currently logs to server console and returns success.
- * TODO: Wire to an email service (Resend, SendGrid, or Formspree)
- *       using CONTACT_FORM_API_KEY / CONTACT_FORM_ENDPOINT env vars.
- */
+/** POST /api/contact: contact form submissions. */
 export async function POST(request: Request) {
-  try {
-    const body = await request.json();
-    const { name, email, website, message } = body;
+  const body = await request.json().catch(() => null);
 
-    // Basic validation
-    if (!name || !email || !website) {
-      return NextResponse.json(
-        { error: "Name, email, and website are required." },
-        { status: 400 }
-      );
-    }
+  const name = cleanText(body?.name);
+  const email = cleanText(body?.email, 254);
+  const website = cleanText(body?.website, 300);
+  const message = cleanText(body?.message, 5000);
 
-    // Log submission (visible in Vercel function logs)
-    console.log("[Contact Form Submission]", {
-      name,
-      email,
-      website,
-      message: message || "(no message)",
-      timestamp: new Date().toISOString(),
-    });
-
-    // TODO: Send via email service when CONTACT_FORM_ENDPOINT is configured
-    // const endpoint = process.env.CONTACT_FORM_ENDPOINT;
-    // const apiKey = process.env.CONTACT_FORM_API_KEY;
-    // if (endpoint && apiKey) {
-    //   await fetch(endpoint, {
-    //     method: "POST",
-    //     headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
-    //     body: JSON.stringify({ name, email, website, message }),
-    //   });
-    // }
-
-    return NextResponse.json({ success: true });
-  } catch {
-    console.error("[Contact Form Error]", "Failed to process submission");
+  if (!name || !website || !isEmail(email)) {
     return NextResponse.json(
-      { error: "Failed to process submission." },
-      { status: 500 }
+      { error: "Name, a valid email and website are required." },
+      { status: 400 }
     );
   }
+
+  const delivered = await deliverLead({
+    source: "contact",
+    title: `${name} (${website})`,
+    email,
+    fields: [
+      { label: "Name", value: name },
+      { label: "Email", value: email },
+      { label: "Website", value: website },
+      { label: "Message", value: message },
+      { label: "Came from", value: sourceLine(body?.source) },
+    ],
+  });
+
+  if (!delivered) {
+    return NextResponse.json({ error: "Message could not be delivered." }, { status: 502 });
+  }
+  return NextResponse.json({ success: true });
 }

@@ -1,17 +1,18 @@
 # AskBodhi
 
-> AskBodhi (askbodhi.ai) is an AI-first growth partner for Dutch SMEs, a trade name of 64 B.V. in Hilversum, the Netherlands. It finds where a company loses money and time and fixes it in a fixed order: findability in Google and AI assistants (SEO, GEO, SEA), a client-owned digital colleague called the Bodhi Engine, and cutting work that adds no value (process optimisation with AI).
+> More customers and less manual work, with AI built for your business. AskBodhi (askbodhi.ai) helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT, Perplexity and Google AI Overviews (SEO and GEO); an AI colleague of their own; and custom work: software built end to end, from internal tools to complete SaaS products. A trade name of 64 B.V. in Hilversum, the Netherlands.
 
 Key facts:
-- Market: small and mid-sized companies in the Netherlands, often without their own marketing or IT team. Website in Dutch and English.
-- Order of work: months 1–6 search and AI findability; from month 7 the Bodhi Engine; then process optimisation once growth is proven.
-- Terms: nine-month term with a written-notice exit after three months. Partnerships from approx. €2,450 a month excl. VAT.
-- The client owns the Bodhi Engine, its content and its data. AskBodhi sells no software licences.
-- Not offered: standalone audits, ad management on its own, social media, logo design, one-off articles.
+- Three offers: getting found in Google and AI (SEO and GEO), an AI colleague of your own, and custom work (custom software: SaaS products, web apps and client portals, internal systems, integrations and AI agents). Clients can start with any of the three.
+- AI colleague (technology: the Bodhi Engine): no enquiry lost (checked daily), answers from your own numbers with the source, website changes in plain words with a preview to approve, competitors in view, and a weekly check whether Google and ChatGPT name you. Nothing goes live without approval.
+- Custom work: a fixed price up front; the client owns it once paid. Examples: an approval step built into an adviser's website, lead tracking fixed for a publishing group.
+- Prices (excl. VAT): growth partnership months 1–6 from €2,450 a month, then €1,950 a month; nine months, cancel in month three, no automatic renewal. Custom work: fixed price.
+- Market: Dutch SMEs, often without their own marketing or IT team. Based in Hilversum. Website in Dutch and English.
+- Not offered: ad management, standalone audits, social media, logo design, one-off articles.
 
 ## Pages
-- [Homepage (Dutch)](https://askbodhi.ai/nl): Groeien zonder verspilling. Approach, Bodhi Engine, clients, FAQ
-- [Homepage (English)](https://askbodhi.ai/en): Grow without the waste. Approach, Bodhi Engine, clients, FAQ
-- [Free scan](https://askbodhi.ai/nl/assessment): twelve questions on search, AI visibility and operations
-- [Intro call](https://askbodhi.ai/nl/contact)
+- [Homepage (Dutch)](https://askbodhi.ai/nl): Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd.
+- [Homepage (English)](https://askbodhi.ai/en): More customers and less manual work, with AI built for your business.
+- [Free scan](https://askbodhi.ai/nl/assessment): free, about a minute; measures Google rankings, whether AI assistants name the company for five buyer questions, and mobile speed, with evidence per topic
+- [Book a call](https://askbodhi.ai/nl/contact)
 - [Company details](https://askbodhi.ai/nl/colofon): 64 B.V., KvK 42104155, VAT NL869749481B01

@@ -4,9 +4,13 @@ export const dynamic = "force-static";
 
 export function GET() {
   return ogImage({
-    a: "Grow without",
-    b: "the waste.",
-    sub: "AI-first growth partner for Dutch SMEs: SEO, GEO and AI",
-    leaks: ["01 Search traffic", "02 Conversion", "03 Operations"],
+    a: "More customers and\nless manual work,",
+    b: "with AI built for\nyour business.",
+    sub: "Do buyers find you? Take the free scan.",
+    report: {
+      for: "Scan report for", domain: "yourcompany.com", example: "Example",
+      heading: "Where buyers miss you", biggest: "Tackle this first",
+      rows: [["Google", "Top 3: you 4 keywords, competitor 31"], ["AI answers", "Named in 0 of 5 questions"], ["Mobile website", "Loads in 4.8 seconds"]],
+    },
   });
 }

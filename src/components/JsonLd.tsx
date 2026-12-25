@@ -21,46 +21,48 @@ function Script({ data }: { data: unknown }) {
 
 const copy = {
   nl: {
+    slogan: "Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd.",
     orgDescription:
-      "AskBodhi is een AI-first groeipartner voor het Nederlandse mkb. We vinden waar een bedrijf geld en tijd verliest en dichten het, in vaste volgorde: vindbaarheid in Google en AI-assistenten (SEO, GEO, SEA), een eigen digitale collega (de Bodhi Engine) en het schrappen van werk zonder waarde.",
-    serviceName: "AI-first groeipartnerschap",
+      "AskBodhi helpt het Nederlandse mkb groeien met drie dingen: gevonden worden in Google en AI-assistenten zoals ChatGPT (SEO en GEO), een eigen AI-collega die het bedrijf zelf bezit, en maatwerk: software van begin tot eind, van interne tool tot SaaS-product. Meestal begint het bij vindbaarheid; een AI-collega of maatwerk kan ook los.",
+    serviceName: "Vindbaarheid, AI-collega en maatwerk",
     services: [
       {
-        name: "Stop de verspilling in zoeken",
+        name: "Gevonden worden in Google en AI",
         description:
-          "Diagnose van welk verkeer omzet oplevert, daarna vindbaarheid in Google en in AI-assistenten zoals ChatGPT en Perplexity (SEO, GEO). Advertenties alleen waar ze zich terugverdienen.",
+          "SEO en GEO: techniek, pagina's en autoriteit voor betere posities in Google, en genoemd worden in ChatGPT, Perplexity en Google AI Overviews. Plus conversie en advies over wanneer advertenties zich terugverdienen.",
       },
       {
-        name: "De Bodhi Engine",
+        name: "AI-collega",
         description:
-          "Een digitale collega, gebouwd en getraind op het bedrijf van de klant. Schrijft concepten, volgt posities en AI-vermeldingen en rapporteert maandelijks. Eigendom van de klant.",
+          "Een AI-agent die AskBodhi bouwt en traint op de gegevens van het bedrijf (techniek: de Bodhi Engine). Controleert elke dag of aanvragen aankomen, beantwoordt vragen over de eigen cijfers met de bron erbij, maakt websitewijzigingen klaar ter goedkeuring, houdt concurrenten in beeld en meet elke week of Google en ChatGPT het bedrijf noemen. Niets gaat live zonder akkoord; de klant bezit het."
       },
       {
-        name: "Schrap wat geen waarde toevoegt",
+        name: "Maatwerk: software op maat",
         description:
-          "Procesoptimalisatie met AI: werk zonder waarde verdwijnt of gaat naar AI, wat blijft wordt eenvoudiger.",
+          "Software van begin tot eind: SaaS-producten, webapps en klantportalen, interne systemen, koppelingen en AI-agents. Gebouwde voorbeelden: een goedkeuringsstap in de website van een adviseur en leadmeting voor een uitgeversgroep. Vaste prijs na een gesprek; na betaling eigendom van de klant. Kan los, zonder SEO-traject."
       },
     ],
   },
   en: {
+    slogan: "More customers and less manual work, with AI built for your business.",
     orgDescription:
-      "AskBodhi is an AI-first growth partner for Dutch SMEs. We find where a company loses money and time and fix it in a fixed order: findability in Google and AI assistants (SEO, GEO, SEA), a digital colleague of its own (the Bodhi Engine), and cutting work that adds no value.",
-    serviceName: "AI-first growth partnership",
+      "AskBodhi helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT (SEO and GEO), an AI colleague the company owns, and custom work: software built end to end, from internal tools to SaaS products. It usually starts with findability; an AI colleague or custom work can also start on its own.",
+    serviceName: "Findability, AI colleague and custom work",
     services: [
       {
-        name: "Stop the waste in search",
+        name: "Get found in Google and AI",
         description:
-          "A diagnosis of which traffic brings in revenue, then findability in Google and in AI assistants such as ChatGPT and Perplexity (SEO, GEO). Ads only where they pay for themselves.",
+          "SEO and GEO: technical work, pages and authority for better Google rankings, and being named in ChatGPT, Perplexity and Google AI Overviews. Plus conversion, and advice on when ads pay for themselves.",
       },
       {
-        name: "The Bodhi Engine",
+        name: "AI colleague",
         description:
-          "A digital colleague built and trained on the client's business. Drafts content, tracks rankings and AI mentions, and reports monthly. Owned by the client.",
+          "An AI agent AskBodhi builds and trains on the company's data (technology: the Bodhi Engine). It checks every day that enquiries arrive, answers questions about the company's own numbers with the source, prepares website changes for approval, keeps competitors in view and measures every week whether Google and ChatGPT name the company. Nothing goes live without approval; the client owns it."
       },
       {
-        name: "Cut what adds no value",
+        name: "Custom work: custom software",
         description:
-          "Process optimisation with AI: work that adds no value disappears or goes to AI, and what stays gets simpler.",
+          "Software built end to end: SaaS products, web apps and client portals, internal systems, integrations and AI agents. Built examples: an approval step in an adviser's website and lead tracking for a publishing group. Fixed price after a conversation; owned by the client once paid. Can start on its own, without an SEO project."
       },
     ],
   },
@@ -87,6 +89,7 @@ export function SiteJsonLd({ locale }: { locale: string }) {
           height: 512,
         },
         image: `${SITE_URL}/og-${locale === "nl" ? "nl" : "en"}.png`,
+        slogan: c.slogan,
         description: c.orgDescription,
         email: COMPANY.email,
         vatID: COMPANY.vat,
@@ -108,10 +111,9 @@ export function SiteJsonLd({ locale }: { locale: string }) {
         knowsAbout: [
           "Search Engine Optimization",
           "Generative Engine Optimization",
-          "Search Engine Advertising",
           "AI search visibility",
-          "Process optimisation",
-          "AI automation for SMEs",
+          "AI agents for SMEs",
+          "Process automation with AI",
         ],
         contactPoint: {
           "@type": "ContactPoint",
