@@ -21,7 +21,7 @@ export default function Footer() {
           <div className="ab-footer__brand">
             <Link href="/" className="ab-logo" aria-label="AskBodhi.ai">
               <LogoMark size={28} />
-              <span className="ab-logo__word" style={{ fontSize: 20 }}>
+              <span className="ab-logo__word" translate="no" style={{ fontSize: 20 }}>
                 AskBodhi<span>.ai</span>
               </span>
             </Link>

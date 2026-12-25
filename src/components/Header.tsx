@@ -24,7 +24,7 @@ export default function Header() {
       <div className="ab-wrap ab-header__bar">
         <Link href="/" className="ab-logo" aria-label={t("home")}>
           <LogoMark />
-          <span className="ab-logo__word">
+          <span className="ab-logo__word" translate="no">
             AskBodhi<span>.ai</span>
           </span>
         </Link>
