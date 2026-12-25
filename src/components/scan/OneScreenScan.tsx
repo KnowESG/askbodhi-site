@@ -158,7 +158,7 @@ export default function OneScreenScan({ initialWebsite = "" }: { initialWebsite?
         <div className="ab-wrap as-header__bar">
           <Link href="/" className="ab-logo" aria-label={nav("home")}>
             <LogoMark />
-            <span className="ab-logo__word">AskBodhi<span>.ai</span></span>
+            <span className="ab-logo__word" translate="no">AskBodhi<span>.ai</span></span>
           </Link>
           <Link href="/" className="as-close" aria-label={nav("close")}>
             <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">

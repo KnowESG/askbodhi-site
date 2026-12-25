@@ -23,7 +23,7 @@ export default function LanguageSwitcher() {
   const t = useTranslations("nav");
 
   return (
-    <nav className="ab-lang" aria-label={t("languageLabel")}>
+    <nav className="ab-lang" aria-label={t("languageLabel")} translate="no">
       {LOCALES.map((l) =>
         l.code === locale ? (
           <span key={l.code} aria-current="true" lang={l.code} title={l.name}>
