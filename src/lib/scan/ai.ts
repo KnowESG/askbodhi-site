@@ -1,12 +1,14 @@
 import { isGeneric, rootDomain, sameSite } from "./generic-sites";
 import { isVagueProduct } from "./product";
+import { askChatGpt } from "./openai";
 import { askSonar } from "./perplexity";
-import type { AiData, AiQuestion, Profile } from "./types";
+import type { AiData, AiEngine, AiQuestion, Profile } from "./types";
 
 /*
  * Five questions a buyer could ask an AI assistant, WITHOUT the company's name.
  * We check whether the answer names the company or cites its website, and which
- * other websites it names instead. Uses Perplexity Sonar (web-grounded answers).
+ * other websites it names instead. Each question goes to ChatGPT (with web search) and to
+ * Perplexity Sonar, whichever has a key: the two assistants buyers use most for advice.
  */
 const QUESTIONS: Record<string, string[]> = {
   nl: [
@@ -54,12 +56,22 @@ function mentionsCompany(text: string, company: string, domain: string): boolean
   return name.length >= 4 && lower.includes(name);
 }
 
-async function ask(question: string, profile: Profile, domain: string, locale: string): Promise<AiQuestion | null> {
+const ASK: Record<AiEngine, typeof askSonar> = { chatgpt: askChatGpt, perplexity: askSonar };
+
+/** Assistants with a key, ChatGPT first (the one most buyers use). */
+export function aiEngines(): AiEngine[] {
+  const engines: AiEngine[] = [];
+  if (process.env.OPENAI_API_KEY) engines.push("chatgpt");
+  if (process.env.PERPLEXITY_API_KEY) engines.push("perplexity");
+  return engines;
+}
+
+async function ask(engine: AiEngine, question: string, profile: Profile, domain: string, locale: string): Promise<AiQuestion | null> {
   const system =
     locale === "nl"
       ? "Je bent een behulpzame assistent. Beantwoord de vraag van een koper in het Nederlands en noem concrete bedrijven met hun website."
       : "You are a helpful assistant. Answer the buyer's question and name specific companies with their websites.";
-  const answer = await askSonar(system, question, 500);
+  const answer = await ASK[engine](system, question, engine === "chatgpt" ? 1500 : 500);
   if (!answer) return null;
 
   const hosts = [
@@ -69,22 +81,31 @@ async function ask(question: string, profile: Profile, domain: string, locale: s
 
   const mentioned = mentionsCompany(answer.text, profile.company, domain) || hosts.some((h) => sameSite(h, domain));
   const named = [...new Set(hosts.filter((h) => !sameSite(h, domain) && !isGeneric(h)))].slice(0, 3);
-  return { question, mentioned, named };
+  return { question, engine, mentioned, named };
 }
 
 export async function measureAi(profile: Profile, domain: string, locale: string): Promise<AiData | null> {
-  if (!process.env.PERPLEXITY_API_KEY || isVagueProduct(profile.product)) return null;
-  // One retry per question: a single timeout should not cost the visitor two of five answers.
+  const engines = aiEngines();
+  if (!engines.length || isVagueProduct(profile.product)) return null;
+  const asked = buyerQuestions(profile, locale);
+  // A retry for Perplexity: a single timeout should not cost the visitor an answer.
   const results = await Promise.all(
-    buyerQuestions(profile, locale).map(async (q, i) => {
-      // Spread the five questions out a little, so they don't arrive as one burst.
-      await new Promise((r) => setTimeout(r, i * 400));
-      return (await ask(q, profile, domain, locale)) ?? ask(q, profile, domain, locale);
-    })
+    engines.flatMap((engine) =>
+      asked.map(async (q, i) => {
+        // Spread the questions out a little, so they don't arrive at one assistant as one burst.
+        await new Promise((r) => setTimeout(r, i * 400));
+        const first = await ask(engine, q, profile, domain, locale);
+        // ChatGPT with web search takes ~10 s; a second try would not fit in the 60 s the scan may take.
+        return first ?? (engine === "perplexity" ? ask(engine, q, profile, domain, locale) : null);
+      })
+    )
   );
-  const questions = results.filter((r): r is AiQuestion => r !== null);
-  // Fewer than three answers is too little to say anything about.
-  if (questions.length < 3) return null;
+  // Keep an assistant only when it answered at least three of the five: fewer is too little to say anything about.
+  const questions = engines.flatMap((engine) => {
+    const answers = results.filter((r): r is AiQuestion => r !== null && r.engine === engine);
+    return answers.length >= 3 ? answers : [];
+  });
+  if (!questions.length) return null;
 
   const counts = new Map<string, number>();
   for (const q of questions) for (const d of q.named) counts.set(d, (counts.get(d) ?? 0) + 1);

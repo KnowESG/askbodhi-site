@@ -6,11 +6,14 @@ import CallLink from "@/components/CallLink";
 import WhatsAppLink from "@/components/WhatsAppLink";
 import { trackEvent } from "@/lib/events";
 import { findLeaks, type Leak } from "@/lib/scan/findings";
-import type { Part, PublicScan } from "@/lib/scan/types";
+import type { AiEngine, Part, PublicScan } from "@/lib/scan/types";
 import "@/components/scan-report.css";
 import "./scan.css";
 
 const CHOICES = ["leads", "ads", "ai", "time"] as const;
+
+/** Product names, the same in every language. */
+const ENGINE_NAME: Record<AiEngine, string> = { chatgpt: "ChatGPT", perplexity: "Perplexity" };
 
 /** The scan report. Updates itself until every topic is measured or has failed. */
 export default function ScanReportView({ initial }: { initial: PublicScan }) {
@@ -37,6 +40,7 @@ export default function ScanReportView({ initial }: { initial: PublicScan }) {
   const num = (n: number) => new Intl.NumberFormat(locale === "nl" ? "nl-NL" : "en-GB").format(n);
   const sec = (n: number) => new Intl.NumberFormat(locale === "nl" ? "nl-NL" : "en-GB", { maximumFractionDigits: 1 }).format(n);
   const leaks = findLeaks(scan);
+  const aiAnswers = scan.ai.status === "ok" ? scan.ai.data.questions : [];
 
   // One line per problem.
   const leakText = (l: Leak) => {
@@ -128,17 +132,26 @@ export default function ScanReportView({ initial }: { initial: PublicScan }) {
                 <>
                   <p>{t("ai.summary", { mentioned: scan.ai.data.mentionedCount, asked: scan.ai.data.questions.length })}</p>
                   <ul className="osr__qs">
-                    {scan.ai.data.questions.map((q) => (
-                      <li key={q.question}>
-                        <span className="osr__q">{q.question}</span>
-                        <span className="osr__a">
-                          <span className={q.mentioned ? "osr__yes" : "osr__no"}>{q.mentioned ? t("ai.yes") : t("ai.no")}</span>
-                          {q.named.length > 0 && <span>{t("ai.instead", { list: q.named.join(", ") })}</span>}
-                        </span>
+                    {[...new Set(aiAnswers.map((q) => q.question))].map((question) => (
+                      <li key={question}>
+                        <span className="osr__q">{question}</span>
+                        {aiAnswers
+                          .filter((q) => q.question === question)
+                          .map((q) => (
+                            <span className="osr__a" key={q.engine ?? "perplexity"}>
+                              <span className="osr__engine">{ENGINE_NAME[q.engine ?? "perplexity"]}</span>
+                              <span className={q.mentioned ? "osr__yes" : "osr__no"}>{q.mentioned ? t("ai.yes") : t("ai.no")}</span>
+                              {q.named.length > 0 && <span>{t("ai.instead", { list: q.named.join(", ") })}</span>}
+                            </span>
+                          ))}
                       </li>
                     ))}
                   </ul>
-                  <p className="osr__source">{t("ai.source")}</p>
+                  <p className="osr__source">
+                    {t("ai.source", {
+                      engines: [...new Set(aiAnswers.map((q) => ENGINE_NAME[q.engine ?? "perplexity"]))].join(" & "),
+                    })}
+                  </p>
                 </>
               )}
               {scan.ai.status === "failed" && <p>{t("notMeasuredText")}</p>}

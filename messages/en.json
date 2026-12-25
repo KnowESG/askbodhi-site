@@ -509,8 +509,8 @@
       "notMeasuredText": "Not measured in this scan. We'll look at it on the call.",
       "measuring": "measuring…",
       "leak": {
-        "ai": "AI names you in {mentioned} of {asked} buyer questions.",
-        "aiCompetitor": "AI names you in {mentioned} of {asked} buyer questions, but names {competitor}.",
+        "ai": "AI names you in {mentioned} of {asked} answers.",
+        "aiCompetitor": "AI names you in {mentioned} of {asked} answers, but names {competitor}.",
         "google": "You have {top3} keywords in Google's top 3.",
         "googleCompetitor": "Google top 3: you {top3} keywords, {competitor} {competitorTop3}.",
         "speed": "Your homepage loads in {seconds} s; under 2.5 s is good."
@@ -523,11 +523,11 @@
       },
       "ai": {
         "title": "AI answers",
-        "summary": "AI names you in {mentioned} of {asked} buyer questions, asked without your company name.",
+        "summary": "AI names you in {mentioned} of {asked} answers to buyer questions, asked without your company name.",
         "yes": "Names you",
         "no": "Doesn't name you",
         "instead": "Names: {list}",
-        "source": "Source: Perplexity, an AI assistant that searches the web."
+        "source": "Source: {engines}, AI assistants that search the web."
       },
       "speed": {
         "title": "Mobile website",

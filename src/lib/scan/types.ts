@@ -29,8 +29,14 @@ export type SpeedData = {
   score: number;
 };
 
+/** The AI assistants the buyer questions are put to. */
+export type AiEngine = "chatgpt" | "perplexity";
+
+/** One answer: one buyer question, asked to one assistant. */
 export type AiQuestion = {
   question: string;
+  /** Missing in reports made before ChatGPT was added: those were all Perplexity. */
+  engine?: AiEngine;
   /** True when the answer names the company or links to its website. */
   mentioned: boolean;
   /** Other websites the answer named or cited (max 3). */
@@ -38,6 +44,7 @@ export type AiQuestion = {
 };
 
 export type AiData = {
+  /** Every answer (question × assistant). */
   questions: AiQuestion[];
   mentionedCount: number;
   /** Website named most often instead of the company. */

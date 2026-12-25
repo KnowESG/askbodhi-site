@@ -509,8 +509,8 @@
       "notMeasuredText": "Niet gemeten in deze scan. We bekijken dit in het gesprek.",
       "measuring": "wordt gemeten…",
       "leak": {
-        "ai": "AI noemt u bij {mentioned} van {asked} koopvragen.",
-        "aiCompetitor": "AI noemt u bij {mentioned} van {asked} koopvragen, {competitor} wel.",
+        "ai": "AI noemt u in {mentioned} van {asked} antwoorden.",
+        "aiCompetitor": "AI noemt u in {mentioned} van {asked} antwoorden, {competitor} wel.",
         "google": "U heeft {top3} zoekwoorden in de top 3 van Google.",
         "googleCompetitor": "Top 3 in Google: u {top3} zoekwoorden, {competitor} {competitorTop3}.",
         "speed": "Uw homepage laadt in {seconds} s; onder 2,5 s is goed."
@@ -523,11 +523,11 @@
       },
       "ai": {
         "title": "AI-antwoorden",
-        "summary": "AI noemt u bij {mentioned} van {asked} koopvragen, gesteld zonder uw bedrijfsnaam.",
+        "summary": "AI noemt u in {mentioned} van {asked} antwoorden op koopvragen, gesteld zonder uw bedrijfsnaam.",
         "yes": "Noemt u",
         "no": "Noemt u niet",
         "instead": "Noemt wel: {list}",
-        "source": "Bron: Perplexity, een AI-assistent die op het web zoekt."
+        "source": "Bron: {engines}, AI-assistenten die op het web zoeken."
       },
       "speed": {
         "title": "Mobiele website",
