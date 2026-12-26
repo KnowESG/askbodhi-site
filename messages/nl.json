@@ -26,7 +26,7 @@
     }
   },
   "nav": {
-    "services": "Wat we doen",
+    "found": "Vindbaarheid",
     "engine": "AI-collega",
     "results": "Resultaten",
     "faq": "Vragen",
@@ -109,7 +109,7 @@
           "text": "U verschijnt waar kopers zoeken, ook in ChatGPT.",
           "link": {
             "label": "Meer over vindbaarheid",
-            "href": "/assessment"
+            "href": "/#vindbaar"
           }
         },
         {
@@ -130,6 +130,39 @@
         }
       ]
     },
+    "found": {
+      "title": "Gevonden worden in Google en AI",
+      "lead": "Kopers zoeken eerst. Wij zorgen dat ze u vinden, in Google en in AI-antwoorden.",
+      "partsLabel": "Wat we doen",
+      "parts": [
+        {
+          "title": "Meten waar u staat",
+          "text": "Uw posities in Google, wat AI over u zegt en hoe snel uw site is."
+        },
+        {
+          "title": "Uw website op orde",
+          "text": "Snel op mobiel. Google en AI kunnen elke pagina lezen."
+        },
+        {
+          "title": "Antwoord op koopvragen",
+          "text": "Pagina's die de vragen van kopers beantwoorden, in hun woorden."
+        },
+        {
+          "title": "Genoemd door AI",
+          "text": "Zodat ChatGPT, Perplexity en Google AI Overviews u noemen als aanbieder."
+        }
+      ],
+      "sourcesLabel": "We meten met",
+      "sources": [
+        "Google Search Console",
+        "Ahrefs",
+        "Google PageSpeed",
+        "ChatGPT",
+        "Perplexity"
+      ],
+      "note": "Elke maand ziet u wat we deden en wat het opleverde.",
+      "scan": "Zie eerst waar u nu staat"
+    },
     "engine": {
       "title": "Uw AI-collega, gebouwd op uw gegevens",
       "lead": "Zo werkt het in uw bedrijf, van zoekvraag tot klant.",
@@ -148,7 +181,7 @@
         {
           "stage": "De aanvraag komt binnen",
           "does": "Controleert dagelijks of elke aanvraag aankomt. Mist er één, dan hoort u het.",
-          "gain": "Geen aanvraag en geen omzet kwijt.",
+          "gain": "Een kapot formulier ziet u binnen een dag.",
           "example": "Uw formulier valt een nacht uit. U hoort het dezelfde ochtend."
         },
         {
@@ -210,7 +243,7 @@
     },
     "working": {
       "title": "Zo werken we samen",
-      "intro": "U kunt ook met een AI-collega of maatwerk beginnen.",
+      "intro": "Elke samenwerking begint met de diagnose, ook bij een AI-collega of maatwerk.",
       "steps": [
         {
           "when": "Maand 1",
@@ -324,25 +357,6 @@
           "now": "Ze zien welke kanalen echte klanten opleveren."
         }
       ],
-      "stepsLabel": "Zo gaat het",
-      "steps": [
-        {
-          "title": "Gesprek",
-          "text": "U vertelt wat u wilt bereiken. Wij stellen vragen."
-        },
-        {
-          "title": "Voorstel",
-          "text": "Wat we bouwen, de vaste prijs en de planning."
-        },
-        {
-          "title": "Ontwerp en bouw",
-          "text": "U ziet tussendoor wat er staat en test mee."
-        },
-        {
-          "title": "Live en van u",
-          "text": "Het gaat live. De code en de gegevens zijn van u."
-        }
-      ],
       "ctaText": "Vertel wat u wilt bouwen. Na één gesprek weet u of en hoe het kan.",
       "call": "Plan een gesprek",
       "whatsapp": "WhatsApp ons",
@@ -355,7 +369,7 @@
     "serviceLinks": [
       {
         "name": "Gevonden worden in Google en AI",
-        "href": "/#services"
+        "href": "/#vindbaar"
       },
       {
         "name": "Uw eigen AI-collega",

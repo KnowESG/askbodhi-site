@@ -42,3 +42,6 @@ next-env.d.ts
 
 # Local test pages (phone frame, screenshot frame): never commit
 public/__*.html
+
+# Written by `next dev` (Next.js 16.5+); not part of this repo
+AGENTS.md

@@ -84,6 +84,10 @@
 
 /* ---------- 4 AI colleague ---------- */
 .hp-engine { background: var(--color-white); }
+.hp-found__num { display: block; font-family: var(--font-mono); font-size: 14px; color: var(--color-teal); margin-bottom: 10px; }
+.hp-found__sources { margin-top: 24px; }
+.hp-found__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--color-stone-200); }
+.hp-found__foot p { margin: 0; font-size: 17px; color: var(--color-stone-700); }
 .hp-engine__head { max-width: 720px; }
 
 /* End-to-end impact: one buyer's path, what the colleague does, what it brings */
@@ -217,20 +221,9 @@
 .hp-cases__problem dd { color: var(--color-ember-text); }
 .hp-cases__now dt, .hp-cases__now dd { color: var(--color-teal); font-weight: 600; }
 /* How it goes: four steps joined by a line */
-.hp-build { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; position: relative; }
-.hp-build::before { content: ""; position: absolute; left: 18px; right: calc((100% - 72px) / 4 - 18px); top: 18px; height: 1.5px; background: var(--color-teal); transform-origin: left; }
-.hp-build li { position: relative; }
-.hp-build__num { width: 36px; height: 36px; box-sizing: border-box; border: 1.5px solid var(--color-teal); border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--color-bg); font-family: var(--font-mono); font-size: 15px; color: var(--color-teal); position: relative; margin-bottom: 14px; }
-.hp-build li:last-child .hp-build__num { background: var(--color-teal); color: var(--color-white); }
-.hp-build li:last-child h4 { color: var(--color-teal); }
-.hp-build p { margin: 6px 0 0; font-size: 16px; line-height: 1.5; color: var(--color-stone-700); }
 @media (max-width: 1000px) { .hp-kinds { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 900px) {
   .hp-cases { grid-template-columns: minmax(0, 1fr); }
-  .hp-build { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  .hp-build::before { left: 17px; right: auto; top: 18px; bottom: 18px; width: 1.5px; height: auto; transform-origin: top; }
-  .hp-build li { padding-left: 56px; }
-  .hp-build__num { position: absolute; left: 0; top: -6px; margin: 0; }
 }
 @media (max-width: 560px) {
   .hp-kinds { grid-template-columns: minmax(0, 1fr); }
@@ -387,12 +380,10 @@
     .hp-num { animation: hp-pop linear both; animation-timeline: view(); animation-range: entry 30% cover 25%; }
 
     /* Custom work: tiles and cases slide in, the step line draws across */
-    .hp-kinds li, .hp-cases > li, .hp-build li { animation: hp-in linear both; animation-timeline: view(); animation-range: entry 15% cover 30%; }
-    .hp-kinds li:nth-child(2), .hp-build li:nth-child(2) { animation-range: entry 22% cover 33%; }
-    .hp-kinds li:nth-child(3), .hp-build li:nth-child(3) { animation-range: entry 29% cover 36%; }
-    .hp-kinds li:nth-child(4), .hp-build li:nth-child(4) { animation-range: entry 36% cover 39%; }
-    .hp-build::before { animation: hp-draw linear both; animation-timeline: view(); animation-range: entry 20% cover 45%; }
-    @media (max-width: 900px) { .hp-build::before { animation-name: hp-thread; } }
+    .hp-kinds li, .hp-cases > li { animation: hp-in linear both; animation-timeline: view(); animation-range: entry 15% cover 30%; }
+    .hp-kinds li:nth-child(2) { animation-range: entry 22% cover 33%; }
+    .hp-kinds li:nth-child(3) { animation-range: entry 29% cover 36%; }
+    .hp-kinds li:nth-child(4) { animation-range: entry 36% cover 39%; }
 
     /* How we work: the timeline lines draw left to right, the price follows */
     .hp-timeline li { position: relative; border-top-color: var(--color-stone-200); }

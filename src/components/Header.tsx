@@ -8,7 +8,7 @@ import LogoMark from "./LogoMark";
 import CallLink from "./CallLink";
 
 const ANCHORS = [
-  { href: "/#services", key: "services" },
+  { href: "/#vindbaar", key: "found" },
   { href: "/#engine", key: "engine" },
   { href: "/#maatwerk", key: "custom" },
   { href: "/#results", key: "results" },

@@ -77,7 +77,7 @@ async function sendEmailWithRetry(id: string, subject: string, replyTo: string, 
   }
 }
 
-async function kvCommand(command: (string | number)[]) {
+async function kvCommand<T = unknown>(command: (string | number)[]): Promise<T> {
   const url = process.env.KV_REST_API_URL;
   const token = process.env.KV_REST_API_TOKEN;
   if (!url || !token) throw new Error("not configured");
@@ -89,10 +89,37 @@ async function kvCommand(command: (string | number)[]) {
     signal: AbortSignal.timeout(TIMEOUT_MS),
   });
   if (!res.ok) throw new Error(`status ${res.status}`);
+  return ((await res.json()) as { result: T }).result;
 }
 
 async function storeLead(id: string, record: object) {
   await kvCommand(["SET", `lead:${id}`, JSON.stringify(record), "EX", RETENTION_SECONDS]);
+}
+
+/**
+ * Sends the emails that failed earlier, from the stored copy. Called every hour by /api/cron/leads.
+ * Returns how many were sent now and how many are still waiting.
+ */
+export async function resendUnsentLeads(): Promise<{ sent: number; waiting: number }> {
+  const ids = await kvCommand<string[]>(["SMEMBERS", "leads:unsent"]);
+  let sent = 0;
+  for (const id of ids ?? []) {
+    const raw = await kvCommand<string | null>(["GET", `lead:${id}`]);
+    const lead = raw ? (JSON.parse(raw) as { subject?: string; replyTo?: string; text?: string }) : null;
+    if (!lead?.subject || !lead.replyTo || !lead.text) {
+      // Expired or incomplete: nothing left to send.
+      await kvCommand(["SREM", "leads:unsent", id]);
+      continue;
+    }
+    try {
+      await sendEmail(id, lead.subject, lead.replyTo, lead.text);
+      await kvCommand(["SREM", "leads:unsent", id]);
+      sent++;
+    } catch (error) {
+      console.error(`[Lead] resend failed for ${id}: ${error instanceof Error ? error.message : "unknown"}`);
+    }
+  }
+  return { sent, waiting: (ids?.length ?? 0) - sent };
 }
 
 /** Returns true when the lead reached the inbox, the store, or both. */
@@ -119,11 +146,12 @@ export async function deliverLead(lead: {
 
   const results = await Promise.allSettled([
     sendEmailWithRetry(id, subject, lead.email, text),
-    storeLead(id, { source: lead.source, kind, receivedAt, fields }),
+    // subject, replyTo and text are kept so a failed email can be sent again later (resendUnsentLeads).
+    storeLead(id, { source: lead.source, kind, receivedAt, fields, subject, replyTo: lead.email, text }),
   ]);
 
-  // Stored but not emailed: nobody would notice. Keep the id on a list that is checked by hand
-  // (Upstash console: SMEMBERS leads:unsent), next to the error in the logs.
+  // Stored but not emailed: keep the id on a list. An hourly job (/api/cron/leads) sends it again
+  // until it goes through, so the team always gets the email, just later.
   if (results[0].status === "rejected" && results[1].status === "fulfilled") {
     await kvCommand(["SADD", "leads:unsent", id]).catch(() => undefined);
   }
