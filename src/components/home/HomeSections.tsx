@@ -18,8 +18,9 @@ import "./home.css";
  *   1 Hero            text + report sheet
  *   2 Problems        three columns divided by lines, one restrained illustration each
  *   3 What we do      three short cards that point to the sections below
+ *   3b Getting found  four parts, what we measure with, a link to the scan (#vindbaar)
  *   4 AI colleague    five jobs + approval diagram; then the mid-page call
- *   4b Custom work    two real examples, four steps, a call (#maatwerk)
+ *   4b Custom work    what we build, two real examples, a call (#maatwerk)
  *   5 Results         the one dark band: two figures and three one-line stories
  *   6 Working         timeline + the only price on the page (besides the FAQ answer)
  *   7 FAQ + final call
@@ -155,6 +156,48 @@ export async function Services({ locale }: { locale: string }) {
   );
 }
 
+/* ---------------- 3b Getting found ---------------- */
+
+export async function Found({ locale }: { locale: string }) {
+  const t = await getTranslations({ locale, namespace: "home.found" });
+  const parts = t.raw("parts") as Array<{ title: string; text: string }>;
+  const sources = t.raw("sources") as string[];
+  return (
+    <section id="vindbaar" className="hp-section hp-found" aria-labelledby="found-title">
+      <div className="ab-wrap">
+        <h2 id="found-title" className="hp-h2">{t("title")}</h2>
+        <p className="hp-lead">{t("lead")}</p>
+
+        <h3 className="hp-custom__label">{t("partsLabel")}</h3>
+        <ol className="hp-kinds hp-found__parts">
+          {parts.map((p, i) => (
+            <li key={p.title}>
+              <span className="hp-found__num" aria-hidden="true">{i + 1}</span>
+              <h4>{p.title}</h4>
+              <p>{p.text}</p>
+            </li>
+          ))}
+        </ol>
+
+        <div className="hp-impact__sources hp-found__sources">
+          <span>{t("sourcesLabel")}</span>
+          <ul>
+            {sources.map((src) => <li key={src}>{src}</li>)}
+          </ul>
+        </div>
+
+        <div className="hp-found__foot">
+          <p>{t("note")}</p>
+          <Link href="/assessment" className="ab-btn ab-btn--primary">
+            {t("scan")}
+            <Arrow />
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /* ---------------- 4 AI colleague ---------------- */
 
 export async function Engine({ locale }: { locale: string }) {
@@ -245,13 +288,11 @@ export async function MidCta({ locale }: { locale: string }) {
 
 type CustomKind = { title: string; text: string };
 type CustomCase = { title: string; who: string; problem: string; built: string; now: string };
-type CustomStep = { title: string; text: string };
 
 export async function Custom({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "home.custom" });
   const kinds = t.raw("kinds") as CustomKind[];
   const cases = t.raw("examples") as CustomCase[];
-  const steps = t.raw("steps") as CustomStep[];
   const keys = ["problem", "built", "now"] as const;
   return (
     <section id="maatwerk" className="hp-section hp-custom" aria-labelledby="custom-title">
@@ -287,17 +328,6 @@ export async function Custom({ locale }: { locale: string }) {
             </li>
           ))}
         </ul>
-
-        <h3 className="hp-custom__label">{t("stepsLabel")}</h3>
-        <ol className="hp-build">
-          {steps.map((st, i) => (
-            <li key={st.title}>
-              <span className="hp-build__num" aria-hidden="true">{i + 1}</span>
-              <h4>{st.title}</h4>
-              <p>{st.text}</p>
-            </li>
-          ))}
-        </ol>
 
         <div className="hp-custom__cta">
           <p>{t("ctaText")}</p>

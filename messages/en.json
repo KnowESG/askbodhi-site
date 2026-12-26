@@ -6,7 +6,7 @@
     },
     "contact": {
       "title": "Book a 30-minute call",
-      "description": "30-minute call: together we look at what to tackle first. Pick a time or send a message."
+      "description": "30-minute call: together we look at what to tackle first. Send a message and we'll plan it together."
     },
     "assessment": {
       "title": "Free scan: where do buyers miss you?",
@@ -26,7 +26,7 @@
     }
   },
   "nav": {
-    "services": "What we do",
+    "found": "Get found",
     "engine": "AI colleague",
     "results": "Results",
     "faq": "FAQ",
@@ -109,7 +109,7 @@
           "text": "You show up where buyers search, including ChatGPT.",
           "link": {
             "label": "More about getting found",
-            "href": "/assessment"
+            "href": "/#vindbaar"
           }
         },
         {
@@ -130,6 +130,39 @@
         }
       ]
     },
+    "found": {
+      "title": "Get found in Google and AI",
+      "lead": "Buyers search first. We make sure they find you, in Google and in AI answers.",
+      "partsLabel": "What we do",
+      "parts": [
+        {
+          "title": "Measure where you stand",
+          "text": "Your Google positions, what AI says about you and how fast your site is."
+        },
+        {
+          "title": "Your website in order",
+          "text": "Fast on mobile. Google and AI can read every page."
+        },
+        {
+          "title": "Answers to buyer questions",
+          "text": "Pages that answer buyers' questions, in their words."
+        },
+        {
+          "title": "Named by AI",
+          "text": "So ChatGPT, Perplexity and Google AI Overviews name you as a provider."
+        }
+      ],
+      "sourcesLabel": "We measure with",
+      "sources": [
+        "Google Search Console",
+        "Ahrefs",
+        "Google PageSpeed",
+        "ChatGPT",
+        "Perplexity"
+      ],
+      "note": "Every month you see what we did and what it achieved.",
+      "scan": "First see where you stand"
+    },
     "engine": {
       "title": "Your AI colleague, built on your data",
       "lead": "This is how it works in your business, from search to customer.",
@@ -148,7 +181,7 @@
         {
           "stage": "The enquiry arrives",
           "does": "Checks daily that every enquiry arrives. If one is missing, you hear it.",
-          "gain": "No enquiry and no revenue lost.",
+          "gain": "You spot a broken form within a day.",
           "example": "Your form fails overnight. You hear it the same morning."
         },
         {
@@ -210,7 +243,7 @@
     },
     "working": {
       "title": "How we work together",
-      "intro": "You can also start with an AI colleague or custom work.",
+      "intro": "Every partnership starts with the diagnosis, also for an AI colleague or custom work.",
       "steps": [
         {
           "when": "Month 1",
@@ -324,25 +357,6 @@
           "now": "They see which channels bring real customers."
         }
       ],
-      "stepsLabel": "How it goes",
-      "steps": [
-        {
-          "title": "Conversation",
-          "text": "You tell us what you want to achieve. We ask questions."
-        },
-        {
-          "title": "Proposal",
-          "text": "What we build, the fixed price and the planning."
-        },
-        {
-          "title": "Design and build",
-          "text": "You see progress along the way and test with us."
-        },
-        {
-          "title": "Live and yours",
-          "text": "It goes live. The code and the data are yours."
-        }
-      ],
       "ctaText": "Tell us what you want to build. After one call you know if and how it can be done.",
       "call": "Book a call",
       "whatsapp": "WhatsApp us",
@@ -355,7 +369,7 @@
     "serviceLinks": [
       {
         "name": "Get found in Google and AI",
-        "href": "/#services"
+        "href": "/#vindbaar"
       },
       {
         "name": "Your own AI colleague",
