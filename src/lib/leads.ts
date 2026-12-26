@@ -66,7 +66,18 @@ async function sendEmail(id: string, subject: string, replyTo: string, text: str
   if (!res.ok) throw new Error(`status ${res.status}`);
 }
 
-async function storeLead(id: string, record: object) {
+/** One retry after a short pause; the Idempotency-Key makes sure the team never gets it twice. */
+async function sendEmailWithRetry(id: string, subject: string, replyTo: string, text: string) {
+  try {
+    await sendEmail(id, subject, replyTo, text);
+  } catch (error) {
+    if (error instanceof Error && error.message === "not configured") throw error;
+    await new Promise((r) => setTimeout(r, 1500));
+    await sendEmail(id, subject, replyTo, text);
+  }
+}
+
+async function kvCommand(command: (string | number)[]) {
   const url = process.env.KV_REST_API_URL;
   const token = process.env.KV_REST_API_TOKEN;
   if (!url || !token) throw new Error("not configured");
@@ -74,10 +85,14 @@ async function storeLead(id: string, record: object) {
   const res = await fetch(url, {
     method: "POST",
     headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-    body: JSON.stringify(["SET", `lead:${id}`, JSON.stringify(record), "EX", RETENTION_SECONDS]),
+    body: JSON.stringify(command),
     signal: AbortSignal.timeout(TIMEOUT_MS),
   });
   if (!res.ok) throw new Error(`status ${res.status}`);
+}
+
+async function storeLead(id: string, record: object) {
+  await kvCommand(["SET", `lead:${id}`, JSON.stringify(record), "EX", RETENTION_SECONDS]);
 }
 
 /** Returns true when the lead reached the inbox, the store, or both. */
@@ -103,9 +118,15 @@ export async function deliverLead(lead: {
   ].join("\n");
 
   const results = await Promise.allSettled([
-    sendEmail(id, subject, lead.email, text),
+    sendEmailWithRetry(id, subject, lead.email, text),
     storeLead(id, { source: lead.source, kind, receivedAt, fields }),
   ]);
+
+  // Stored but not emailed: nobody would notice. Keep the id on a list that is checked by hand
+  // (Upstash console: SMEMBERS leads:unsent), next to the error in the logs.
+  if (results[0].status === "rejected" && results[1].status === "fulfilled") {
+    await kvCommand(["SADD", "leads:unsent", id]).catch(() => undefined);
+  }
 
   results.forEach((result, index) => {
     if (result.status === "rejected") {

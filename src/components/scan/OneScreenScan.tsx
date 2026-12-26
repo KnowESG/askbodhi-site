@@ -43,6 +43,13 @@ export default function OneScreenScan({ initialWebsite = "" }: { initialWebsite?
   const start = useCallback(
     (forDomain: string): Promise<string | null> => {
       if (startedFor.current === forDomain && startPromise.current) return startPromise.current;
+      // A failed start must not be reused: forget it, so "try again" really starts a new scan.
+      const forget = () => {
+        if (startedFor.current === forDomain) {
+          startedFor.current = "";
+          startPromise.current = null;
+        }
+      };
       startedFor.current = forDomain;
       setScanId(null);
       setReading(true);
@@ -55,6 +62,7 @@ export default function OneScreenScan({ initialWebsite = "" }: { initialWebsite?
         .then(async (res) => {
           if (res.status === 429) setError(t("errors.rate_limited"));
           if (!res.ok) {
+            forget();
             setReading(false);
             return null;
           }
@@ -64,6 +72,7 @@ export default function OneScreenScan({ initialWebsite = "" }: { initialWebsite?
           return id;
         })
         .catch(() => {
+          forget();
           setReading(false);
           return null;
         });
