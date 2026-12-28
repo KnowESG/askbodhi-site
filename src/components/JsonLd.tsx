@@ -23,7 +23,7 @@ const copy = {
   nl: {
     slogan: "Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd.",
     orgDescription:
-      "AskBodhi helpt het Nederlandse mkb groeien met drie dingen: gevonden worden in Google en AI-assistenten zoals ChatGPT (SEO en GEO), een eigen AI-collega die het bedrijf zelf bezit, en maatwerk: software van begin tot eind, van interne tool tot SaaS-product. Meestal begint het bij vindbaarheid; een AI-collega of maatwerk kan ook los.",
+      "AskBodhi helpt het Nederlandse mkb groeien met drie dingen: gevonden worden in Google en AI-assistenten zoals ChatGPT (SEO en GEO), een eigen AI-collega die het bedrijf zelf bezit, en maatwerk: software van begin tot eind, van interne tool tot SaaS-product. Elke samenwerking begint met een diagnose, ook bij een AI-collega of maatwerk.",
     serviceName: "Vindbaarheid, AI-collega en maatwerk",
     services: [
       {
@@ -39,14 +39,14 @@ const copy = {
       {
         name: "Maatwerk: software op maat",
         description:
-          "Software van begin tot eind: SaaS-producten, webapps en klantportalen, interne systemen, koppelingen en AI-agents. Gebouwde voorbeelden: een goedkeuringsstap in de website van een adviseur en leadmeting voor een uitgeversgroep. Vaste prijs na een gesprek; na betaling eigendom van de klant. Kan los, zonder SEO-traject."
+          "Software van begin tot eind: SaaS-producten, webapps en klantportalen, interne systemen, koppelingen en AI-agents. Gebouwde voorbeelden: een goedkeuringsstap in de website van een adviseur en leadmeting voor een uitgeversgroep. Vaste prijs na een gesprek; na betaling eigendom van de klant."
       },
     ],
   },
   en: {
     slogan: "More customers and less manual work, with AI built for your business.",
     orgDescription:
-      "AskBodhi helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT (SEO and GEO), an AI colleague the company owns, and custom work: software built end to end, from internal tools to SaaS products. It usually starts with findability; an AI colleague or custom work can also start on its own.",
+      "AskBodhi helps Dutch SMEs grow with three things: getting found in Google and AI assistants such as ChatGPT (SEO and GEO), an AI colleague the company owns, and custom work: software built end to end, from internal tools to SaaS products. Every partnership starts with the diagnosis, also for an AI colleague or custom work.",
     serviceName: "Findability, AI colleague and custom work",
     services: [
       {
@@ -62,7 +62,7 @@ const copy = {
       {
         name: "Custom work: custom software",
         description:
-          "Software built end to end: SaaS products, web apps and client portals, internal systems, integrations and AI agents. Built examples: an approval step in an adviser's website and lead tracking for a publishing group. Fixed price after a conversation; owned by the client once paid. Can start on its own, without an SEO project."
+          "Software built end to end: SaaS products, web apps and client portals, internal systems, integrations and AI agents. Built examples: an approval step in an adviser's website and lead tracking for a publishing group. Fixed price after a conversation; owned by the client once paid."
       },
     ],
   },

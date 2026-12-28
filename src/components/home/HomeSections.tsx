@@ -44,6 +44,7 @@ export async function Hero({ locale }: { locale: string }) {
     <section className="ab-hero" aria-labelledby="hero-title">
       <div className="ab-wrap ab-hero__inner">
         <div className="ab-hero__text">
+          <p className="ab-eyebrow">{t("label")}</p>
           <h1 id="hero-title">{t("title")}</h1>
           <p className="ab-hero__sub">{t("sub")}</p>
           <WebsiteForm locale={locale} />
