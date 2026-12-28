@@ -1,8 +1,8 @@
 {
   "meta": {
     "home": {
-      "title": "SEO, GEO and custom AI for SMEs | AskBodhi",
-      "description": "SEO, GEO and custom AI for SMEs: get found in Google and ChatGPT, your own AI colleague and custom work. Take the free scan."
+      "title": "AI growth partner for SMEs: SEO, GEO, custom AI | AskBodhi",
+      "description": "AI growth partner for SMEs: get found in Google and ChatGPT, your own AI colleague and custom work. Take the free scan."
     },
     "contact": {
       "title": "Book a 30-minute call",
@@ -39,6 +39,7 @@
   },
   "home": {
     "hero": {
+      "label": "Your AI growth partner",
       "title": "More customers and less manual work, with AI built for your business.",
       "sub": "Buyers find you in Google and ChatGPT. An AI colleague takes over work. What we build is yours.",
       "trust": [
@@ -274,7 +275,7 @@
       "items": [
         {
           "q": "What does AskBodhi do?",
-          "a": "We make SMEs findable in Google and AI, and build AI colleagues and custom work. You can start with any of the three."
+          "a": "We make SMEs findable in Google and AI, and build AI colleagues and custom work. Every partnership starts with the diagnosis."
         },
         {
           "q": "What is GEO?",
@@ -286,7 +287,7 @@
         },
         {
           "q": "Is this an SEO agency?",
-          "a": "We do SEO and GEO. The difference: we also build your AI colleague and custom work. We don't manage ads."
+          "a": "No. We are a growth partner. We start with a diagnosis, then work on getting you found, your own AI colleague and less manual work."
         },
         {
           "q": "Who owns it?",

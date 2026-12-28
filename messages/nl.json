@@ -1,8 +1,8 @@
 {
   "meta": {
     "home": {
-      "title": "SEO, GEO en AI op maat voor het mkb | AskBodhi",
-      "description": "SEO, GEO en AI op maat voor het mkb: gevonden worden in Google en ChatGPT, een eigen AI-collega en maatwerk. Doe de gratis scan."
+      "title": "AI-groeipartner voor het mkb: SEO, GEO en AI | AskBodhi",
+      "description": "AI-groeipartner voor het mkb: gevonden worden in Google en ChatGPT, een eigen AI-collega en maatwerk. Doe de gratis scan."
     },
     "contact": {
       "title": "Plan een gesprek van 30 minuten",
@@ -39,6 +39,7 @@
   },
   "home": {
     "hero": {
+      "label": "Uw AI-groeipartner",
       "title": "Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd.",
       "sub": "Kopers vinden u in Google en ChatGPT. Een AI-collega neemt werk over. Wat we bouwen, is van u.",
       "trust": [
@@ -274,7 +275,7 @@
       "items": [
         {
           "q": "Wat doet AskBodhi?",
-          "a": "We maken mkb-bedrijven vindbaar in Google en AI, bouwen een eigen AI-collega en maken maatwerk. U kunt met elk van de drie beginnen."
+          "a": "We maken mkb-bedrijven vindbaar in Google en AI, bouwen een eigen AI-collega en maken maatwerk. Elke samenwerking begint met de diagnose."
         },
         {
           "q": "Wat is GEO?",
@@ -286,7 +287,7 @@
         },
         {
           "q": "Is dit een SEO-bureau?",
-          "a": "We doen SEO en GEO. Het verschil: we bouwen ook uw AI-collega en maatwerk. Advertenties beheren we niet."
+          "a": "Nee. We zijn een groeipartner. We beginnen met een diagnose. Daarna werken we aan uw vindbaarheid, uw eigen AI-collega en minder handwerk."
         },
         {
           "q": "Van wie is het?",
