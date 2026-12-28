@@ -23,7 +23,7 @@ const copy = {
   nl: {
     slogan: "Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd.",
     orgDescription:
-      "AskBodhi helpt het Nederlandse mkb groeien met drie dingen: gevonden worden in Google en AI-assistenten zoals ChatGPT (SEO en GEO), een eigen AI-collega die het bedrijf zelf bezit, en maatwerk: software van begin tot eind, van interne tool tot SaaS-product. Elke samenwerking begint met de diagnose, ook bij een AI-collega of maatwerk.",
+      "AskBodhi helpt het Nederlandse mkb groeien met drie dingen: gevonden worden in Google en AI-assistenten zoals ChatGPT (SEO en GEO), een eigen AI-collega die het bedrijf zelf bezit, en maatwerk: software van begin tot eind, van interne tool tot SaaS-product. Elke samenwerking begint met een diagnose, ook bij een AI-collega of maatwerk.",
     serviceName: "Vindbaarheid, AI-collega en maatwerk",
     services: [
       {

@@ -4,7 +4,7 @@ How the site is put together and the rules for changing it. The step-by-step rel
 
 ## What the site says
 
-**Headline:** "Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd." / "More customers and less manual work, with AI built for your business." Used in the hero, the share images (`src/app/og-*.png`), the company data (`src/components/JsonLd.tsx`) and `public/llms.txt`. Above it on the homepage: "Uw AI-groeipartner" / "Your AI growth partner". The Google title leads with that too and keeps the search terms: "AI-groeipartner voor het mkb: SEO, GEO en AI". AskBodhi is a growth partner, not an SEO agency, and every partnership starts with the diagnosis. The scan field carries the findability promise.
+**Headline:** "Meer klanten en minder handwerk, met AI die voor uw bedrijf is gebouwd." / "More customers and less manual work, with AI built for your business." Used in the hero, the share images (`src/app/og-*.png`), the company data (`src/components/JsonLd.tsx`) and `public/llms.txt`. Above it on the homepage: "Uw AI-groeipartner" / "Your AI growth partner". The Google title leads with that too and keeps the search terms: "AI-groeipartner voor het mkb: SEO, GEO en maatwerk". AskBodhi is a growth partner, not an SEO agency, and every partnership starts with the diagnosis. The scan field carries the findability promise.
 **Footer tagline only:** "Groei zonder verspilling." / "Grow without the waste."
 
 **Order of the offer:** findability in Google and AI (SEO, GEO, conversion, advice on ads) comes first. From month 7 the client's own AI colleague (technology: the Bodhi Engine). Custom process work follows once the client is found well. AskBodhi does not manage ads.
